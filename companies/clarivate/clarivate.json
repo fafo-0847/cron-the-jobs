@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-11-28T16:24:14.368589+00:00",
+  "fetchedAt": "2026-11-29T16:31:03.922994+00:00",
   "state": "open",
   "jobs": [
     {
@@ -231,28 +231,6 @@
       "department": "Intellectual Property",
       "jobType": "Hybrid",
       "jobCode": "JREQ136972",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "c9aa8704784d47db8626512e7e30e4a7",
-      "title": "Senior Software Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ136482/Senior-Software-Engineer",
-      "location": "Noida, Uttar Pradesh, India",
-      "department": "Intellectual Property",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136482",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "d5439e87e667fa1358ed35b9c0631eb2",
-      "title": "Senior Software Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ136483/Senior-Software-Engineer",
-      "location": "Noida, Uttar Pradesh, India",
-      "department": "Intellectual Property",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136483",
       "postedAt": "",
       "state": "open"
     },

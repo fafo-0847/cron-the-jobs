@@ -1,17 +1,17 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/moniepoint/jobs?content=true",
-  "fetchedAt": "2026-11-28T16:26:42.367582+00:00",
+  "fetchedAt": "2026-11-29T16:33:41.817350+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "d01dbcb1d26d09960533babe3bece555",
+      "id": "c831f596f188ab5ced819b3587b296a5",
       "title": "Analytics Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941669101",
-      "location": "Remote, Poland",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
+      "location": "Remote, Spain",
       "department": "Marketing & Sales",
       "jobType": "",
       "requisitionId": null,
-      "postedAt": "2026-07-30T09:04:50-04:00",
+      "postedAt": "2026-07-30T09:06:28-04:00",
       "state": "open"
     },
     {
@@ -37,14 +37,14 @@
       "state": "open"
     },
     {
-      "id": "c831f596f188ab5ced819b3587b296a5",
+      "id": "d01dbcb1d26d09960533babe3bece555",
       "title": "Analytics Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
-      "location": "Remote, Spain",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941669101",
+      "location": "Remote, Poland",
       "department": "Marketing & Sales",
       "jobType": "",
       "requisitionId": null,
-      "postedAt": "2026-07-30T09:06:28-04:00",
+      "postedAt": "2026-07-30T09:04:50-04:00",
       "state": "open"
     },
     {
@@ -188,6 +188,17 @@
       "jobType": "",
       "requisitionId": "1601",
       "postedAt": "2026-11-23T02:55:49-05:00",
+      "state": "open"
+    },
+    {
+      "id": "2a93ed2ca40d0d7afed5a3158dfa0a03",
+      "title": "Field Verification Officer",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943441101",
+      "location": "Abia, Nigeria; Osun, Nigeria",
+      "department": "Field Credit and Verification",
+      "jobType": "",
+      "requisitionId": "1556",
+      "postedAt": "2026-08-06T08:06:13-04:00",
       "state": "open"
     },
     {
@@ -345,14 +356,14 @@
       "state": "open"
     },
     {
-      "id": "30dc1ea794dba19ebf173916ce259101",
+      "id": "79da89db960bb1c7f8f49c9ad9a90485",
       "title": "Performance Marketing Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4244613101",
-      "location": "Remote, Spain",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5017181101",
+      "location": "Remote, Poland",
       "department": "Digital Marketing",
       "jobType": "",
       "requisitionId": "820",
-      "postedAt": "2023-11-09T07:20:28-05:00",
+      "postedAt": "2026-10-27T04:16:46-04:00",
       "state": "open"
     },
     {
@@ -367,14 +378,14 @@
       "state": "open"
     },
     {
-      "id": "79da89db960bb1c7f8f49c9ad9a90485",
+      "id": "30dc1ea794dba19ebf173916ce259101",
       "title": "Performance Marketing Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5017181101",
-      "location": "Remote, Poland",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4244613101",
+      "location": "Remote, Spain",
       "department": "Digital Marketing",
       "jobType": "",
       "requisitionId": "820",
-      "postedAt": "2026-10-27T04:16:46-04:00",
+      "postedAt": "2023-11-09T07:20:28-05:00",
       "state": "open"
     },
     {
@@ -499,17 +510,6 @@
       "state": "open"
     },
     {
-      "id": "046e30e17f8cc66c7e37c5adfcd9f4df",
-      "title": "Senior Business Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4944062101",
-      "location": "Remote, Spain",
-      "department": "",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-08-04T03:31:18-04:00",
-      "state": "open"
-    },
-    {
       "id": "a6d98f0804af19b2d3be157cb8ca1599",
       "title": "Senior Business Analyst",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912592101",
@@ -543,14 +543,14 @@
       "state": "open"
     },
     {
-      "id": "c643dd5fcf2bcd41c31c3500d516caba",
-      "title": "Senior Principal, Talent Marketing",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4980860101",
-      "location": "Remote, Poland",
-      "department": "Talent Acquisition",
+      "id": "046e30e17f8cc66c7e37c5adfcd9f4df",
+      "title": "Senior Business Analyst",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4944062101",
+      "location": "Remote, Spain",
+      "department": "",
       "jobType": "",
-      "requisitionId": "1588",
-      "postedAt": "2026-09-21T07:37:37-04:00",
+      "requisitionId": null,
+      "postedAt": "2026-08-04T03:31:18-04:00",
       "state": "open"
     },
     {
@@ -562,6 +562,17 @@
       "jobType": "",
       "requisitionId": "1588",
       "postedAt": "2026-10-26T01:42:37-04:00",
+      "state": "open"
+    },
+    {
+      "id": "c643dd5fcf2bcd41c31c3500d516caba",
+      "title": "Senior Principal, Talent Marketing",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4980860101",
+      "location": "Remote, Poland",
+      "department": "Talent Acquisition",
+      "jobType": "",
+      "requisitionId": "1588",
+      "postedAt": "2026-09-21T07:37:37-04:00",
       "state": "open"
     },
     {

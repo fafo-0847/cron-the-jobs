@@ -1,26 +1,36 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-11-27T17:39:56.525070+00:00",
+  "fetchedAt": "2026-11-29T16:31:11.709308+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "783ced398f015016acac8ec9a24fc527",
-      "title": "Account Executive, AI Infrastructure",
-      "link": "https://apply.workable.com/codeninjapk/j/827CE14434/",
-      "location": "Dallas, Texas, United States",
-      "department": "Sales",
-      "jobType": "Full time",
-      "postedAt": "Posted 25 days ago",
+      "id": "5242f9241fa144971fdfda7935ba2ddd",
+      "title": "Senior Development Lead - Full Stack Microservices",
+      "link": "https://apply.workable.com/codeninjapk/j/42138757DF/",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
+      "jobType": "",
+      "postedAt": "Posted 3 days ago",
       "state": "open"
     },
     {
-      "id": "213c74a95b18f38e440e30da5e8b087e",
-      "title": "Sales Development Representative, Enterprise AI",
-      "link": "https://apply.workable.com/codeninjapk/j/5788C0434F/",
-      "location": "Dallas, Texas, United States",
-      "department": "Sales",
+      "id": "215195ec73643fcb571da0c1d0279737",
+      "title": "Associate Project Manager",
+      "link": "https://apply.workable.com/codeninjapk/j/B6367B1A79/",
+      "location": "Lahore, Punjab, Pakistan",
+      "department": "Professional Services",
       "jobType": "Full time",
-      "postedAt": "Posted 25 days ago",
+      "postedAt": "Posted 4 days ago",
+      "state": "open"
+    },
+    {
+      "id": "422cf6760a4ba6e7a83f690605b1c253",
+      "title": "Product Manager - Digital Enterprise Solutions Governance",
+      "link": "https://apply.workable.com/codeninjapk/j/7DB1542C9B/",
+      "location": "",
+      "department": "Professional Services",
+      "jobType": "",
+      "postedAt": "",
       "state": "open"
     }
   ]
