@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nakisa/jobs?content=true",
-  "fetchedAt": "2026-11-29T16:33:41.894729+00:00",
+  "fetchedAt": "2026-11-30T20:33:19.848517+00:00",
   "state": "open",
   "jobs": [
     {
@@ -12,17 +12,6 @@
       "jobType": "",
       "requisitionId": "127",
       "postedAt": "2026-10-15T19:42:21-04:00",
-      "state": "open"
-    },
-    {
-      "id": "2a1a73d07b5c98ba253dfd1c128e7bd5",
-      "title": "Product Manager",
-      "link": "https://nakisa.com/career-opportunities/?gh_jid=4942806101",
-      "location": "Montréal, Quebec, Canada",
-      "department": "Product Management",
-      "jobType": "",
-      "requisitionId": "117",
-      "postedAt": "2026-08-27T17:18:19-04:00",
       "state": "open"
     },
     {

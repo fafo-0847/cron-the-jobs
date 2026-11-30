@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-11-29T16:31:03.922994+00:00",
+  "fetchedAt": "2026-11-30T20:30:56.290037+00:00",
   "state": "open",
   "jobs": [
     {
@@ -70,17 +70,6 @@
       "state": "open"
     },
     {
-      "id": "04665f964ad3affda4f0bcefe160eb04",
-      "title": "Principal Enterprise Architect",
-      "link": "https://careers.clarivate.com/job/JREQ136830/Principal-Enterprise-Architect",
-      "location": "",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136830",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "fa5d05bd5fbebf89d192ae724db062a9",
       "title": "Sr Software Engineer(Workday)",
       "link": "https://careers.clarivate.com/job/JREQ136020/Sr-Software-Engineer-Workday",
@@ -88,17 +77,6 @@
       "department": "IT Services",
       "jobType": "Hybrid",
       "jobCode": "JREQ136020",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "75197a2ab3c006f3491343f102fe4d92",
-      "title": "Lead Release Manager",
-      "link": "https://careers.clarivate.com/job/JREQ136831/Lead-Release-Manager",
-      "location": "Overland Park, Kansas, United States of America",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136831",
       "postedAt": "",
       "state": "open"
     },
@@ -286,6 +264,72 @@
       "department": "Academia & Government",
       "jobType": "Hybrid",
       "jobCode": "JREQ137145",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "d5439e87e667fa1358ed35b9c0631eb2",
+      "title": "Senior Software Engineer",
+      "link": "https://careers.clarivate.com/job/JREQ136483/Senior-Software-Engineer",
+      "location": "Noida, Uttar Pradesh, India",
+      "department": "Intellectual Property",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136483",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "5ba4dcce911cb4724b44cf824c4671b7",
+      "title": "Lead Platform Administrator - Oracle Fusion/Oracle EBS",
+      "link": "https://careers.clarivate.com/job/JREQ136845/Lead-Platform-Administrator-Oracle-Fusion-Oracle-EBS",
+      "location": "Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136845",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "7b6e842f2f3bea8a12432d109b4bc303",
+      "title": "Lead Software Engineer (Salesforce)",
+      "link": "https://careers.clarivate.com/job/JREQ136809/Lead-Software-Engineer-Salesforce",
+      "location": "Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136809",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "54180f362bcc85e961c83c6a15e46e85",
+      "title": "Salesforce Admin - Business Systems Analyst",
+      "link": "https://careers.clarivate.com/job/JREQ137104/Salesforce-Admin-Business-Systems-Analyst",
+      "location": "",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137104",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "d0c115a0f2705e06734568e96435d5c0",
+      "title": "Senior Infrastructure Engineer (M365)",
+      "link": "https://careers.clarivate.com/job/JREQ135710/Senior-Infrastructure-Engineer-M365",
+      "location": "Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ135710",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "dd1ee13cec86fa7b71bad4b8a8036339",
+      "title": "Technology Operations Analyst",
+      "link": "https://careers.clarivate.com/job/JREQ137125/Technology-Operations-Analyst",
+      "location": "Bengaluru (Bangalore) Urban, Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "On-Site",
+      "jobCode": "JREQ137125",
       "postedAt": "",
       "state": "open"
     }

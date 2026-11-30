@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/moniepoint/jobs?content=true",
-  "fetchedAt": "2026-11-29T16:33:41.817350+00:00",
+  "fetchedAt": "2026-11-30T20:33:19.703274+00:00",
   "state": "open",
   "jobs": [
     {
@@ -48,6 +48,61 @@
       "state": "open"
     },
     {
+      "id": "ecbe71d5d42c8debee54674dd9f98c4b",
+      "title": "Branch Experience Manager - Abuja",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054867101",
+      "location": "Remote, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1642",
+      "postedAt": "2026-11-30T08:30:59-05:00",
+      "state": "open"
+    },
+    {
+      "id": "e4768c370d8c9c245e443a2ca939929e",
+      "title": "Branch Experience Manager - Ado -Ekiti",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054881101",
+      "location": "Remote, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1644",
+      "postedAt": "2026-11-30T08:29:00-05:00",
+      "state": "open"
+    },
+    {
+      "id": "b3c5d74728491163d488854d71d503cd",
+      "title": "Branch Experience Manager - Enugu",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054876101",
+      "location": "Remote, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1643",
+      "postedAt": "2026-11-30T08:29:18-05:00",
+      "state": "open"
+    },
+    {
+      "id": "7fda2e419a3c9f7ec9817514f60fc2d9",
+      "title": "Branch Experience Manager - Ibadan",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054854101",
+      "location": "Remote, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1641",
+      "postedAt": "2026-11-30T08:31:23-05:00",
+      "state": "open"
+    },
+    {
+      "id": "8eb0c2c1090a3c15612172369ec8aefc",
+      "title": "Branch Experience Manager - Kaduna",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054840101",
+      "location": "Kaduna, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1640",
+      "postedAt": "2026-11-30T08:31:47-05:00",
+      "state": "open"
+    },
+    {
       "id": "80122b1727d53ef2d9a95c81e562da37",
       "title": "Branch Experience Manager - Kaduna",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5048542101",
@@ -56,6 +111,17 @@
       "jobType": "",
       "requisitionId": "1634",
       "postedAt": "2026-11-26T07:35:13-05:00",
+      "state": "open"
+    },
+    {
+      "id": "2d90841d7a88bc0870a71fadd373e1f4",
+      "title": "Branch Experience Manager - Kano",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054835101",
+      "location": "Remote, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1639",
+      "postedAt": "2026-11-30T08:28:35-05:00",
       "state": "open"
     },
     {
@@ -81,6 +147,17 @@
       "state": "open"
     },
     {
+      "id": "2566d837e278c4cb487469f3eb7da49c",
+      "title": "Business Relationship Manager (Ebonyi)",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4118338101",
+      "location": "Ebonyi, Nigeria",
+      "department": "Enterprise Sales",
+      "jobType": "",
+      "requisitionId": "476",
+      "postedAt": "2023-01-24T09:10:52-05:00",
+      "state": "open"
+    },
+    {
       "id": "ebdad34d29dec100a0ae76ac72668eca",
       "title": "Business Relationship Manager (Lagos)",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4021411101",
@@ -100,17 +177,6 @@
       "jobType": "",
       "requisitionId": "1233",
       "postedAt": "2025-07-31T04:52:09-04:00",
-      "state": "open"
-    },
-    {
-      "id": "14058a6e43fab99fbf5715fefd2bb1c8",
-      "title": "Credit Risk Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4703534101",
-      "location": "Lagos, Nigeria",
-      "department": "Credit Risk Management",
-      "jobType": "",
-      "requisitionId": "1279",
-      "postedAt": "2025-10-31T06:15:55-04:00",
       "state": "open"
     },
     {
@@ -232,17 +298,6 @@
       "jobType": "",
       "requisitionId": null,
       "postedAt": "2026-07-29T09:53:06-04:00",
-      "state": "open"
-    },
-    {
-      "id": "09022d06686c6468555a188e0d694bd6",
-      "title": "Hardware Engineer",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4883663101",
-      "location": "Lagos, Nigeria",
-      "department": "Advanced Technical Operations",
-      "jobType": "",
-      "requisitionId": "768",
-      "postedAt": "2026-06-04T08:28:51-04:00",
       "state": "open"
     },
     {
@@ -488,8 +543,52 @@
       "state": "open"
     },
     {
-      "id": "3e929a4bc343e8c2bdf3653dfa2ebbd3",
-      "title": "Resident Internal Control Officer (RICO)",
+      "id": "c53c76827f5c5695b79d613dbaf788a6",
+      "title": "Resident Internal Control Officer - Abuja",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054892101",
+      "location": "Rivers, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1645",
+      "postedAt": "2026-11-30T08:30:19-05:00",
+      "state": "open"
+    },
+    {
+      "id": "94dcae806ac8fd5672d60822c59907f7",
+      "title": "Resident Internal Control Officer - Enugu",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054900101",
+      "location": "Rivers, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1647",
+      "postedAt": "2026-11-30T08:29:41-05:00",
+      "state": "open"
+    },
+    {
+      "id": "65bf93550feb8dd47deb5e98d8efaf7d",
+      "title": "Resident Internal Control Officer - Ibadan",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054907101",
+      "location": "Remote, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1648",
+      "postedAt": "2026-11-30T08:30:39-05:00",
+      "state": "open"
+    },
+    {
+      "id": "69e999aa22e8ed92d3d8bcbad51131d7",
+      "title": "Resident Internal Control Officer - Kano",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054896101",
+      "location": "Rivers, Nigeria",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1646",
+      "postedAt": "2026-11-30T08:29:59-05:00",
+      "state": "open"
+    },
+    {
+      "id": "4a2196770b787801886221fb6ddd2744",
+      "title": "Resident Internal Control Officer - Port Harcout",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5048525101",
       "location": "Rivers, Nigeria",
       "department": "Banking Operations",
@@ -507,6 +606,17 @@
       "jobType": "",
       "requisitionId": "1399",
       "postedAt": "2026-11-25T07:13:06-05:00",
+      "state": "open"
+    },
+    {
+      "id": "046e30e17f8cc66c7e37c5adfcd9f4df",
+      "title": "Senior Business Analyst",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4944062101",
+      "location": "Remote, Spain",
+      "department": "",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-08-04T03:31:18-04:00",
       "state": "open"
     },
     {
@@ -543,17 +653,6 @@
       "state": "open"
     },
     {
-      "id": "046e30e17f8cc66c7e37c5adfcd9f4df",
-      "title": "Senior Business Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4944062101",
-      "location": "Remote, Spain",
-      "department": "",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-08-04T03:31:18-04:00",
-      "state": "open"
-    },
-    {
       "id": "5a50529131dcbb857e080a812ab7d6f0",
       "title": "Senior Principal, Talent Marketing",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5015546101",
@@ -573,17 +672,6 @@
       "jobType": "",
       "requisitionId": "1588",
       "postedAt": "2026-09-21T07:37:37-04:00",
-      "state": "open"
-    },
-    {
-      "id": "66c2a253aecdd5979d5cd4680fc7d3f3",
-      "title": "Service Center Operations Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4776246101",
-      "location": "Lagos, Nigeria",
-      "department": "Business Operations",
-      "jobType": "",
-      "requisitionId": "1348",
-      "postedAt": "2026-02-06T07:51:34-05:00",
       "state": "open"
     },
     {

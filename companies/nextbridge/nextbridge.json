@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://nextbridge.com/careers/?a=1",
-  "fetchedAt": "2026-11-29T16:33:50.492653+00:00",
+  "fetchedAt": "2026-11-30T20:33:28.453253+00:00",
   "state": "open",
   "jobs": [
     {
@@ -67,6 +67,16 @@
       "id": "2ca61652a2dc170ee3108062e23621a7",
       "title": "Driver",
       "link": "https://nextbridge.com/job-detail?job_id=68ad80020f532bf3ff0cb02c",
+      "location": "Lahore,Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "2811ff9d4c9dd5409f02f9791519ed16",
+      "title": "Legal Counsel",
+      "link": "https://nextbridge.com/job-detail?job_id=67f67fcc8a16e1ffa18a39b5",
       "location": "Lahore,Pakistan",
       "department": "",
       "jobType": "",

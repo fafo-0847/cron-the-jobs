@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://savvital.breezy.hr",
-  "fetchedAt": "2026-11-29T16:34:48.192398+00:00",
+  "fetchedAt": "2026-11-30T20:34:12.853441+00:00",
   "state": "open",
   "jobs": [
     {
@@ -33,7 +33,7 @@
       "department": "Pakistan",
       "jobType": "Full-Time",
       "remoteType": "Fully remote, no location restrictions",
-      "postedAt": "2026-11-25T16:28:30.086Z",
+      "postedAt": "2026-11-30T17:18:35.576Z",
       "state": "open"
     },
     {
@@ -100,28 +100,6 @@
       "jobType": "Full-Time",
       "remoteType": "Fully remote, no location restrictions",
       "postedAt": "2026-11-26T15:01:47.835Z",
-      "state": "open"
-    },
-    {
-      "id": "91dff1902abf7d8ab08168296d657934",
-      "title": "Senior Accounting Associate",
-      "link": "https://savvital.breezy.hr/p/e14d47581602-senior-accounting-associate",
-      "location": "Guatemala",
-      "department": "Guatemala",
-      "jobType": "Full-Time",
-      "remoteType": "Fully remote, no location restrictions",
-      "postedAt": "2026-11-26T14:48:57.768Z",
-      "state": "open"
-    },
-    {
-      "id": "24a3de6641ed19916b14f634f1a33674",
-      "title": "Senior Accounting Associate",
-      "link": "https://savvital.breezy.hr/p/d694a30da53b-senior-accounting-associate",
-      "location": "Peru",
-      "department": "Peru",
-      "jobType": "Full-Time",
-      "remoteType": "Fully remote, no location restrictions",
-      "postedAt": "2026-11-26T14:49:44.571Z",
       "state": "open"
     },
     {

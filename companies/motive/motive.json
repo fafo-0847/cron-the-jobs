@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-11-29T16:33:41.853321+00:00",
+  "fetchedAt": "2026-11-30T20:33:19.780219+00:00",
   "state": "open",
   "jobs": [
     {
@@ -100,15 +100,6 @@
       "location": "Remote - Islamabad & Lahore",
       "department": "Customer Support (CSP)",
       "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "1b6374398ed1bc5fb289fd34fcbc4f7c",
-      "title": "Senior Backline Support Engineer",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8875595002",
-      "location": "Hybrid - Islamabad & Lahore",
-      "department": "Customer Support (CSP)",
-      "postedAt": "2026-11-19T15:33:32-05:00",
       "state": "open"
     },
     {
@@ -283,6 +274,15 @@
       "state": "open"
     },
     {
+      "id": "1ed6646edf0bb527fb121f0622d775a8",
+      "title": "Engineering Manager - Data Science",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8933774002",
+      "location": "Hybrid - Bangalore",
+      "department": "Financial Products Eng",
+      "postedAt": "2026-11-30T04:52:59-05:00",
+      "state": "open"
+    },
+    {
       "id": "b2692cf892fc32e44550fe9871962b2f",
       "title": "Lead Compliance Manager",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8202194002",
@@ -346,15 +346,6 @@
       "state": "open"
     },
     {
-      "id": "c65c71237600932320074f84ca028c98",
-      "title": "Senior Project Manager - Services",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8372084002",
-      "location": "Pakistan - Remote",
-      "department": "GTM Strategy and Sales Operations",
-      "postedAt": "2026-11-23T11:32:15-05:00",
-      "state": "open"
-    },
-    {
       "id": "50f8639aa285da16e9d55a12450c8f96",
       "title": "Business Strategy & Operations Analyst II",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8686675002",
@@ -367,15 +358,6 @@
       "id": "002128b38a04092f215c48575bcbffc2",
       "title": "Business Strategy & Operations Manager",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8782390002",
-      "location": "United States - Remote",
-      "department": "GTM Strategy and Sales Operations",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "3c6d2db2c77c1b249e8931819e290a9d",
-      "title": "Senior Manager, GTM Operations",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8859354002",
       "location": "United States - Remote",
       "department": "GTM Strategy and Sales Operations",
       "postedAt": "2026-11-16T13:23:43-05:00",
@@ -520,9 +502,9 @@
       "id": "09f5c16ceaf16fe23063a9dfa1837576",
       "title": "People Business Partner (HRBP)",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8961828002",
-      "location": "Hybrid - Islamabad & Lahore",
+      "location": "Hybrid - Islamabad",
       "department": "HR",
-      "postedAt": "2026-11-26T12:14:12-05:00",
+      "postedAt": "2026-11-30T03:55:32-05:00",
       "state": "open"
     },
     {
@@ -751,6 +733,15 @@
       "state": "open"
     },
     {
+      "id": "5f5bf1dfe1b4a8ea8a429528e3634759",
+      "title": "Senior Field Marketing Manager",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8958621002",
+      "location": "United States - Remote",
+      "department": "Marketing",
+      "postedAt": "2026-11-30T09:25:41-05:00",
+      "state": "open"
+    },
+    {
       "id": "39fffa1b5294617e25b7a9d1d39c475b",
       "title": "Mid-Market Regional Sales Manager ",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8891542002",
@@ -871,9 +862,9 @@
       "id": "a3643286d14fa9ad7ee66f5b7c90cd03",
       "title": "Senior / Staff Product Manager - IoT Connected Devices",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8817353002",
-      "location": "Hybrid - Vancouver",
+      "location": "Canada - Remote",
       "department": "Product",
-      "postedAt": "2026-11-16T13:23:43-05:00",
+      "postedAt": "2026-11-30T14:04:25-05:00",
       "state": "open"
     },
     {
@@ -901,6 +892,15 @@
       "location": "Hybrid - Bangalore",
       "department": "Product",
       "postedAt": "2026-11-16T13:23:43-05:00",
+      "state": "open"
+    },
+    {
+      "id": "6227959a19aae4a8c19c5fc1e3617c76",
+      "title": "Senior Product Manager - Data Partnerships",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8933687002",
+      "location": "United States - Remote",
+      "department": "Product",
+      "postedAt": "2026-11-30T11:31:06-05:00",
       "state": "open"
     },
     {
@@ -1621,6 +1621,15 @@
       "location": "Hybrid - San Francisco, California",
       "department": "Software Engineering",
       "postedAt": "2026-11-27T11:33:30-05:00",
+      "state": "open"
+    },
+    {
+      "id": "7e39abf6c064fab9926b8cf2a62204fa",
+      "title": "Engineering Manager, Platform",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8965233002",
+      "location": "Hybrid - Seattle",
+      "department": "Software Engineering",
+      "postedAt": "2026-11-30T10:50:18-05:00",
       "state": "open"
     },
     {

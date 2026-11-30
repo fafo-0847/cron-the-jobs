@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://career.zaptatech.com",
-  "fetchedAt": "2026-11-25T18:16:45.443420+00:00",
+  "fetchedAt": "2026-11-30T20:37:23.893602+00:00",
   "state": "open",
   "jobs": [
     {
@@ -10,7 +10,7 @@
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "HR Executive",
       "jobType": "",
-      "postedAt": "23/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
@@ -20,7 +20,7 @@
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "Developer",
       "jobType": "",
-      "postedAt": "16/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
@@ -30,7 +30,7 @@
       "location": "Sync4Tech Private Limited - Lahore",
       "department": "Business Development - Sync4Tech",
       "jobType": "",
-      "postedAt": "20/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
@@ -40,27 +40,7 @@
       "location": "Sync4Tech Private Limited - Lahore",
       "department": "Business Development - Sync4Tech",
       "jobType": "",
-      "postedAt": "20/11/2026",
-      "state": "open"
-    },
-    {
-      "id": "815481b7226cefc15771003d9373c9dc",
-      "title": "Associate Business Developer",
-      "link": "https://career.zaptatech.com/job-detail/associate-business-developer2",
-      "location": "Sync4Tech Private Limited - Lahore",
-      "department": "Business Development - Sync4Tech",
-      "jobType": "",
-      "postedAt": "20/11/2026",
-      "state": "open"
-    },
-    {
-      "id": "73a71915f8d3e7a0478871cc657e0808",
-      "title": "Business Development Executive",
-      "link": "https://career.zaptatech.com/job-detail/business-development-executive",
-      "location": "Sync4Tech Private Limited - Lahore",
-      "department": "Business Development - Sync4Tech",
-      "jobType": "",
-      "postedAt": "10/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
@@ -70,27 +50,47 @@
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "Marketing",
       "jobType": "",
-      "postedAt": "20/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
-      "id": "9ccd53cbfd81ef426f43e0d6c776c8e2",
-      "title": "Social Media Associate",
-      "link": "https://career.zaptatech.com/job-detail/social-media-associate",
-      "location": "ZAPTA Technologies Private Limited- Lahore",
-      "department": "Content Editor",
-      "jobType": "",
-      "postedAt": "20/11/2026",
-      "state": "open"
-    },
-    {
-      "id": "0f5f840ed468dd20d18ecd6b05d15836",
-      "title": "Lead Product Engineer (Full Stack)",
-      "link": "https://career.zaptatech.com/job-detail/lead-product-engineer-full-stack",
+      "id": "ed9da63b00b9db406b8133dda5985625",
+      "title": "Lead Full Stack Developer",
+      "link": "https://career.zaptatech.com/job-detail/lead-full-stack-developer",
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "Developer",
       "jobType": "",
-      "postedAt": "20/11/2026",
+      "postedAt": "27/11/2026",
+      "state": "open"
+    },
+    {
+      "id": "42406db491093c9979af89a6a7a48a72",
+      "title": "Business Development Manager",
+      "link": "https://career.zaptatech.com/job-detail/business-development-manager",
+      "location": "ZeeFrames Private Limited - Lahore",
+      "department": "Business Development - ZeeFrames",
+      "jobType": "",
+      "postedAt": "27/11/2026",
+      "state": "open"
+    },
+    {
+      "id": "dd1c905b67fc6a532134a1ddbc13fd4f",
+      "title": "Associate Business developer",
+      "link": "https://career.zaptatech.com/job-detail/associate-business-developer1",
+      "location": "ZAPTA Technologies Private Limited- Lahore",
+      "department": "Business Development - ZAPTA",
+      "jobType": "",
+      "postedAt": "27/11/2026",
+      "state": "open"
+    },
+    {
+      "id": "8856a9b30230d75fc32bdd685e3752ec",
+      "title": "Graphic Designer",
+      "link": "https://career.zaptatech.com/job-detail/graphic-designer",
+      "location": "ZAPTA Technologies Private Limited- Lahore",
+      "department": "Graphic Designer",
+      "jobType": "",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
@@ -100,7 +100,7 @@
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "HR Executive",
       "jobType": "",
-      "postedAt": "23/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
@@ -110,7 +110,7 @@
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "Developer",
       "jobType": "",
-      "postedAt": "16/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
@@ -120,7 +120,7 @@
       "location": "Sync4Tech Private Limited - Lahore",
       "department": "Business Development - Sync4Tech",
       "jobType": "",
-      "postedAt": "20/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
@@ -130,27 +130,7 @@
       "location": "Sync4Tech Private Limited - Lahore",
       "department": "Business Development - Sync4Tech",
       "jobType": "",
-      "postedAt": "20/11/2026",
-      "state": "open"
-    },
-    {
-      "id": "815481b7226cefc15771003d9373c9dc",
-      "title": "Associate Business Developer",
-      "link": "https://career.zaptatech.com/job-detail/associate-business-developer2",
-      "location": "Sync4Tech Private Limited - Lahore",
-      "department": "Business Development - Sync4Tech",
-      "jobType": "",
-      "postedAt": "20/11/2026",
-      "state": "open"
-    },
-    {
-      "id": "73a71915f8d3e7a0478871cc657e0808",
-      "title": "Business Development Executive",
-      "link": "https://career.zaptatech.com/job-detail/business-development-executive",
-      "location": "Sync4Tech Private Limited - Lahore",
-      "department": "Business Development - Sync4Tech",
-      "jobType": "",
-      "postedAt": "10/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
@@ -160,27 +140,47 @@
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "Marketing",
       "jobType": "",
-      "postedAt": "20/11/2026",
+      "postedAt": "27/11/2026",
       "state": "open"
     },
     {
-      "id": "9ccd53cbfd81ef426f43e0d6c776c8e2",
-      "title": "Social Media Associate",
-      "link": "https://career.zaptatech.com/job-detail/social-media-associate",
-      "location": "ZAPTA Technologies Private Limited- Lahore",
-      "department": "Content Editor",
-      "jobType": "",
-      "postedAt": "20/11/2026",
-      "state": "open"
-    },
-    {
-      "id": "0f5f840ed468dd20d18ecd6b05d15836",
-      "title": "Lead Product Engineer (Full Stack)",
-      "link": "https://career.zaptatech.com/job-detail/lead-product-engineer-full-stack",
+      "id": "ed9da63b00b9db406b8133dda5985625",
+      "title": "Lead Full Stack Developer",
+      "link": "https://career.zaptatech.com/job-detail/lead-full-stack-developer",
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "Developer",
       "jobType": "",
-      "postedAt": "20/11/2026",
+      "postedAt": "27/11/2026",
+      "state": "open"
+    },
+    {
+      "id": "42406db491093c9979af89a6a7a48a72",
+      "title": "Business Development Manager",
+      "link": "https://career.zaptatech.com/job-detail/business-development-manager",
+      "location": "ZeeFrames Private Limited - Lahore",
+      "department": "Business Development - ZeeFrames",
+      "jobType": "",
+      "postedAt": "27/11/2026",
+      "state": "open"
+    },
+    {
+      "id": "dd1c905b67fc6a532134a1ddbc13fd4f",
+      "title": "Associate Business developer",
+      "link": "https://career.zaptatech.com/job-detail/associate-business-developer1",
+      "location": "ZAPTA Technologies Private Limited- Lahore",
+      "department": "Business Development - ZAPTA",
+      "jobType": "",
+      "postedAt": "27/11/2026",
+      "state": "open"
+    },
+    {
+      "id": "8856a9b30230d75fc32bdd685e3752ec",
+      "title": "Graphic Designer",
+      "link": "https://career.zaptatech.com/job-detail/graphic-designer",
+      "location": "ZAPTA Technologies Private Limited- Lahore",
+      "department": "Graphic Designer",
+      "jobType": "",
+      "postedAt": "27/11/2026",
       "state": "open"
     }
   ]

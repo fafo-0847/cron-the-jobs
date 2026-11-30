@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://cloudelligent.applytojob.com/apply",
-  "fetchedAt": "2026-11-29T16:31:04.000489+00:00",
+  "fetchedAt": "2026-11-30T20:30:56.877090+00:00",
   "state": "open",
   "jobs": [
     {
@@ -38,6 +38,26 @@
       "title": "Sr. AWS AI Engineer",
       "link": "https://cloudelligent.applytojob.com/apply/HzXEKApTsW/Sr-AWS-AI-Engineer",
       "location": "Karachi, Sindh, Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "bb65c3eb2c77de24147078338449824f",
+      "title": "Sr. AWS DevOps Engineer",
+      "link": "https://cloudelligent.applytojob.com/apply/OBh7RYBMjP/Sr-AWS-DevOps-Engineer",
+      "location": "Dallas, TX",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "55cf995e7b0d43fc1f8ae526255f45e9",
+      "title": "Sr. AWS DevOps Engineer",
+      "link": "https://cloudelligent.applytojob.com/apply/qUyWs2dTXl/Sr-AWS-DevOps-Engineer",
+      "location": "Austin, TX",
       "department": "",
       "jobType": "",
       "postedAt": "",

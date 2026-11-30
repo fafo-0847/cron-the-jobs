@@ -1,6 +1,6 @@
 {
   "sourceUrl": "http://www.wamolabs.com/api/jobs",
-  "fetchedAt": "2026-11-29T16:37:10.125481+00:00",
+  "fetchedAt": "2026-11-30T20:37:01.428974+00:00",
   "state": "open",
   "jobs": [
     {
@@ -118,6 +118,19 @@
       "state": "open",
       "commuteLocation": "Johar Town Near Doctor Hospital",
       "workStartTime": "12pm",
+      "isNightShift": true
+    },
+    {
+      "id": "447b4839b94d85e4f2a6beb11bae06f2",
+      "title": "Front Desk Receptionist",
+      "link": "",
+      "location": "Lahore, Pakistan",
+      "department": "",
+      "jobType": "Onsite",
+      "postedAt": "2026-10-20T09:42:55.570Z",
+      "state": "open",
+      "commuteLocation": "Johar Town",
+      "workStartTime": "1 pm",
       "isNightShift": true
     }
   ]

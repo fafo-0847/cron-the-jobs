@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://jobs.dubizzlelabs.com",
-  "fetchedAt": "2026-11-29T16:31:32.103497+00:00",
+  "fetchedAt": "2026-11-30T20:31:29.118455+00:00",
   "state": "open",
   "jobs": [
     {
@@ -71,16 +71,6 @@
       "department": "Software Quality Assurance",
       "jobType": "Full-Time",
       "postedAt": "2026-10-30T04:33:47.379Z",
-      "state": "open"
-    },
-    {
-      "id": "a9582e5d54346b1a55c2cd6661f68357",
-      "title": "SQA Engineer - Mobile",
-      "link": "https://dubizzlelabs.breezy.hr/p/33c122784a2f01-sqa-engineer-mobile",
-      "location": "Lahore, PK",
-      "department": "Software Quality Assurance",
-      "jobType": "Full-Time",
-      "postedAt": "2026-10-19T04:27:42.327Z",
       "state": "open"
     },
     {

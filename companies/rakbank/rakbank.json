@@ -1,8 +1,58 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-11-29T16:34:26.238898+00:00",
+  "fetchedAt": "2026-11-30T20:33:51.639317+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "295cfb788c0ebd4acf5e51e33e3a043b",
+      "title": "Relationship Manager",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/500",
+      "location": "DCO Corp.Office- 3rd  FLOOR",
+      "department": "",
+      "jobType": "On-site",
+      "postedAt": "2026-11-30",
+      "state": "open"
+    },
+    {
+      "id": "e430f2759d758991463375bc732a02d8",
+      "title": "Associate Vice President & Solution Architect-Wealth",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/998",
+      "location": "RAKBANK Corporate Office Dubai",
+      "department": "",
+      "jobType": "On-site",
+      "postedAt": "2026-11-30",
+      "state": "open"
+    },
+    {
+      "id": "60c077d378d5fc95b8f7c75f51ee0f00",
+      "title": "Customer Service Officer-Al Hamrah",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007",
+      "location": "Al Hamra Branch",
+      "department": "",
+      "jobType": "",
+      "postedAt": "2026-11-30",
+      "state": "open"
+    },
+    {
+      "id": "42000324b90debc1c9a43b8205da5bfb",
+      "title": "Customer Service Officer-Al Hamra",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1004",
+      "location": "Al Hamra Branch",
+      "department": "",
+      "jobType": "On-site",
+      "postedAt": "2026-11-30",
+      "state": "open"
+    },
+    {
+      "id": "42436352901af639eecbdd858802cb8a",
+      "title": "Customer Service Officer-Nakheel x2",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1005",
+      "location": "Al Nakheel Branch",
+      "department": "",
+      "jobType": "Hybrid",
+      "postedAt": "2026-11-30",
+      "state": "open"
+    },
     {
       "id": "6eb331688e073b77237001744abe4604",
       "title": "Branch Sales officer",
@@ -24,22 +74,12 @@
       "state": "open"
     },
     {
-      "id": "286ecd54b5ccc1e770d54c3ec10b9b12",
-      "title": "Customer Service Officer",
+      "id": "329332009c3fec4e434373b9d9834aa1",
+      "title": "Customer Service Officer-Al Manae",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008",
-      "location": "Fujairah Branch",
+      "location": "Al Mannei Branch",
       "department": "",
       "jobType": "",
-      "postedAt": "2026-11-26",
-      "state": "open"
-    },
-    {
-      "id": "63231f9294ac34260e5e701092e47476",
-      "title": "Senior  Team Leader - Personal Loans",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1010",
-      "location": "Omniah Tower",
-      "department": "",
-      "jobType": "On-site",
       "postedAt": "2026-11-26",
       "state": "open"
     },
@@ -88,16 +128,6 @@
       "title": "Business Development Manager - Commercial Elite Business Banking Liabilities",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/974",
       "location": "DCO Corp.Office- 3rd  FLOOR",
-      "department": "",
-      "jobType": "On-site",
-      "postedAt": "2026-11-24",
-      "state": "open"
-    },
-    {
-      "id": "e430f2759d758991463375bc732a02d8",
-      "title": "Associate Vice President & Solution Architect-Wealth",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/998",
-      "location": "RAKBANK Corporate Office Dubai",
       "department": "",
       "jobType": "On-site",
       "postedAt": "2026-11-24",
@@ -214,16 +244,6 @@
       "state": "open"
     },
     {
-      "id": "d585ed5ba1fe37af51813e10c1d216e5",
-      "title": "Associate Vice President \u2013 Solution Architect \u2013 Digital Assets",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/669",
-      "location": "RAK HQ - 3rd Floor",
-      "department": "",
-      "jobType": "Hybrid",
-      "postedAt": "2026-11-12",
-      "state": "open"
-    },
-    {
       "id": "99afb6d7a2117891d5faf94d1ef5078c",
       "title": "Senior Relationship Manager - Chinese Segment",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/970",
@@ -231,36 +251,6 @@
       "department": "",
       "jobType": "",
       "postedAt": "2026-11-12",
-      "state": "open"
-    },
-    {
-      "id": "92fa482acb327f73bb7ac39977abce80",
-      "title": "Platform Architect - Data Platform",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/566",
-      "location": "United Arab Emirates",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-11-11",
-      "state": "open"
-    },
-    {
-      "id": "2ecfcd96dc25a647ed1c3e83031c0ee6",
-      "title": "Vice President - Risk Analytics",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/836",
-      "location": "RAKBANK Corporate Office Dubai",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-11-06",
-      "state": "open"
-    },
-    {
-      "id": "77ee942d7a16d59ad02d1f670b7c2e1c",
-      "title": "Associate Vice President - Digital Assets Cybersecurity",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/840",
-      "location": "DCO Corp.Office- 10th  FLOOR",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-11-06",
       "state": "open"
     },
     {
@@ -274,16 +264,6 @@
       "state": "open"
     },
     {
-      "id": "f675a68bfee89b3487e2ac14f3ff92e4",
-      "title": "Associate Vice President & Solution Architect",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/829",
-      "location": "DCO Corp.Office- 1st  FLOOR",
-      "department": "",
-      "jobType": "Hybrid",
-      "postedAt": "2026-11-04",
-      "state": "open"
-    },
-    {
       "id": "c2979e7a692b0c1d0a51d51fe3c5f397",
       "title": "Associate Vice President \u2013 Digital Product Owner",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/953",
@@ -291,16 +271,6 @@
       "department": "",
       "jobType": "On-site",
       "postedAt": "2026-11-03",
-      "state": "open"
-    },
-    {
-      "id": "7385ba3533bcaa0f2c6217cd9dc440eb",
-      "title": "Lead Test Engineer",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/876",
-      "location": "DCO Corp.Office- 4th  FLOOR",
-      "department": "",
-      "jobType": "On-site",
-      "postedAt": "2026-11-02",
       "state": "open"
     },
     {
@@ -334,42 +304,12 @@
       "state": "open"
     },
     {
-      "id": "c50ff2dcb295f079520bb92b7db88d7a",
-      "title": "Collection Officer",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/938",
-      "location": "Al Qusais Branch",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-10-28",
-      "state": "open"
-    },
-    {
-      "id": "84d2bad9a94ec6cd1998a70449ac3ad9",
-      "title": "Senior Analyst (BI Developer)",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/942",
-      "location": "United Arab Emirates",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-10-28",
-      "state": "open"
-    },
-    {
       "id": "147927ae18ae8493eb66edc905ce48c6",
       "title": "Senior Data Scientist",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/948",
       "location": "DCO Corp.Office- 8th FLOOR",
       "department": "",
       "jobType": "Hybrid",
-      "postedAt": "2026-10-28",
-      "state": "open"
-    },
-    {
-      "id": "2bd6c8bee067e3f3f033b4d9a0256546",
-      "title": "Relationship Manager - Mortgages- Elite Banking",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/949",
-      "location": "Omniah Tower",
-      "department": "",
-      "jobType": "On-site",
       "postedAt": "2026-10-28",
       "state": "open"
     },
@@ -381,16 +321,6 @@
       "department": "",
       "jobType": "",
       "postedAt": "2026-10-27",
-      "state": "open"
-    },
-    {
-      "id": "515360f263e60d84d374b6ea9379fc4d",
-      "title": "Assistant Relationship Manager- SME Coverage",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/901",
-      "location": "Sultan Business Centre - FIRST FLOOR",
-      "department": "",
-      "jobType": "On-site",
-      "postedAt": "2026-10-22",
       "state": "open"
     },
     {
@@ -421,16 +351,6 @@
       "department": "",
       "jobType": "On-site",
       "postedAt": "2026-10-15",
-      "state": "open"
-    },
-    {
-      "id": "63f88d4ed85abd072b243fe0df09fa34",
-      "title": "Senior Relationship Manager - SME Acquisition",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/773",
-      "location": "Sultan Business Centre - FIRST FLOOR",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-10-14",
       "state": "open"
     },
     {
@@ -471,16 +391,6 @@
       "department": "",
       "jobType": "",
       "postedAt": "2026-10-08",
-      "state": "open"
-    },
-    {
-      "id": "d4dd13028c270361e5de85e90ef9c75a",
-      "title": "Relationship Officer General Insurance",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/539",
-      "location": "United Arab Emirates",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-10-06",
       "state": "open"
     },
     {
@@ -540,16 +450,6 @@
       "location": "DCO Corp.Office- 9th  FLOOR",
       "department": "",
       "jobType": "Hybrid",
-      "postedAt": "2026-09-14",
-      "state": "open"
-    },
-    {
-      "id": "98709114862f2f9190a188581e9ea6cf",
-      "title": "Dialer Management Lead",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/778",
-      "location": "RAK HQ - Ground Floor",
-      "department": "",
-      "jobType": "",
       "postedAt": "2026-09-14",
       "state": "open"
     },
@@ -641,16 +541,6 @@
       "department": "",
       "jobType": "On-site",
       "postedAt": "2026-07-28",
-      "state": "open"
-    },
-    {
-      "id": "df107801a8b992d78195f6a22017ff71",
-      "title": "Financial Analyst - Financial Planning & Analysis",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/495",
-      "location": "RAKBANK Corporate Office Dubai",
-      "department": "",
-      "jobType": "On-site",
-      "postedAt": "2026-07-16",
       "state": "open"
     },
     {

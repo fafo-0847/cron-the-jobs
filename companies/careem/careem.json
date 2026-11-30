@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/careem/departments",
-  "fetchedAt": "2026-11-29T16:30:33.645990+00:00",
+  "fetchedAt": "2026-11-30T20:30:41.449945+00:00",
   "state": "open",
   "jobs": [
     {
@@ -10,6 +10,15 @@
       "location": "Dubai, United Arab Emirates",
       "department": "Central Care Leadership",
       "postedAt": "2026-11-11T00:19:36-05:00",
+      "state": "open"
+    },
+    {
+      "id": "b0cfa754cd604430f97c0a00617223ae",
+      "title": "Senior Sales Associate",
+      "link": "https://boards.greenhouse.io/careem/jobs/8963300002?gh_jid=8963300002",
+      "location": "Amman, Jordan",
+      "department": "Food & Dineout Jordan",
+      "postedAt": "2026-11-30T05:23:10-05:00",
       "state": "open"
     },
     {

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?42414=%5B812046%5D&42414_format=17570&listFilterMode=1&folderRecordsPerPage=6&",
-  "fetchedAt": "2026-11-29T16:35:17.228612+00:00",
+  "fetchedAt": "2026-11-30T20:34:42.961769+00:00",
   "state": "open",
   "jobs": [
     {
@@ -9,6 +9,16 @@
       "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524585",
       "location": "Multiple Locations",
       "department": "Customer Services",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "30de46cc178fbebb3c62f35b1868070e",
+      "title": "Werkstudent*in - Renewal Sales Planner (m/w/d)",
+      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530632",
+      "location": "Multiple Locations",
+      "department": "Internal Services",
       "jobType": "",
       "postedAt": "",
       "state": "open"
@@ -49,16 +59,6 @@
       "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524586",
       "location": "Multiple Locations",
       "department": "Customer Services",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "49eee3c215ff3fbaf58f32ee17ae3726",
-      "title": "Power System Consultant - Karachi, Pakistan",
-      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526108",
-      "location": "Karachi, Sindh, Pakistan",
-      "department": "Engineering",
       "jobType": "",
       "postedAt": "",
       "state": "open"

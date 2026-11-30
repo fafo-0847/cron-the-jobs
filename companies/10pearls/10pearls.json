@@ -1,16 +1,26 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs?apikey=jB0b57gnKdU9rqBWvqQpxzITAPrHUFaz",
-  "fetchedAt": "2026-11-29T16:29:22.929479+00:00",
+  "fetchedAt": "2026-11-30T20:29:47.485880+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "fd3659d0bb4ef2ac33d10ce2ecb06dc7",
-      "title": "Staff/Senior Software Consultant - Data Engineer - Evening",
-      "link": "https://10pearls.resumatorsite.com/apply/CvQtza234x/job_20261128141520_IWTMOQ1CCNLEZXEX",
+      "id": "258e8dd677bcb1c433922012f816ebd3",
+      "title": "Senior Manager HR Shared Services",
+      "link": "https://10pearls.resumatorsite.com/apply/Xpjpf0ZZgj/job_20261130054806_REQQ7LQBGUWP2CET",
+      "location": "Lahore, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-11-30",
+      "state": "open"
+    },
+    {
+      "id": "a15acd8811337380f948323a0b059647",
+      "title": "Staff Data Consultant - (.NET / Angular / PostgresSQL)  - Evening Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/n2FCvM1Jj1/job_20261130101008_MINJABE9ZVAYELDM",
       "location": "Karachi, Lahore, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
-      "postedAt": "2026-11-28",
+      "postedAt": "2026-11-30",
       "state": "open"
     },
     {
@@ -47,7 +57,7 @@
       "id": "9122c19a75ad08e52a1557bd2fe43adc",
       "title": "Key Account Manager",
       "link": "https://10pearls.resumatorsite.com/apply/Fbx6clFPsQ/job_20261126165724_DOMLCJ5ZGYEHXIGZ",
-      "location": "Karachi, Lahore, Pakistan",
+      "location": "Karachi, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-11-26",
@@ -321,6 +331,16 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2022-06-03",
+      "state": "open"
+    },
+    {
+      "id": "fd3659d0bb4ef2ac33d10ce2ecb06dc7",
+      "title": "Staff/Senior Software Consultant - Data Engineer - Evening",
+      "link": "https://10pearls.resumatorsite.com/apply/CvQtza234x/job_20261128141520_IWTMOQ1CCNLEZXEX",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-11-28",
       "state": "open"
     },
     {
@@ -981,26 +1001,6 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2025-07-24",
-      "state": "open"
-    },
-    {
-      "id": "9e92ff27b274ff59cabbfcebbf840b5f",
-      "title": "Senior/Staff Software Consultant - NodeJS (Express/NestJS) - Afternoon Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/ajO6wt6Jpg/job_20250709141039_VZSCYRQ6CYUYR7N8",
-      "location": "Lahore, Karachi, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-07-09",
-      "state": "open"
-    },
-    {
-      "id": "aa3989fff9a159f6a41e9421c3a51e01",
-      "title": "Principal Software Consultant - React + React Native",
-      "link": "https://10pearls.resumatorsite.com/apply/9QaTT6sxLH/job_20250701074345_MCPJFQBBYPB0SZPB",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-07-01",
       "state": "open"
     }
   ]
