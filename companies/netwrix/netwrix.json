@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ats.rippling.com/en-GB/netwrix-corporation/jobs?page=0&jobBoardSlug=netwrix-corporation",
-  "fetchedAt": "2026-11-30T20:33:22.002021+00:00",
+  "fetchedAt": "2026-12-02T05:03:24.048149+00:00",
   "state": "open",
   "jobs": [
     {
@@ -134,22 +134,22 @@
       "state": "open"
     },
     {
-      "id": "d6f8b3b763622a0008b52700bef6be24",
-      "title": "Senior Staff Software Engineer — SaaS Platform & Cross-Product Architecture",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/3ff42596-d6a2-46d9-8a94-0d61fc5e842e",
-      "location": "Kraków, Poland",
+      "id": "ca595d7dfb503d1fbc68be45768928f4",
+      "title": "Senior Software Engineer (Full Stack Web Developer with Frontend Focus)",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/0af0fbc3-f634-42f8-890d-757bfa1dd2d1",
+      "location": "Pune, India",
       "department": "R&D",
-      "jobType": "ON_SITE",
+      "jobType": "REMOTE",
       "postedAt": "",
       "state": "open"
     },
     {
-      "id": "bf99edf801f8b2d8d95d3830a64cefd7",
+      "id": "d6f8b3b763622a0008b52700bef6be24",
       "title": "Senior Staff Software Engineer — SaaS Platform & Cross-Product Architecture",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/a07fbf81-cdc2-445e-a991-0c5cf9cfd0e8",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/3ff42596-d6a2-46d9-8a94-0d61fc5e842e",
       "location": "Pune, India",
       "department": "R&D",
-      "jobType": "REMOTE",
+      "jobType": "HYBRID",
       "postedAt": "",
       "state": "open"
     },
@@ -178,16 +178,6 @@
       "title": "Account Executive III - Federal",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/a6cf5161-a0b5-4278-95a2-91331ce11ae8",
       "location": "Washington, DC",
-      "department": "Sales",
-      "jobType": "REMOTE",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "1b5357ef9f7ac54ff2334d245b09445f",
-      "title": "Account Executive III - NJ or PA",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/f199919d-63d4-4232-81d7-2cba7207f0f0",
-      "location": "Remote (United States)",
       "department": "Sales",
       "jobType": "REMOTE",
       "postedAt": "",
@@ -284,9 +274,19 @@
       "state": "open"
     },
     {
-      "id": "67b858c183c977a1af0c75d1650160e6",
+      "id": "47397c581393752822c0601626c053e4",
       "title": "Technical Support Engineer",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/9c906e09-58f2-496f-9a69-d0eefcb80634",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/ca5e67a1-003e-4aa1-83db-59ebbc51c8e0",
+      "location": "Pakistan",
+      "department": "Technical Support",
+      "jobType": "HYBRID",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "ac7cefa0ed129328092ce370b939755b",
+      "title": "Technical Support Engineer",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/3f26e3ae-83bf-428a-a512-fc98e28c3dc7",
       "location": "Lahore, Pakistan",
       "department": "Technical Support",
       "jobType": "ON_SITE",
@@ -294,12 +294,12 @@
       "state": "open"
     },
     {
-      "id": "47397c581393752822c0601626c053e4",
+      "id": "67b858c183c977a1af0c75d1650160e6",
       "title": "Technical Support Engineer",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/ca5e67a1-003e-4aa1-83db-59ebbc51c8e0",
-      "location": "Pakistan",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/9c906e09-58f2-496f-9a69-d0eefcb80634",
+      "location": "Lahore, Pakistan",
       "department": "Technical Support",
-      "jobType": "HYBRID",
+      "jobType": "ON_SITE",
       "postedAt": "",
       "state": "open"
     }

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nakisa/jobs?content=true",
-  "fetchedAt": "2026-11-30T20:33:19.848517+00:00",
+  "fetchedAt": "2026-12-02T05:03:22.099514+00:00",
   "state": "open",
   "jobs": [
     {
@@ -37,8 +37,8 @@
       "state": "open"
     },
     {
-      "id": "e8e780fbe9c118cfcb2a727d901ddb26",
-      "title": "Senior Account Executive - Public Sector",
+      "id": "7b4fe884d4ab60287e0b47aa5a8b45cf",
+      "title": "Senior Account Executive, Public Sector",
       "link": "https://nakisa.com/career-opportunities/?gh_jid=4989032101",
       "location": "Ottawa, Ontario, Canada",
       "department": "Account Executives",
@@ -48,8 +48,8 @@
       "state": "open"
     },
     {
-      "id": "c7c91bd855eb44d98dfc7bc7da8a3a5a",
-      "title": "Software Developer - Applications",
+      "id": "26f3eed292ea034cf5b5a950554a3861",
+      "title": "Software Developer, Applications",
       "link": "https://nakisa.com/career-opportunities/?gh_jid=4965677101",
       "location": "Montréal, Quebec, Canada",
       "department": "Development",
@@ -59,8 +59,8 @@
       "state": "open"
     },
     {
-      "id": "8c66809c7c24055eb0a8808e4bc400af",
-      "title": "Software Developer - Platform",
+      "id": "185bc285ba377df7fd96d70b62a6a048",
+      "title": "Software Developer, Platform",
       "link": "https://nakisa.com/career-opportunities/?gh_jid=4941144101",
       "location": "Montréal, Quebec, Canada",
       "department": "R&D",

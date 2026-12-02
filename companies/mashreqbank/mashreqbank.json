@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://hcld.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,locationId=300000000300311,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-11-30T20:32:41.944998+00:00",
+  "fetchedAt": "2026-12-02T05:02:45.800931+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "b0e3bd30437e6f24625741372a0b5688",
+      "title": "Assistant Manager - Operations & Programs.COE PAK - Central Management.Operations Group-PAKCOE",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6974",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Fulltime office (FTO)",
+      "postedAt": "2026-12-01",
+      "state": "open"
+    },
+    {
+      "id": "21c644a62275430cfa0ce8b80bbc7311",
+      "title": "Dev Engineer (Frontend) MGN Pak -  Retail Banking Group",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7237",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-01",
+      "state": "open"
+    },
     {
       "id": "2af594fb0140d5960f89aa86e0b9b545",
       "title": "Senior Cash Management Product Manager- Global Transaction Banking",
@@ -11,16 +31,6 @@
       "department": "",
       "jobType": "Fulltime office (FTO)",
       "postedAt": "2026-11-30",
-      "state": "open"
-    },
-    {
-      "id": "2ab44840350ea7cf00efc948fa078b59",
-      "title": "Assistant Manager Compliance",
-      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6559",
-      "location": "Pakistan",
-      "department": "",
-      "jobType": "Remote work (RW)",
-      "postedAt": "2026-11-27",
       "state": "open"
     },
     {
@@ -180,16 +190,6 @@
       "location": "Pakistan",
       "department": "",
       "jobType": "Hybrid",
-      "postedAt": "2026-11-11",
-      "state": "open"
-    },
-    {
-      "id": "19b498d5cefb6facd522eba5ab09f839",
-      "title": "Manager \u2013 Pakistan FI Sales \u2013 CIBG.Karachi  FI - Sales - CBG.Corporate & Investment Banking Group",
-      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7277",
-      "location": "Pakistan",
-      "department": "",
-      "jobType": "Fulltime office (FTO)",
       "postedAt": "2026-11-11",
       "state": "open"
     },

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.overjet.com/careers",
-  "fetchedAt": "2026-11-30T20:33:38.140954+00:00",
+  "fetchedAt": "2026-12-02T05:03:39.714166+00:00",
   "state": "open",
   "jobs": [
     {
@@ -321,6 +321,16 @@
       "department": "R&D",
       "jobType": "FullTime",
       "postedAt": "2026-11-24T21:27:27.265+00:00",
+      "state": "open"
+    },
+    {
+      "id": "3519e77bb49aa6cdf135ccc687d5f703",
+      "title": "Account Executive, Federal Health",
+      "link": "https://jobs.ashbyhq.com/Overjet/dd0de23a-cac3-464b-a68b-881c95b9844b",
+      "location": "United States, Remote",
+      "department": "Sales & Marketing",
+      "jobType": "FullTime",
+      "postedAt": "2026-11-17T19:04:16.196+00:00",
       "state": "open"
     }
   ]

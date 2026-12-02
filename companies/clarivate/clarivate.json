@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-11-30T20:30:56.290037+00:00",
+  "fetchedAt": "2026-12-02T05:00:32.343040+00:00",
   "state": "open",
   "jobs": [
     {
@@ -191,17 +191,6 @@
       "state": "open"
     },
     {
-      "id": "9d611eb5cca6f7eb25904f2b08a9b6b1",
-      "title": "Quality Assurance Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ137206/Quality-Assurance-Engineer",
-      "location": "Jerusalem, Israel",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137206",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "3c50b881d3c72ea3578d63d798425aa0",
       "title": "Solutions Architect",
       "link": "https://careers.clarivate.com/job/JREQ136972/Solutions-Architect",
@@ -268,39 +257,6 @@
       "state": "open"
     },
     {
-      "id": "d5439e87e667fa1358ed35b9c0631eb2",
-      "title": "Senior Software Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ136483/Senior-Software-Engineer",
-      "location": "Noida, Uttar Pradesh, India",
-      "department": "Intellectual Property",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136483",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "5ba4dcce911cb4724b44cf824c4671b7",
-      "title": "Lead Platform Administrator - Oracle Fusion/Oracle EBS",
-      "link": "https://careers.clarivate.com/job/JREQ136845/Lead-Platform-Administrator-Oracle-Fusion-Oracle-EBS",
-      "location": "Karnātaka, India",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136845",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "7b6e842f2f3bea8a12432d109b4bc303",
-      "title": "Lead Software Engineer (Salesforce)",
-      "link": "https://careers.clarivate.com/job/JREQ136809/Lead-Software-Engineer-Salesforce",
-      "location": "Karnātaka, India",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136809",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "54180f362bcc85e961c83c6a15e46e85",
       "title": "Salesforce Admin - Business Systems Analyst",
       "link": "https://careers.clarivate.com/job/JREQ137104/Salesforce-Admin-Business-Systems-Analyst",
@@ -323,6 +279,39 @@
       "state": "open"
     },
     {
+      "id": "75197a2ab3c006f3491343f102fe4d92",
+      "title": "Lead Release Manager",
+      "link": "https://careers.clarivate.com/job/JREQ136831/Lead-Release-Manager",
+      "location": "Overland Park, Kansas, United States of America",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136831",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "04665f964ad3affda4f0bcefe160eb04",
+      "title": "Principal Enterprise Architect",
+      "link": "https://careers.clarivate.com/job/JREQ136830/Principal-Enterprise-Architect",
+      "location": "",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136830",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "7b6e842f2f3bea8a12432d109b4bc303",
+      "title": "Lead Software Engineer (Salesforce)",
+      "link": "https://careers.clarivate.com/job/JREQ136809/Lead-Software-Engineer-Salesforce",
+      "location": "Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136809",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "dd1ee13cec86fa7b71bad4b8a8036339",
       "title": "Technology Operations Analyst",
       "link": "https://careers.clarivate.com/job/JREQ137125/Technology-Operations-Analyst",
@@ -330,6 +319,17 @@
       "department": "IT Services",
       "jobType": "On-Site",
       "jobCode": "JREQ137125",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "d5439e87e667fa1358ed35b9c0631eb2",
+      "title": "Senior Software Engineer",
+      "link": "https://careers.clarivate.com/job/JREQ136483/Senior-Software-Engineer",
+      "location": "Noida, Uttar Pradesh, India",
+      "department": "Intellectual Property",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136483",
       "postedAt": "",
       "state": "open"
     }

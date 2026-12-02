@@ -1,8 +1,20 @@
 {
   "sourceUrl": "https://www.visionet.com/job",
-  "fetchedAt": "2026-11-30T20:37:00.552976+00:00",
+  "fetchedAt": "2026-12-02T05:06:50.643921+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "f6a0e3cc4313944418127312140a8f4c",
+      "title": "All",
+      "link": "https://www.visionet.com/job/computer-systems-analyst",
+      "location": "North America",
+      "department": "",
+      "jobType": "",
+      "experience": "2+ years",
+      "jobLevel": "Professional",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "9b98a5f1d8f1a4476d78510c16201bea",
       "title": "All",

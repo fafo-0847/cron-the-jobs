@@ -1,0 +1,162 @@
+[
+  {
+    "company": "asendia",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "asendia: fetchState failed: HTTP 404 for https://asendia.ai/jobs-board (page removed or site down)",
+    "details": [
+      "asendia: fetchState failed: HTTP 404 for https://asendia.ai/jobs-board (page removed or site down)"
+    ],
+    "oldJobCount": 12,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T04:59:50.593297+00:00"
+  },
+  {
+    "company": "barq",
+    "type": "zero_jobs",
+    "reason": "barq: careers page loaded but no roles parsed (layout changed?)",
+    "error": "barq: careers page loaded but no roles parsed (layout changed?)",
+    "details": [
+      "barq: careers page loaded but no roles parsed (layout changed?)"
+    ],
+    "oldJobCount": 3,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T04:59:59.319409+00:00"
+  },
+  {
+    "company": "cinnova",
+    "type": "zero_jobs",
+    "reason": "HTTP2 protocol error (often bot protection)",
+    "error": "Retrying https://careers.cinnova.pk/current-openings/ after transient failure (attempt 1/2): Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.cinnova.pk/current-openings/",
+    "details": [
+      "Retrying https://careers.cinnova.pk/current-openings/ after transient failure (attempt 1/2): Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.cinnova.pk/current-openings/",
+      "Failed to fetch cinnova: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.cinnova.pk/current-openings/",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=11 New=0"
+    ],
+    "oldJobCount": 11,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:00:21.715085+00:00"
+  },
+  {
+    "company": "curemd",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=20 New=0"
+    ],
+    "oldJobCount": 20,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:01:24.664535+00:00"
+  },
+  {
+    "company": "infotech",
+    "type": "zero_jobs",
+    "reason": "HTTP2 protocol error (often bot protection)",
+    "error": "infotech: fetchState failed: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://infotechgroup.com/jobs-at-infotech/",
+    "details": [
+      "infotech: fetchState failed: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://infotechgroup.com/jobs-at-infotech/"
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:02:20.096957+00:00"
+  },
+  {
+    "company": "ml1",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "ML1 careers page has no job board listing (Simple Job Board removed; old job URLs 404)",
+    "details": [
+      "ML1 careers page has no job board listing (Simple Job Board removed; old job URLs 404)"
+    ],
+    "oldJobCount": 6,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:03:21.864745+00:00"
+  },
+  {
+    "company": "qbatch",
+    "type": "zero_jobs",
+    "reason": "Domain does not resolve (DNS)",
+    "error": "qbatch: fetchState failed: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.qbatch.com/jobs",
+    "details": [
+      "qbatch: fetchState failed: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.qbatch.com/jobs"
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:03:50.442673+00:00"
+  },
+  {
+    "company": "tajir",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=1 New=0"
+    ],
+    "oldJobCount": 1,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:05:40.705685+00:00"
+  },
+  {
+    "company": "thingtrax",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "thingtrax: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
+    "details": [
+      "thingtrax: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:06:25.162199+00:00"
+  },
+  {
+    "company": "tkxel",
+    "type": "zero_jobs",
+    "reason": "HTTP 5xx server error",
+    "error": "Failed to fetch TKXEL jobs: HTTP 520 for https://careers.tkxel.com/jobs/ (page removed or site down)",
+    "details": [
+      "Failed to fetch TKXEL jobs: HTTP 520 for https://careers.tkxel.com/jobs/ (page removed or site down)"
+    ],
+    "oldJobCount": 35,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:06:29.229482+00:00"
+  },
+  {
+    "company": "tps",
+    "type": "zero_jobs",
+    "reason": "Failed to fetch TPS jobs: WebHR API error: ORG_NOT_FOUND (TPS careers widget on tpsworldwide.com/careers is also empty)",
+    "error": "Failed to fetch TPS jobs: WebHR API error: ORG_NOT_FOUND (TPS careers widget on tpsworldwide.com/careers is also empty)",
+    "details": [
+      "Failed to fetch TPS jobs: WebHR API error: ORG_NOT_FOUND (TPS careers widget on tpsworldwide.com/careers is also empty)"
+    ],
+    "oldJobCount": 17,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:06:30.661886+00:00"
+  },
+  {
+    "company": "xeven",
+    "type": "zero_jobs",
+    "reason": "HTTP 5xx server error",
+    "error": "Failed to fetch Xeven jobs: 502, message='Bad Gateway', url='https://www.xevensolutions.com/careers'",
+    "details": [
+      "Failed to fetch Xeven jobs: 502, message='Bad Gateway', url='https://www.xevensolutions.com/careers'"
+    ],
+    "oldJobCount": 6,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:07:00.227602+00:00"
+  },
+  {
+    "company": "xgrid",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "Failed to fetch xgrid jobs: xgrid Freshteam account not found (Freshteam 'invalid domain' page); xgrid.co/open-positions shows no jobs",
+    "details": [
+      "Failed to fetch xgrid jobs: xgrid Freshteam account not found (Freshteam 'invalid domain' page); xgrid.co/open-positions shows no jobs"
+    ],
+    "oldJobCount": 7,
+    "newJobCount": 0,
+    "failedAt": "2026-12-02T05:07:00.386536+00:00"
+  }
+]

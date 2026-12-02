@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ats.rippling.com/just-appraised-jobs/jobs",
-  "fetchedAt": "2026-11-30T20:32:28.277172+00:00",
+  "fetchedAt": "2026-12-02T05:02:32.416531+00:00",
   "state": "open",
   "jobs": [
     {
@@ -58,6 +58,16 @@
       "title": "Account Executive",
       "link": "https://ats.rippling.com/just-appraised-jobs/jobs/cdc6394e-7bfa-400a-93c1-7201d2ec3436",
       "location": "Remote (United States)",
+      "department": "Sales",
+      "jobType": "REMOTE",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "6f71a14a522e5f43e63fd4ceffb42628",
+      "title": "GTM Engineer",
+      "link": "https://ats.rippling.com/just-appraised-jobs/jobs/4d241b0d-a8c5-4909-b831-62646ad6bd25",
+      "location": "Remote (Seattle, Washington, US) / Remote (Vancouver, British Columbia, CA)",
       "department": "Sales",
       "jobType": "REMOTE",
       "postedAt": "",

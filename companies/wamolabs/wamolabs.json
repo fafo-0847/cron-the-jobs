@@ -1,8 +1,21 @@
 {
   "sourceUrl": "http://www.wamolabs.com/api/jobs",
-  "fetchedAt": "2026-11-30T20:37:01.428974+00:00",
+  "fetchedAt": "2026-12-02T05:06:51.690704+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "5640017bfe3e42a7fe6251e3fe0fe32a",
+      "title": "Fresh Graduates — MERN, Python, AI/ML",
+      "link": "",
+      "location": "Lahore, Pakistan",
+      "department": "",
+      "jobType": "Onsite",
+      "postedAt": "2025-12-08T21:26:08.768Z",
+      "state": "open",
+      "commuteLocation": "Johar Town, Lahore",
+      "workStartTime": "1PM",
+      "isNightShift": true
+    },
     {
       "id": "e045882aa221b19119124af789d37915",
       "title": "Business Development Executive",
@@ -27,19 +40,6 @@
       "state": "open",
       "commuteLocation": "Johar Town, Lahore",
       "workStartTime": "6pm onward",
-      "isNightShift": true
-    },
-    {
-      "id": "5640017bfe3e42a7fe6251e3fe0fe32a",
-      "title": "Fresh Graduates — MERN, Python, AI/ML",
-      "link": "",
-      "location": "Lahore, Pakistan",
-      "department": "",
-      "jobType": "Onsite",
-      "postedAt": "2025-12-08T21:26:08.768Z",
-      "state": "open",
-      "commuteLocation": "Johar Town, Lahore",
-      "workStartTime": "1PM",
       "isNightShift": true
     },
     {

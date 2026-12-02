@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-11-30T20:31:26.005587+00:00",
+  "fetchedAt": "2026-12-02T05:01:28.665045+00:00",
   "state": "open",
   "jobs": [
     {
@@ -37,19 +37,6 @@
       "department": "Cluster Head",
       "jobType": "Full-time",
       "postedAt": "2026-10-22",
-      "state": "open",
-      "experience": "Associate",
-      "education": "",
-      "isRemote": false
-    },
-    {
-      "id": "7b8f6b4f022396f9a8e49a491e2f33b1",
-      "title": "Associate Software Engineer - Open Stack",
-      "link": "https://apply.workable.com/j/99FA01AD28",
-      "location": "Lahore, Pakistan",
-      "department": "Muneeb Sheikh - Ahmed Wasim",
-      "jobType": "Full-time",
-      "postedAt": "2026-10-30",
       "state": "open",
       "experience": "Associate",
       "education": "",
@@ -479,6 +466,19 @@
       "department": "Cluster Head",
       "jobType": "",
       "postedAt": "2026-11-16",
+      "state": "open",
+      "experience": "",
+      "education": "",
+      "isRemote": false
+    },
+    {
+      "id": "ce0dc8c5a7bfc1fad2766b6837a8940a",
+      "title": "Video Editor",
+      "link": "https://apply.workable.com/j/7D7CD3E7DC",
+      "location": "Lahore, Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "2026-12-01",
       "state": "open",
       "experience": "",
       "education": "",

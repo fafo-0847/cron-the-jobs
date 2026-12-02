@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://www.alethia.ai/careers",
-  "fetchedAt": "2026-11-30T20:30:00.836586+00:00",
+  "fetchedAt": "2026-12-02T04:59:39.959103+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "0036361c46d6a2045f61fde7d2f5752a",
-      "title": "Generative AI / LLM Engineer",
+      "id": "e96135b26b8df703f00f8d95ad89c430",
+      "title": "AI/ML Engineer",
       "link": "",
       "location": "Onsite",
       "department": "AI",
@@ -14,8 +14,8 @@
       "state": "open"
     },
     {
-      "id": "4d91a97b18bcb8475413d8215c787dcf",
-      "title": "ML Engineer (CV / Gen AI)",
+      "id": "cfd42e8182a15411a712616a3c665c46",
+      "title": "AI Engineering Intern",
       "link": "",
       "location": "Onsite",
       "department": "AI",
@@ -24,28 +24,8 @@
       "state": "open"
     },
     {
-      "id": "1c3addf03a1bd36ef93c9ba25a0f5ecb",
-      "title": "Animator / AI Content Creator",
-      "link": "",
-      "location": "Onsite",
-      "department": "Design",
-      "jobType": "Full-Time",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "64dfba396a58ee3b246106ea39803918",
-      "title": "Growth Marketing Associate - AI",
-      "link": "",
-      "location": "Onsite",
-      "department": "Marketing",
-      "jobType": "Full-Time",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "1ce375629c00d47048198808ad4b409f",
-      "title": "Cyber Security Specialist (Junior-Mid Level)",
+      "id": "998f87b73ba35f785e46270fc23c787d",
+      "title": "Cyber Security Intern",
       "link": "",
       "location": "Onsite",
       "department": "Security",
@@ -54,21 +34,31 @@
       "state": "open"
     },
     {
-      "id": "a1f3b2fa1c84e8e0d82978db9c4ba587",
-      "title": "Computer Vision Intern",
+      "id": "73a719970050ce4e68ddbc6996f41bfe",
+      "title": "Cyber Security Engineer",
       "link": "",
       "location": "Onsite",
-      "department": "Internship",
+      "department": "Security",
       "jobType": "Full-Time",
       "postedAt": "",
       "state": "open"
     },
     {
-      "id": "170429002013f38afc61193bc668fedc",
-      "title": "AI Engineering Intern",
+      "id": "e983c05f6ce0ba46d79aee899307ebea",
+      "title": "AI Marketing Engineer",
       "link": "",
       "location": "Onsite",
-      "department": "Internship",
+      "department": "Marketing",
+      "jobType": "Full-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "c9afa116e44142f7cfbe65a7b38393de",
+      "title": "DevOps Engineer",
+      "link": "",
+      "location": "Onsite",
+      "department": "Engineering",
       "jobType": "Full-Time",
       "postedAt": "",
       "state": "open"

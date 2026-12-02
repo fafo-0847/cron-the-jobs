@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.bat.com/en/search-jobs/Pakistan/1045/2/1168579/30/70/50/2",
-  "fetchedAt": "2026-11-30T20:30:28.951961+00:00",
+  "fetchedAt": "2026-12-02T05:00:05.933182+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "c6f48941a62608dc7fbcb9fcf5329f96",
+      "title": "D&A Regional Manager - APMEA",
+      "link": "https://careers.bat.com/en/job/lahore/d-and-a-regional-manager-apmea/1045/47392976128",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "18b98a917c1906befd6232fc1a85716f",
       "title": "Senior Comms Manager",
@@ -38,16 +48,6 @@
       "title": "Team Lead - Velo",
       "link": "https://careers.bat.com/en/job/jhelum/team-lead-velo/1045/46865910720",
       "location": "Jhelum, Punjab",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "f13c8d0868f1d82fdede591f760648bd",
-      "title": "Key Accounts Executive",
-      "link": "https://careers.bat.com/en/job/islamabad/key-accounts-executive/1045/46439516480",
-      "location": "Islamabad, Islamabad",
       "department": "",
       "jobType": "",
       "postedAt": "",

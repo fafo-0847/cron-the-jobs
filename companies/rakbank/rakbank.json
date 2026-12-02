@@ -1,16 +1,46 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-11-30T20:33:51.639317+00:00",
+  "fetchedAt": "2026-12-02T05:03:54.637671+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "295cfb788c0ebd4acf5e51e33e3a043b",
-      "title": "Relationship Manager",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/500",
-      "location": "DCO Corp.Office- 3rd  FLOOR",
+      "id": "ff4bf1269b37af55c32b3d3f7c10ce49",
+      "title": "Relationship Manager - Elite Banking",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/408",
+      "location": "Marina Plaza",
       "department": "",
       "jobType": "On-site",
-      "postedAt": "2026-11-30",
+      "postedAt": "2026-12-01",
+      "state": "open"
+    },
+    {
+      "id": "8250b977dd33b29e45c29e34175092dc",
+      "title": "Associate Vice President - Data Governance",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/806",
+      "location": "DCO Corp.Office- 8th FLOOR",
+      "department": "",
+      "jobType": "On-site",
+      "postedAt": "2026-12-01",
+      "state": "open"
+    },
+    {
+      "id": "5df0b226d7dfa33990db7d38635e4833",
+      "title": "Vice President - Collections Strategy",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/831",
+      "location": "DCO Corp.Office- 8th FLOOR",
+      "department": "",
+      "jobType": "Hybrid",
+      "postedAt": "2026-12-01",
+      "state": "open"
+    },
+    {
+      "id": "ff4bf71d9ae24919f479f3baa8efacec",
+      "title": "Customer Service Officer",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025",
+      "location": "Shaam Branch - GROUND FLOOR",
+      "department": "",
+      "jobType": "On-site",
+      "postedAt": "2026-12-01",
       "state": "open"
     },
     {
@@ -20,36 +50,6 @@
       "location": "RAKBANK Corporate Office Dubai",
       "department": "",
       "jobType": "On-site",
-      "postedAt": "2026-11-30",
-      "state": "open"
-    },
-    {
-      "id": "60c077d378d5fc95b8f7c75f51ee0f00",
-      "title": "Customer Service Officer-Al Hamrah",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007",
-      "location": "Al Hamra Branch",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-11-30",
-      "state": "open"
-    },
-    {
-      "id": "42000324b90debc1c9a43b8205da5bfb",
-      "title": "Customer Service Officer-Al Hamra",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1004",
-      "location": "Al Hamra Branch",
-      "department": "",
-      "jobType": "On-site",
-      "postedAt": "2026-11-30",
-      "state": "open"
-    },
-    {
-      "id": "42436352901af639eecbdd858802cb8a",
-      "title": "Customer Service Officer-Nakheel x2",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1005",
-      "location": "Al Nakheel Branch",
-      "department": "",
-      "jobType": "Hybrid",
       "postedAt": "2026-11-30",
       "state": "open"
     },
@@ -71,26 +71,6 @@
       "department": "",
       "jobType": "On-site",
       "postedAt": "2026-11-27",
-      "state": "open"
-    },
-    {
-      "id": "329332009c3fec4e434373b9d9834aa1",
-      "title": "Customer Service Officer-Al Manae",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008",
-      "location": "Al Mannei Branch",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-11-26",
-      "state": "open"
-    },
-    {
-      "id": "d8933dde0eb92840f30c93300fa19122",
-      "title": "Digital PRO",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1011",
-      "location": "Al Dhait Branch",
-      "department": "",
-      "jobType": "On-site",
-      "postedAt": "2026-11-26",
       "state": "open"
     },
     {

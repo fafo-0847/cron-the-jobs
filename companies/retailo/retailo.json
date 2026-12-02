@@ -1,28 +1,8 @@
 {
   "sourceUrl": "https://retailo.zohorecruit.com/jobs/Careers",
-  "fetchedAt": "2026-11-30T20:34:03.859331+00:00",
+  "fetchedAt": "2026-12-02T05:04:07.435708+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "fa32acd02e22ceae2f8c77697268f62a",
-      "title": "Full Stack Developer",
-      "link": "https://retailo.zohorecruit.com/jobs/Careers/605534000021401123/Full-Stack-Developer?source=CareerSite",
-      "location": "Islamabad, Punjab, Pakistan",
-      "department": "",
-      "jobType": "Full time",
-      "postedAt": "04/24/2025",
-      "state": "open"
-    },
-    {
-      "id": "fa8ce54060f5761c3a0cd0f118607dcc",
-      "title": "Senior Backend JS Developer",
-      "link": "https://retailo.zohorecruit.com/jobs/Careers/605534000007077393/Senior-Backend-JS-Developer?source=CareerSite",
-      "location": "Islamabad, Islamabad, Pakistan 4-5 years",
-      "department": "",
-      "jobType": "Full time",
-      "postedAt": "04/29/2025",
-      "state": "open"
-    },
     {
       "id": "742d94479dacbae8628069cf92a5c3e1",
       "title": "Senior Front-end JS Developer",
@@ -41,6 +21,26 @@
       "department": "",
       "jobType": "Full time",
       "postedAt": "07/07/2025",
+      "state": "open"
+    },
+    {
+      "id": "fa32acd02e22ceae2f8c77697268f62a",
+      "title": "Full Stack Developer",
+      "link": "https://retailo.zohorecruit.com/jobs/Careers/605534000021401123/Full-Stack-Developer?source=CareerSite",
+      "location": "Islamabad, Punjab, Pakistan",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "04/24/2025",
+      "state": "open"
+    },
+    {
+      "id": "fa8ce54060f5761c3a0cd0f118607dcc",
+      "title": "Senior Backend JS Developer",
+      "link": "https://retailo.zohorecruit.com/jobs/Careers/605534000007077393/Senior-Backend-JS-Developer?source=CareerSite",
+      "location": "Islamabad, Islamabad, Pakistan 4-5 years",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "04/29/2025",
       "state": "open"
     },
     {

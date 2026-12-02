@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-11-30T20:33:19.780219+00:00",
+  "fetchedAt": "2026-12-02T05:03:22.032340+00:00",
   "state": "open",
   "jobs": [
     {
@@ -28,15 +28,6 @@
       "location": "United States - Remote",
       "department": "Billing/Collections",
       "postedAt": "2026-11-23T13:00:16-05:00",
-      "state": "open"
-    },
-    {
-      "id": "a55e06d67760ad8ccad0bf6d751f4481",
-      "title": "Technical Support Engineer",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/6903824002",
-      "location": "Hybrid - Islamabad & Lahore",
-      "department": "Customer Support (CSP)",
-      "postedAt": "2026-11-16T13:23:43-05:00",
       "state": "open"
     },
     {
@@ -274,12 +265,12 @@
       "state": "open"
     },
     {
-      "id": "1ed6646edf0bb527fb121f0622d775a8",
-      "title": "Engineering Manager - Data Science",
+      "id": "32b236a31042778d22de5ede7f66daf2",
+      "title": "Tech Lead Manager, Applied Science",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8933774002",
       "location": "Hybrid - Bangalore",
       "department": "Financial Products Eng",
-      "postedAt": "2026-11-30T04:52:59-05:00",
+      "postedAt": "2026-12-01T23:53:21-05:00",
       "state": "open"
     },
     {
@@ -319,30 +310,21 @@
       "state": "open"
     },
     {
-      "id": "5035c8c9527fdc70e231004134036888",
-      "title": "Financial Product Specialist II (Mid-Market)",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8856330002",
-      "location": "Pakistan - Remote",
-      "department": "Financial Products S&M",
-      "postedAt": "2026-11-19T15:33:27-05:00",
-      "state": "open"
-    },
-    {
-      "id": "0a7d377f2a45cb05e7611ae0aae8d3e9",
-      "title": "Financial Product Specialist II",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8938072002",
-      "location": "Remote - Islamabad & Lahore",
-      "department": "Financial Products S&M",
-      "postedAt": "2026-11-19T15:33:54-05:00",
-      "state": "open"
-    },
-    {
       "id": "b1cfaafb58157e566c0bd6c16c5d1f39",
       "title": "Business Strategy and Operations Analyst II (RevOps)",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/7761424002",
       "location": "Pakistan - Islamabad",
       "department": "GTM Strategy and Sales Operations",
       "postedAt": "2026-11-16T13:23:43-05:00",
+      "state": "open"
+    },
+    {
+      "id": "c65c71237600932320074f84ca028c98",
+      "title": "Senior Project Manager - Services",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8372084002",
+      "location": "Pakistan - Remote",
+      "department": "GTM Strategy and Sales Operations",
+      "postedAt": "2026-12-01T10:27:49-05:00",
       "state": "open"
     },
     {
@@ -805,24 +787,6 @@
       "state": "open"
     },
     {
-      "id": "ddca235e204531a6fe1db54f95993bf4",
-      "title": "Sales Operations Manager, Implementation",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8697087002",
-      "location": "United States - Remote",
-      "department": "Post Sale Operations",
-      "postedAt": "2026-11-25T10:31:15-05:00",
-      "state": "open"
-    },
-    {
-      "id": "ad24c63aeaa06b81580ed48777da363c",
-      "title": "Sales Operations Manager, Implementation",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8841992002",
-      "location": "Canada - Remote",
-      "department": "Post Sale Operations",
-      "postedAt": "2026-11-25T10:31:15-05:00",
-      "state": "open"
-    },
-    {
       "id": "6671993c95ce2a93530438259d62acf0",
       "title": "Staff Product Manager",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8191727002",
@@ -913,6 +877,15 @@
       "state": "open"
     },
     {
+      "id": "d5e9e810c7205ae5078f2bcb77cc449f",
+      "title": "Senior Regional Partnership Manager",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8738124002",
+      "location": "Mexico City - Hybrid",
+      "department": "Sales",
+      "postedAt": "2026-12-01T18:00:09-05:00",
+      "state": "open"
+    },
+    {
       "id": "20d63952dec0723e28156b3f82570a52",
       "title": "Regional Sales Manager, Account Management",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8958842002",
@@ -928,6 +901,15 @@
       "location": "Canada - Remote",
       "department": "Sales Canada",
       "postedAt": "2026-11-19T15:31:54-05:00",
+      "state": "open"
+    },
+    {
+      "id": "871b7d1e63e7500c094e62cd6c223de3",
+      "title": "Strategic Account Executive",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8646205002",
+      "location": "Canada - Remote",
+      "department": "Sales Canada",
+      "postedAt": "2026-12-01T18:08:56-05:00",
       "state": "open"
     },
     {
@@ -1480,12 +1462,12 @@
       "state": "open"
     },
     {
-      "id": "5e3e85ce749cc99a7cc4649a2969b66f",
-      "title": "Staff Software Engineer, Backend",
+      "id": "407d83a05da6bc7057c07733269d29b4",
+      "title": "Software Engineer, Backend",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8651445002",
       "location": "Hybrid - San Francisco, California",
       "department": "Software Engineering",
-      "postedAt": "2026-11-20T02:41:18-05:00",
+      "postedAt": "2026-12-01T18:16:11-05:00",
       "state": "open"
     },
     {
@@ -1638,7 +1620,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8889315002",
       "location": "Mexico City - Hybrid",
       "department": "Supply Chain",
-      "postedAt": "2026-11-16T13:23:43-05:00",
+      "postedAt": "2026-12-01T15:01:42-05:00",
       "state": "open"
     },
     {

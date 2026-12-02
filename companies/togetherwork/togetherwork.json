@@ -1,8 +1,30 @@
 {
   "sourceUrl": "https://www.togetherwork.com/jobs/togetherwork/",
-  "fetchedAt": "2026-11-30T20:36:39.220958+00:00",
+  "fetchedAt": "2026-12-02T05:06:30.302098+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "f33bdeff338da1473c0e948dc52df8e7",
+      "title": "Delivery Product Manager – Payments & Marketplace",
+      "link": "https://www.togetherwork.com/jobs/togetherwork/delivery-product-manager-payments-marketplace/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "description": "Delivery Product Manager – Payments & Marketplace Department: Product Reports To: Vice President of Product and Strategy – Platform Location: Austin, TX (Hybrid Preferred; Travel Required)   Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, […]",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "f9f379c2ec1a62dcb24a89909b4550c6",
+      "title": "Delivery Manager",
+      "link": "https://www.togetherwork.com/jobs/togetherwork/delivery-manager/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "description": "Delivery Manager Department: Product Reports To: Vice President of Product & Strategy Location: Austin, TX (Hybrid Required 2 days/week)   Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, including but not limited to OPT, STEM […]",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "ec8a3c5a39e283857532ff97b889f9c2",
       "title": "Senior Full Stack Engineer",
@@ -81,28 +103,6 @@
       "state": "open"
     },
     {
-      "id": "22a6d1aba95183beb2a43340817f400b",
-      "title": "Customer Support Representative",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/customer-support-representative/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Customer Support Representative Location: Remote, with Eastern Standard Time coverage preferredType: Full-Time About Us TogetherWork provides software solutions that help organizations manage their operations and better serve their communities. Doubleknot is a SaaS platform supporting organizations such as museums, parks, and youth-serving nonprofits. Our customers rely on Doubleknot to support important operational activities, and our support team […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "d6943e02085e9b1fc376a1e575389131",
-      "title": "Operations and Systems Support Specialist",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/operations-and-systems-support-specialist/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Operations and Systems Support Specialist Location: Remote (US) The Operations and Systems Support Specialist supports Kesef’s bookkeeping business systems while ensuring the accuracy, integrity, and security of organizational and client data. This role serves as a resource for supporting financial reporting, data coordination, AI/automation initiatives, and system needs. This position requires strong communication skills, initiative, […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "728593b3e364f28d035f809cda621fb0",
       "title": "Client Accounting Manager",
       "link": "https://www.togetherwork.com/jobs/togetherwork/client-accounting-manager/",
@@ -147,28 +147,6 @@
       "state": "open"
     },
     {
-      "id": "c3756390a3a87edd91009519abd9d0bc",
-      "title": "Solutions Consultant",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/solutions-consultant/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Solution Consultant  Location: Austin, TX (Hybrid), OR remote (US) What You’ll Do: The solution consultant will work with clients to help leverage their investment in our technologies. The ideal candidate will be able to assist association clients to achieve their technology goals using methodologies that are consistent with our technology roadmap. Successful candidate will have […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "e7d1def58aa5ae1366dd6ded9d23c89d",
-      "title": "Content Writer",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/content-writer/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Content Writer Location: Remote (US) As Content Writer, you create compelling, accurate alumni communications that reflect each client’s voice, goals, and specifications. You manage content from interview preparation and outreach through writing and delivery, collaborating closely with Alumni Communication Consultants, Editors, and Designers to produce high-quality work. What You’ll Do:  Create and produce high-quality alumni […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "a005334f79edbe8703078adc67962a82",
       "title": "Project Manager",
       "link": "https://www.togetherwork.com/jobs/togetherwork/project-manager/",
@@ -187,17 +165,6 @@
       "department": "",
       "jobType": "",
       "description": "Customer Onboarding Specialist  Location: Austin, TX (Hybrid) or Remote (US) The Customer Onboarding Specialist is responsible for guiding new customers through a structured, high-quality onboarding experience that enables successful adoption, early value realization, and a smooth transition into ongoing support and success models. This role operates within the Professional Services & Onboarding organization and plays […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "a2a4f198042d41b1c620d99b9c9c22e3",
-      "title": "Client Solutions Manager",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/client-solutions-manager/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Client Solutions Manager Location: Remote (U.S.-based) Type: Full-time About Us At TogetherWork, we empower mission-driven organizations with cutting-edge software solutions. Our clients include some of the world’s most impactful nonprofits—like the ASPCA (American Society for the Prevention of Cruelty to Animals), ACLU (American Civil Liberties Union), and International Rescue Committee. We’re passionate about helping them […]",
       "postedAt": "",
       "state": "open"
     },
