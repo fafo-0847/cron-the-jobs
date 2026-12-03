@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-02T05:03:22.032340+00:00",
+  "fetchedAt": "2026-12-03T09:26:22.463368+00:00",
   "state": "open",
   "jobs": [
     {
@@ -288,7 +288,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8917785002",
       "location": "Pakistan - Remote",
       "department": "Financial Products G&A",
-      "postedAt": "2026-11-19T15:33:51-05:00",
+      "postedAt": "2026-12-02T08:01:55-05:00",
       "state": "open"
     },
     {
@@ -328,12 +328,12 @@
       "state": "open"
     },
     {
-      "id": "50f8639aa285da16e9d55a12450c8f96",
-      "title": "Business Strategy & Operations Analyst II",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8686675002",
+      "id": "1fe23b4e443aafa2a573c842d0c5ad00",
+      "title": "Business Strategy & Operations Analyst II (RevOps)",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8776674002",
       "location": "Hybrid - Lahore",
       "department": "GTM Strategy and Sales Operations",
-      "postedAt": "2026-11-19T15:32:49-05:00",
+      "postedAt": "2026-12-02T11:52:53-05:00",
       "state": "open"
     },
     {
@@ -369,7 +369,16 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8949125002",
       "location": "United States - Remote",
       "department": "GTM Strategy and Sales Operations",
-      "postedAt": "2026-11-20T16:08:26-05:00",
+      "postedAt": "2026-12-02T12:40:49-05:00",
+      "state": "open"
+    },
+    {
+      "id": "7de832b9099fdc0e68eaf1f3fdf3ddaf",
+      "title": "Sales Compliance Analyst I",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8964041002",
+      "location": "Remote - Islamabad",
+      "department": "GTM Strategy and Sales Operations",
+      "postedAt": "2026-12-02T09:14:55-05:00",
       "state": "open"
     },
     {
@@ -720,7 +729,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8958621002",
       "location": "United States - Remote",
       "department": "Marketing",
-      "postedAt": "2026-11-30T09:25:41-05:00",
+      "postedAt": "2026-12-02T13:05:46-05:00",
       "state": "open"
     },
     {
@@ -909,7 +918,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8646205002",
       "location": "Canada - Remote",
       "department": "Sales Canada",
-      "postedAt": "2026-12-01T18:08:56-05:00",
+      "postedAt": "2026-12-02T12:41:02-05:00",
       "state": "open"
     },
     {
@@ -945,7 +954,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8927045002",
       "location": "Canada - Remote",
       "department": "Sales Canada",
-      "postedAt": "2026-11-23T18:18:13-05:00",
+      "postedAt": "2026-12-02T15:46:16-05:00",
       "state": "open"
     },
     {
@@ -1462,12 +1471,12 @@
       "state": "open"
     },
     {
-      "id": "407d83a05da6bc7057c07733269d29b4",
-      "title": "Software Engineer, Backend",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8651445002",
-      "location": "Hybrid - San Francisco, California",
+      "id": "00dee0aa1e23e14f77365f018f9fc2eb",
+      "title": "Senior Technical Program Manager - Cloud Software",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8651586002",
+      "location": "Hybrid - San Francisco, California; Hybrid - Seattle",
       "department": "Software Engineering",
-      "postedAt": "2026-12-01T18:16:11-05:00",
+      "postedAt": "2026-12-02T09:46:53-05:00",
       "state": "open"
     },
     {
@@ -1701,7 +1710,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8951503002",
       "location": "United States - Remote",
       "department": "Trial Installations",
-      "postedAt": "2026-11-20T13:02:45-05:00",
+      "postedAt": "2026-12-02T12:59:13-05:00",
       "state": "open"
     },
     {
@@ -1710,7 +1719,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8951505002",
       "location": "United States - Remote",
       "department": "Trial Installations",
-      "postedAt": "2026-11-19T12:58:41-05:00",
+      "postedAt": "2026-12-02T12:58:48-05:00",
       "state": "open"
     }
   ]

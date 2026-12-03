@@ -1,8 +1,48 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs?apikey=jB0b57gnKdU9rqBWvqQpxzITAPrHUFaz",
-  "fetchedAt": "2026-12-02T04:59:27.075945+00:00",
+  "fetchedAt": "2026-12-03T09:23:08.272621+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "ed56d109ed8bc2931a37e04d2ba53686",
+      "title": "Data and AI Digital Transformation Consultant - Morning Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/yPXH9TJVXw/job_20261203025713_KLJTXTNJNABEXR0D",
+      "location": "Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-03",
+      "state": "open"
+    },
+    {
+      "id": "6dbfe06fbb26aabf560fc0e3075e3a22",
+      "title": "Senior AI Infrastructure Engineer - Afternoon",
+      "link": "https://10pearls.resumatorsite.com/apply/MkFNvCYpYc/job_20261202121842_5RKCH43KGGI8XNRS",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-02",
+      "state": "open"
+    },
+    {
+      "id": "7b1e7c3abbe1870e2a444d017be5db4a",
+      "title": "Senior Full-Stack Developer",
+      "link": "https://10pearls.resumatorsite.com/apply/c4KqYz7cGQ/job_20261202090833_4UP9D0CZZPQUWM9A",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-02",
+      "state": "open"
+    },
+    {
+      "id": "c0e35379356e4c2d1fff49d91ca8c39d",
+      "title": "Senior Marketing Data Analyst - Afternoon Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/3CFGCjmF8O/job_20261202134359_T89XBQ1EISS9HFRV",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-02",
+      "state": "open"
+    },
     {
       "id": "258e8dd677bcb1c433922012f816ebd3",
       "title": "Senior Manager HR Shared Services",
@@ -297,7 +337,7 @@
       "id": "8f3cf788c2922bf94b26c54ebb1dee0f",
       "title": "Senior Technical Project Manager",
       "link": "https://10pearls.resumatorsite.com/apply/xflQh1hH7Z/job_20240503073633_T48N0CLJIV2LWEDV",
-      "location": "Karachi, Pakistan",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2024-05-03",
@@ -961,46 +1001,6 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2025-10-03",
-      "state": "open"
-    },
-    {
-      "id": "908db7a2ae7f57f09548537debc12f07",
-      "title": "Senior Data Analyst",
-      "link": "https://10pearls.resumatorsite.com/apply/1iZ9dFj3TD/job_20250930072635_OO9ODZEMUC19FPZM",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-09-30",
-      "state": "open"
-    },
-    {
-      "id": "811a36d359b943703c84e66d92ad5d60",
-      "title": "Senior Test Consultant - Manual",
-      "link": "https://10pearls.resumatorsite.com/apply/x3wxMC7MOS/job_20250926095140_UHGGYWG4R1UXXEXF",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-09-26",
-      "state": "open"
-    },
-    {
-      "id": "0e5844bffe95af4a27add702d4d089f3",
-      "title": "Staff/Senior Software Consultant - Python - Afternoon Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/ULSi3VqPbG/job_20250918101034_8STW3G0VBK5WQ6SX",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-09-18",
-      "state": "open"
-    },
-    {
-      "id": "61beb57e74da004f1bdb1eeeee95ca69",
-      "title": "Manager Marketing",
-      "link": "https://10pearls.resumatorsite.com/apply/JA66NAq0Qi/job_20250724114555_WCRYF60KNMDPJ8IR",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-07-24",
       "state": "open"
     }
   ]

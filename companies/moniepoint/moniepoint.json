@@ -1,19 +1,8 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/moniepoint/jobs?content=true",
-  "fetchedAt": "2026-12-02T05:03:21.957728+00:00",
+  "fetchedAt": "2026-12-03T09:26:22.338571+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "c831f596f188ab5ced819b3587b296a5",
-      "title": "Analytics Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
-      "location": "Remote, Spain",
-      "department": "Marketing & Sales",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-07-30T09:06:28-04:00",
-      "state": "open"
-    },
     {
       "id": "d01dbcb1d26d09960533babe3bece555",
       "title": "Analytics Manager",
@@ -45,6 +34,17 @@
       "jobType": "",
       "requisitionId": null,
       "postedAt": "2026-09-15T04:43:27-04:00",
+      "state": "open"
+    },
+    {
+      "id": "c831f596f188ab5ced819b3587b296a5",
+      "title": "Analytics Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
+      "location": "Remote, Spain",
+      "department": "Marketing & Sales",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-07-30T09:06:28-04:00",
       "state": "open"
     },
     {
@@ -89,17 +89,6 @@
       "jobType": "",
       "requisitionId": "1641",
       "postedAt": "2026-11-30T08:31:23-05:00",
-      "state": "open"
-    },
-    {
-      "id": "8eb0c2c1090a3c15612172369ec8aefc",
-      "title": "Branch Experience Manager - Kaduna",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054840101",
-      "location": "Kaduna, Nigeria",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1640",
-      "postedAt": "2026-11-30T08:31:47-05:00",
       "state": "open"
     },
     {
@@ -202,6 +191,17 @@
       "state": "open"
     },
     {
+      "id": "a1b3fe8ba85a535cc5f6740cd5699b78",
+      "title": "E-Business Control Officer",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4378144101",
+      "location": "Remote, Nigeria",
+      "department": "Moniepoint MFB",
+      "jobType": "",
+      "requisitionId": "979",
+      "postedAt": "2024-08-09T19:22:46-04:00",
+      "state": "open"
+    },
+    {
       "id": "0945010c5fba241349f3d2911496a1a5",
       "title": "Field Credit Officer (Edo North, Central and Ovia)",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5014860101",
@@ -210,17 +210,6 @@
       "jobType": "",
       "requisitionId": "1616",
       "postedAt": "2026-10-23T09:45:00-04:00",
-      "state": "open"
-    },
-    {
-      "id": "88e6b80579960bb80aabef12080ea7c7",
-      "title": "Field Credit Officer (Ekiti North)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4983218101",
-      "location": "Ekiti, Nigeria",
-      "department": "Field Credit and Verification",
-      "jobType": "",
-      "requisitionId": "1596",
-      "postedAt": "2026-09-23T10:45:28-04:00",
       "state": "open"
     },
     {
@@ -356,47 +345,14 @@
       "state": "open"
     },
     {
-      "id": "fa33b7ce6890ffc321ef08ea1d5a69d1",
-      "title": "Implementation Officer (Abia)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4931500101",
-      "location": "Abia, Nigeria",
-      "department": "Moniebook Business Management Tools",
-      "jobType": "",
-      "requisitionId": "1434",
-      "postedAt": "2026-07-18T21:18:19-04:00",
-      "state": "open"
-    },
-    {
-      "id": "8b42a0dc14fa1d76339de67a0b693d12",
-      "title": "Implementation Officer (Enugu)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4931501101",
-      "location": "Enugu, Nigeria",
-      "department": "Moniebook Business Management Tools",
-      "jobType": "",
-      "requisitionId": "1434",
-      "postedAt": "2026-07-18T21:18:21-04:00",
-      "state": "open"
-    },
-    {
-      "id": "214a75b67732da4a5144514cd4de7c2d",
-      "title": "Implementation Officer (Lagos)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4827872101",
-      "location": "Lagos, Nigeria",
-      "department": "Moniebook Business Management Tools",
-      "jobType": "",
-      "requisitionId": "1430",
-      "postedAt": "2026-04-01T03:11:53-04:00",
-      "state": "open"
-    },
-    {
-      "id": "30dc1ea794dba19ebf173916ce259101",
+      "id": "79da89db960bb1c7f8f49c9ad9a90485",
       "title": "Performance Marketing Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4244613101",
-      "location": "Remote, Spain",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5017181101",
+      "location": "Remote, Poland",
       "department": "Digital Marketing",
       "jobType": "",
       "requisitionId": "820",
-      "postedAt": "2023-11-09T07:20:28-05:00",
+      "postedAt": "2026-10-27T04:16:46-04:00",
       "state": "open"
     },
     {
@@ -411,14 +367,14 @@
       "state": "open"
     },
     {
-      "id": "79da89db960bb1c7f8f49c9ad9a90485",
+      "id": "30dc1ea794dba19ebf173916ce259101",
       "title": "Performance Marketing Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5017181101",
-      "location": "Remote, Poland",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4244613101",
+      "location": "Remote, Spain",
       "department": "Digital Marketing",
       "jobType": "",
       "requisitionId": "820",
-      "postedAt": "2026-10-27T04:16:46-04:00",
+      "postedAt": "2023-11-09T07:20:28-05:00",
       "state": "open"
     },
     {
@@ -452,17 +408,6 @@
       "jobType": "",
       "requisitionId": "158",
       "postedAt": "2021-11-26T02:32:36-05:00",
-      "state": "open"
-    },
-    {
-      "id": "709e463ce89c04ca5c08721552e79346",
-      "title": "Product Auditor",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4821858101",
-      "location": "Remote, Lagos, Nigeria",
-      "department": "Compliance",
-      "jobType": "",
-      "requisitionId": "1423",
-      "postedAt": "2026-03-25T07:17:14-04:00",
       "state": "open"
     },
     {
@@ -587,28 +532,6 @@
       "state": "open"
     },
     {
-      "id": "7f3586b9386836e8a935a6997c2d2899",
-      "title": "Senior Business Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936515101",
-      "location": "Remote, Poland",
-      "department": "",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-07-24T07:02:26-04:00",
-      "state": "open"
-    },
-    {
-      "id": "a6d98f0804af19b2d3be157cb8ca1599",
-      "title": "Senior Business Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912592101",
-      "location": "Remote, London, United Kingdom",
-      "department": "",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-06-30T02:34:01-04:00",
-      "state": "open"
-    },
-    {
       "id": "046e30e17f8cc66c7e37c5adfcd9f4df",
       "title": "Senior Business Analyst",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4944062101",
@@ -631,6 +554,28 @@
       "state": "open"
     },
     {
+      "id": "7f3586b9386836e8a935a6997c2d2899",
+      "title": "Senior Business Analyst",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936515101",
+      "location": "Remote, Poland",
+      "department": "",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-07-24T07:02:26-04:00",
+      "state": "open"
+    },
+    {
+      "id": "a6d98f0804af19b2d3be157cb8ca1599",
+      "title": "Senior Business Analyst",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912592101",
+      "location": "Remote, London, United Kingdom",
+      "department": "",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-06-30T02:34:01-04:00",
+      "state": "open"
+    },
+    {
       "id": "863495a1e1bfae9365bd98b86ce567a2",
       "title": "Senior Data Analyst - Fraud",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943297101",
@@ -642,14 +587,14 @@
       "state": "open"
     },
     {
-      "id": "eafec3c4b3b28c757d11aad82f9d6b22",
+      "id": "e882a18a84a327dc8a7cee2e04434ccc",
       "title": "Senior Data Analyst - Fraud",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912002101",
-      "location": "Remote, Portugal",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101",
+      "location": "Remote, Spain",
       "department": "Banking Operations",
       "jobType": "",
       "requisitionId": "1529",
-      "postedAt": "2026-06-30T11:25:00-04:00",
+      "postedAt": "2026-08-03T06:08:12-04:00",
       "state": "open"
     },
     {
@@ -664,14 +609,14 @@
       "state": "open"
     },
     {
-      "id": "e882a18a84a327dc8a7cee2e04434ccc",
+      "id": "eafec3c4b3b28c757d11aad82f9d6b22",
       "title": "Senior Data Analyst - Fraud",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101",
-      "location": "Remote, Spain",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912002101",
+      "location": "Remote, Portugal",
       "department": "Banking Operations",
       "jobType": "",
       "requisitionId": "1529",
-      "postedAt": "2026-08-03T06:08:12-04:00",
+      "postedAt": "2026-06-30T11:25:00-04:00",
       "state": "open"
     },
     {

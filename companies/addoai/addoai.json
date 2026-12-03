@@ -1,16 +1,16 @@
 {
   "sourceUrl": "https://addo-ai.hirestream.io/api/v1/jobs/published-jobs/?timezone=Asia%2FKarachi&offset=0&limit=20&order=featured",
-  "fetchedAt": "2026-12-02T04:59:33.216664+00:00",
+  "fetchedAt": "2026-12-03T09:23:11.106416+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "072a3a8b177561b3118534ab14885f1b",
-      "title": "Pre-Sales Associate",
-      "link": "https://addo-ai.hirestream.io/jobs/d0728dbc-5f49-4ea9-8b54-70351b8f1863",
-      "location": "Addo, DHA, Phase 8, Lahore",
-      "department": "Tech. Sales",
+      "id": "537a7b2f225f5026dd95746e23284885",
+      "title": "Senior Technical Project Manager (Karachi and Islamabad)",
+      "link": "https://addo-ai.hirestream.io/jobs/b83c0ea8-9c35-411f-a4a4-d7f1e79192b2",
+      "location": "Pakistan, Karachi",
+      "department": "PMO",
       "jobType": "On-site",
-      "postedAt": "2026-12-01T13:09:38.646153Z",
+      "postedAt": "2026-12-03T03:53:56.593368Z",
       "state": "open"
     },
     {
@@ -20,17 +20,17 @@
       "location": "Addo, DHA, Phase 8, Lahore",
       "department": "PMO",
       "jobType": "On-site",
-      "postedAt": "2026-09-16T09:24:55.492375Z",
+      "postedAt": "2026-12-02T09:43:24.716995Z",
       "state": "open"
     },
     {
-      "id": "537a7b2f225f5026dd95746e23284885",
-      "title": "Senior Technical Project Manager (Karachi and Islamabad)",
-      "link": "https://addo-ai.hirestream.io/jobs/b83c0ea8-9c35-411f-a4a4-d7f1e79192b2",
-      "location": "Pakistan, Karachi",
-      "department": "PMO",
+      "id": "072a3a8b177561b3118534ab14885f1b",
+      "title": "Pre-Sales Associate",
+      "link": "https://addo-ai.hirestream.io/jobs/d0728dbc-5f49-4ea9-8b54-70351b8f1863",
+      "location": "Addo, DHA, Phase 8, Lahore",
+      "department": "Tech. Sales",
       "jobType": "On-site",
-      "postedAt": "2026-09-16T09:18:32.125445Z",
+      "postedAt": "2026-12-01T13:09:38.646153Z",
       "state": "open"
     },
     {

@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://remotebase.com/jobs",
-  "fetchedAt": "2026-12-02T05:04:03.966698+00:00",
+  "fetchedAt": "2026-12-03T09:27:04.024931+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "2806506a988f5d465234fb665d4b15a1",
+      "title": "Senior GPU & AI Infrastructure Security Researcher",
+      "link": "https://remotebase.com/jobs/F7CACF0843",
+      "location": "Remote",
+      "department": "Engineering Department",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "dc2a1b2d2936ee5553427924d54f16d3",
       "title": "Senior Nodejs Developer",
@@ -27,16 +37,6 @@
       "id": "330f1d26eb2766b42072dd73c7887f6e",
       "title": "Technical Recruiter",
       "link": "https://remotebase.com/jobs/50EC0E9B99",
-      "location": "Remote",
-      "department": "Engineering Department",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "e68058a480656098069f4c1f68bf431a",
-      "title": "Senior Full Stack .Net Developer (React)",
-      "link": "https://remotebase.com/jobs/529DE5B4D4",
       "location": "Remote",
       "department": "Engineering Department",
       "jobType": "",

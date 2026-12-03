@@ -1,13 +1,53 @@
 {
   "sourceUrl": "https://cloudelligent.applytojob.com/apply",
-  "fetchedAt": "2026-12-02T05:00:32.840093+00:00",
+  "fetchedAt": "2026-12-03T09:24:06.768450+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "b5de08991531762c8c388150b75f4b21",
+      "title": "AWS Solutions Architect- AI/ML",
+      "link": "https://cloudelligent.applytojob.com/apply/uLGAVkSKEt/AWS-Solutions-Architect-AIML",
+      "location": "Dallas, TX",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "6e5863dbf29e8bd33e730d3e28a849eb",
+      "title": "AWS Solutions Architect- AI/ML",
+      "link": "https://cloudelligent.applytojob.com/apply/U7AN6RaboB/AWS-Solutions-Architect-AIML",
+      "location": "Austin, TX",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "fd9be4d36dad22b0b406900bf1038e6b",
       "title": "HR Generalist",
       "link": "https://cloudelligent.applytojob.com/apply/mtmGYAhb30/HR-Generalist",
       "location": "Lahore, Lahore, Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "106e7796217e4c18c6473ffa80c49fbd",
+      "title": "Sales Development Representative (SDR)",
+      "link": "https://cloudelligent.applytojob.com/apply/LTzGglzUZd/Sales-Development-Representative-SDR",
+      "location": "Austin, TX",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "9a1bdd5a2a71eef5d6f6721c097b4da2",
+      "title": "Sales Development Representative (SDR)",
+      "link": "https://cloudelligent.applytojob.com/apply/rplhDIZTHY/Sales-Development-Representative-SDR",
+      "location": "Dallas, TX",
       "department": "",
       "jobType": "",
       "postedAt": "",

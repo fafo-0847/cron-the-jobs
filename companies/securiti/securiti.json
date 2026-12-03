@@ -1,8 +1,38 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-02T05:04:32.745070+00:00",
+  "fetchedAt": "2026-12-03T09:27:31.884932+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "398a8a343d17009947e2da092321238d",
+      "title": "Sales Specialist - Data & AI Security",
+      "link": "https://careers.veeam.com/job/jakarta/sales-specialist-data-and-ai-security/22681/104058974736",
+      "location": "Jakarta, Jakarta Special Capital Region",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "bc2847bf67c1e44b5f8d8c8e2e7fc647",
+      "title": "Program Manager, Forward Deployed Engineering",
+      "link": "https://careers.veeam.com/job/san-jose/program-manager-forward-deployed-engineering/22681/102172281200",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "8f06422bc515cb7e3ed1b30f10338a87",
+      "title": "Senior Sales Engineer - Data & AI Security",
+      "link": "https://careers.veeam.com/job/north-sydney/senior-sales-engineer-data-and-ai-security/22681/104067710928",
+      "location": "North Sydney, New South Wales",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "a93cebedf56fad1153cec039400cd48f",
       "title": "Senior Forward Deployed Engineer",
@@ -228,16 +258,6 @@
       "title": "Senior Software Engineer, Test",
       "link": "https://careers.veeam.com/job/karachi/senior-software-engineer-test/22681/103152579568",
       "location": "Karachi, Sindh",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "6e71bc72387ff47725ddc42d4571c51b",
-      "title": "Program Manager, Foward Deployed Engineering",
-      "link": "https://careers.veeam.com/job/san-jose/program-manager-foward-deployed-engineering/22681/102172281200",
-      "location": "San Jose, CA",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",

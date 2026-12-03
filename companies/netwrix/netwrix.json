@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ats.rippling.com/en-GB/netwrix-corporation/jobs?page=0&jobBoardSlug=netwrix-corporation",
-  "fetchedAt": "2026-12-02T05:03:24.048149+00:00",
+  "fetchedAt": "2026-12-03T09:26:23.938783+00:00",
   "state": "open",
   "jobs": [
     {
@@ -144,6 +144,16 @@
       "state": "open"
     },
     {
+      "id": "f67c057abaf5af1f4ecb4b68108b6c53",
+      "title": "Senior Software Engineer, Connectors (C#/.NET with AI-Driven Development Focus)",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/8a2ab197-058f-4638-9bd9-d344e786501a",
+      "location": "Pune, India",
+      "department": "R&D",
+      "jobType": "HYBRID",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "d6f8b3b763622a0008b52700bef6be24",
       "title": "Senior Staff Software Engineer — SaaS Platform & Cross-Product Architecture",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/3ff42596-d6a2-46d9-8a94-0d61fc5e842e",
@@ -229,6 +239,16 @@
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/830f337e-dba0-4f13-9517-58100de7c2a4",
       "location": "Remote (United States)",
       "department": "Sales",
+      "jobType": "REMOTE",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "9529bed14b85b78f97b07f8ea9c446e5",
+      "title": "Renewals Manager",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/94f44b14-236b-4e4e-b5ba-f140c2e190f0",
+      "location": "Remote (United States)",
+      "department": "Sales Renewals",
       "jobType": "REMOTE",
       "postedAt": "",
       "state": "open"

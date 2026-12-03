@@ -1,8 +1,38 @@
 {
   "sourceUrl": "https://careers.halliburton.com/category/engineering-science-technology-jobs/543/8646032/1",
-  "fetchedAt": "2026-12-02T05:02:02.612450+00:00",
+  "fetchedAt": "2026-12-03T09:25:01.615415+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "3e3b8175e4e46b1d97a8feeb1631b2f1",
+      "title": "R&M Electrical Tech I",
+      "link": "https://careers.halliburton.com/job/huizhou/r-and-m-electrical-tech-i/543/104113111728",
+      "location": "Huizhou, Guangdong , China",
+      "department": "Engineering/Science/Technology|Maintenance",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "cc8fb089d1ef61f076eff0a6a6715a0f",
+      "title": "Ciudad del Carmen,Campeche, MX- Contract Manager (Oil & Gas / Drilling & Completions",
+      "link": "https://careers.halliburton.com/job/ciudad-del-carmen/ciudad-del-carmen-campeche-mx-contract-manager-oil-and-gas-drilling-and-completions/543/104088989648",
+      "location": "Ciudad del Carmen, Campeche , Mexico",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "7f1f44551d81d570ba926527991823c7",
+      "title": "Senior Full Stack Software Engineer (React/Angular)",
+      "link": "https://careers.halliburton.com/job/bengaluru/senior-full-stack-software-engineer-react-angular/543/96467954784",
+      "location": "Bengaluru, Karnataka , India",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "48df99bf0dbfd2927dc40d86e5d067dd",
       "title": "Brazil - RJ - Electrical/Electronic Engineer - Wireline and Perforating",
@@ -908,16 +938,6 @@
       "title": "Brazil - Remote: Full Stack/Scientific Developer (Python)",
       "link": "https://careers.halliburton.com/job/rio-de-janeiro/brazil-remote-full-stack-scientific-developer-python/543/96606602256",
       "location": "Rio de Janeiro, Rio de Janeiro , Brazil",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "4dcbd6004c3bc7e85ee5228aa58c7c6f",
-      "title": "Software Engineer",
-      "link": "https://careers.halliburton.com/job/bengaluru/software-engineer/543/96467954784",
-      "location": "Bengaluru, Karnataka , India",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",

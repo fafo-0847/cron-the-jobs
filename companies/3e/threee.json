@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://jobs.ashbyhq.com/3e",
-  "fetchedAt": "2026-12-02T04:59:27.206570+00:00",
+  "fetchedAt": "2026-12-03T09:23:08.334261+00:00",
   "state": "open",
   "jobs": [
     {
@@ -95,19 +95,6 @@
       "state": "open"
     },
     {
-      "id": "abc0c38c93a540e9f68ac59f4e69cb32",
-      "title": "Technical Project Manager (AI)",
-      "link": "https://jobs.ashbyhq.com/3E/f56cd9a7-04b6-4f1a-8d71-43be6ca5eb53",
-      "location": "Bethesda, Maryland",
-      "department": "Technology and Engineering",
-      "team": "Technology and Engineering",
-      "jobType": "FullTime",
-      "workplaceType": "Hybrid",
-      "compensation": "$90K – $105K • Offers Bonus",
-      "postedAt": "2026-11-16T21:55:11.879+00:00",
-      "state": "open"
-    },
-    {
       "id": "c379484894c0d8c4361485f3ce769b14",
       "title": "Software Implementation Specialist",
       "link": "https://jobs.ashbyhq.com/3E/930933d4-7a10-4a7b-9be1-603f77863788",
@@ -144,6 +131,19 @@
       "workplaceType": "Remote",
       "compensation": "$120K – $145K • $40K – $50K Commission",
       "postedAt": "2026-10-27T19:29:34.630+00:00",
+      "state": "open"
+    },
+    {
+      "id": "7549ed451f34b6770df946a269f9e1b4",
+      "title": "Associate Consultant - Regulatory Intelligence",
+      "link": "https://jobs.ashbyhq.com/3E/8702cb3e-563f-411c-b32b-fb6009077bc4",
+      "location": "Remote, UK",
+      "department": "Professional Services",
+      "team": "Professional Services",
+      "jobType": "FullTime",
+      "workplaceType": "Remote",
+      "compensation": "",
+      "postedAt": "2026-12-02T15:24:29.787+00:00",
       "state": "open"
     },
     {

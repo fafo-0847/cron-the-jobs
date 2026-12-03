@@ -1,12 +1,22 @@
 {
   "sourceUrl": "https://careers.teradata.com/jobs?location=Pakistan",
-  "fetchedAt": "2026-12-02T05:06:02.024720+00:00",
+  "fetchedAt": "2026-12-03T09:29:07.275665+00:00",
   "state": "open",
   "jobs": [
     {
+      "id": "a626648627efc6bd5919f181b3b1810a",
+      "title": "Senior Data Modeler",
+      "link": "https://careers.teradata.com/jobs/220965/senior-data-modeler?search=location%3DPakistan&j_idx=0",
+      "location": "India | Islamabad, Islamabad Capital Territory, Pakistan",
+      "department": "",
+      "jobType": "Full Time, Remote",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "c07cb4f33ad32bfa5e68804057bc44ff",
       "title": "Senior Data Modeler",
-      "link": "https://careers.teradata.com/jobs/220963/senior-data-modeler?search=location%3DPakistan&j_idx=0",
+      "link": "https://careers.teradata.com/jobs/220963/senior-data-modeler?search=location%3DPakistan&j_idx=1",
       "location": "Islamabad, Islamabad Capital Territory, Pakistan | India",
       "department": "",
       "jobType": "Full Time, Remote",
@@ -16,7 +26,7 @@
     {
       "id": "d8b527ffe36c06729a0c507b5ccaf3da",
       "title": "Senior Data Modeler",
-      "link": "https://careers.teradata.com/jobs/220964/senior-data-modeler?search=location%3DPakistan&j_idx=1",
+      "link": "https://careers.teradata.com/jobs/220964/senior-data-modeler?search=location%3DPakistan&j_idx=2",
       "location": "Islamabad, Islamabad Capital Territory, Pakistan | India",
       "department": "",
       "jobType": "Full Time, Remote",

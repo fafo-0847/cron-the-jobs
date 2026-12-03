@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-02T05:03:54.637671+00:00",
+  "fetchedAt": "2026-12-03T09:26:55.758123+00:00",
   "state": "open",
   "jobs": [
     {
@@ -30,16 +30,6 @@
       "location": "DCO Corp.Office- 8th FLOOR",
       "department": "",
       "jobType": "Hybrid",
-      "postedAt": "2026-12-01",
-      "state": "open"
-    },
-    {
-      "id": "ff4bf71d9ae24919f479f3baa8efacec",
-      "title": "Customer Service Officer",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025",
-      "location": "Shaam Branch - GROUND FLOOR",
-      "department": "",
-      "jobType": "On-site",
       "postedAt": "2026-12-01",
       "state": "open"
     },
@@ -508,16 +498,6 @@
       "title": "Senior Credit Analyst",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/490",
       "location": "RAKBANK Corporate Office Dubai",
-      "department": "",
-      "jobType": "On-site",
-      "postedAt": "2026-07-28",
-      "state": "open"
-    },
-    {
-      "id": "19dd805a877bd83c7f4313313439c540",
-      "title": "Assistant Relationship Manager",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/498",
-      "location": "DCO Corp.Office- 9th  FLOOR",
       "department": "",
       "jobType": "On-site",
       "postedAt": "2026-07-28",

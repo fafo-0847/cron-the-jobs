@@ -1,54 +1,24 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-02T05:00:42.203333+00:00",
+  "fetchedAt": "2026-12-03T09:24:14.737448+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "83837264cf8cc95e9e9663b9e48a86dc",
-      "title": "Entrepreneur in Residence",
-      "link": "https://apply.workable.com/codeninjapk/j/4946222771/",
-      "location": "United States",
-      "department": "Sales",
-      "jobType": "Other",
-      "postedAt": "Posted 1 day ago",
-      "state": "open"
-    },
-    {
-      "id": "c743cd111126d04445f43e71210344c5",
-      "title": "Senior AI Engineer / Agentic AI Architect",
-      "link": "https://apply.workable.com/codeninjapk/j/A454C5E28C/",
-      "location": "Riyadh, Riyadh Province, Saudi Arabia",
-      "department": "Professional Services",
-      "jobType": "Contract",
-      "postedAt": "Posted 2 days ago",
-      "state": "open"
-    },
-    {
-      "id": "5242f9241fa144971fdfda7935ba2ddd",
-      "title": "Senior Development Lead - Full Stack Microservices",
-      "link": "https://apply.workable.com/codeninjapk/j/42138757DF/",
+      "id": "516dabca963abadb6ed208958676c163",
+      "title": "Project Manager - Operational Resilience Projects",
+      "link": "https://apply.workable.com/codeninjapk/j/CF73850CE1/",
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
       "jobType": "",
-      "postedAt": "Posted 5 days ago",
+      "postedAt": "Posted today",
       "state": "open"
     },
     {
-      "id": "215195ec73643fcb571da0c1d0279737",
-      "title": "Associate Project Manager",
-      "link": "https://apply.workable.com/codeninjapk/j/B6367B1A79/",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "Professional Services",
-      "jobType": "Full time",
-      "postedAt": "Posted 6 days ago",
-      "state": "open"
-    },
-    {
-      "id": "422cf6760a4ba6e7a83f690605b1c253",
-      "title": "Product Manager - Digital Enterprise Solutions Governance",
-      "link": "https://apply.workable.com/codeninjapk/j/7DB1542C9B/",
+      "id": "44d55855327acd835cbaf950ac039c5c",
+      "title": "Project Manager - IT Infrastructure Modernization Projects",
+      "link": "https://apply.workable.com/codeninjapk/j/072401CEA1/",
       "location": "",
-      "department": "Professional Services",
+      "department": "",
       "jobType": "",
       "postedAt": "",
       "state": "open"

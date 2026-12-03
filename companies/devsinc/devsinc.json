@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-02T05:01:28.665045+00:00",
+  "fetchedAt": "2026-12-03T09:24:32.548414+00:00",
   "state": "open",
   "jobs": [
     {
@@ -26,6 +26,19 @@
       "postedAt": "2026-11-26",
       "state": "open",
       "experience": "Mid-Senior level",
+      "education": "",
+      "isRemote": false
+    },
+    {
+      "id": "50e63af6660cb532b4aaca82e017e5cf",
+      "title": "Associate Software Engineer",
+      "link": "https://apply.workable.com/j/92E81236AE",
+      "location": "Lahore, Pakistan",
+      "department": "Cluster Head",
+      "jobType": "Full-time",
+      "postedAt": "2026-12-02",
+      "state": "open",
+      "experience": "Associate",
       "education": "",
       "isRemote": false
     },
