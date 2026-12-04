@@ -1,23 +1,14 @@
 {
   "sourceUrl": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD",
-  "fetchedAt": "2026-12-03T09:24:28.651896+00:00",
+  "fetchedAt": "2026-12-04T16:23:01.875051+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "03012cf08c520082a01346a94294ce48",
-      "title": "Software Engineer",
-      "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Software-Engineer_JR102204",
-      "location": "Lahore",
-      "postedAt": "Posted Yesterday",
-      "jobCode": "JR102204",
-      "state": "open"
-    },
     {
       "id": "06f8a2f4ba2b217d5b2efd8f9809ad33",
       "title": "Senior Medical Coder",
       "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Senior-Medical-Coder_JR102325",
       "location": "Lahore",
-      "postedAt": "Posted 27 Days Ago",
+      "postedAt": "Posted 28 Days Ago",
       "jobCode": "JR102325",
       "state": "open"
     },
@@ -49,12 +40,12 @@
       "state": "open"
     },
     {
-      "id": "363b93f55f0f878d3f1f124e83e90f93",
-      "title": "Associate Credentialing Executive",
-      "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Associate-Credentialing-Executive_JR102248",
-      "location": "Lahore",
-      "postedAt": "Posted 30+ Days Ago",
-      "jobCode": "JR102248",
+      "id": "0d0120620ce70221f789e932163874da",
+      "title": "Manager - EHR Implementation",
+      "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/New-York/Manager---EHR-Implementation_JR102407",
+      "location": "New York",
+      "postedAt": "Posted Yesterday",
+      "jobCode": "JR102407",
       "state": "open"
     },
     {
@@ -62,7 +53,7 @@
       "title": "Branding Lead",
       "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Branding-Lead_JR102268",
       "location": "Lahore",
-      "postedAt": "Posted 6 Days Ago",
+      "postedAt": "Posted 7 Days Ago",
       "jobCode": "JR102268",
       "state": "open"
     },
@@ -71,7 +62,7 @@
       "title": "Senior Manager - Digital Marketing",
       "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Senior-Manager---Digital-Marketing_JR102271",
       "location": "Lahore",
-      "postedAt": "Posted 6 Days Ago",
+      "postedAt": "Posted 7 Days Ago",
       "jobCode": "JR102271",
       "state": "open"
     },
@@ -80,17 +71,8 @@
       "title": "Oncology Implementation Specialist",
       "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/New-York/Implementation-Specialist_JR102397",
       "location": "New York",
-      "postedAt": "Posted 7 Days Ago",
+      "postedAt": "Posted 8 Days Ago",
       "jobCode": "JR102397",
-      "state": "open"
-    },
-    {
-      "id": "016326758a8f1f4823f14aaf38daefce",
-      "title": "SQA Engineer",
-      "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/SQA-Engineer_JR102206",
-      "location": "Lahore",
-      "postedAt": "Posted 7 Days Ago",
-      "jobCode": "JR102206",
       "state": "open"
     },
     {
@@ -98,7 +80,7 @@
       "title": "Associate Finance Executive",
       "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Associate-Finance-Executive_JR102230",
       "location": "Lahore",
-      "postedAt": "Posted 9 Days Ago",
+      "postedAt": "Posted 10 Days Ago",
       "jobCode": "JR102230",
       "state": "open"
     },
@@ -107,7 +89,7 @@
       "title": "Lead HR Business Partner - Services",
       "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Lead-HR-Business-Partner---Services_JR102399",
       "location": "Lahore",
-      "postedAt": "Posted 10 Days Ago",
+      "postedAt": "Posted 11 Days Ago",
       "jobCode": "JR102399",
       "state": "open"
     },
@@ -116,17 +98,8 @@
       "title": "Legal Associate",
       "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Legal-Associate_JR102220",
       "location": "Lahore",
-      "postedAt": "Posted 14 Days Ago",
+      "postedAt": "Posted 15 Days Ago",
       "jobCode": "JR102220",
-      "state": "open"
-    },
-    {
-      "id": "51b5fd394b62aee148c1d2f0d9018c2b",
-      "title": "Software Engineer - FHIR Integration",
-      "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Software-Engineer---FHIR-Integration_JR102396",
-      "location": "Lahore",
-      "postedAt": "Posted 17 Days Ago",
-      "jobCode": "JR102396",
       "state": "open"
     },
     {
@@ -181,6 +154,33 @@
       "location": "Lahore",
       "postedAt": "Posted 30+ Days Ago",
       "jobCode": "JR102161",
+      "state": "open"
+    },
+    {
+      "id": "92450c64a0433c40f3a7db513e2433f4",
+      "title": "Sales Development Associate",
+      "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Sales-Development-Associate_JR102238",
+      "location": "Lahore",
+      "postedAt": "Posted 30+ Days Ago",
+      "jobCode": "JR102238",
+      "state": "open"
+    },
+    {
+      "id": "cff8ffe50262631bf8e6bfa1e9d61042",
+      "title": "Associate - HR Business Partner",
+      "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Associate---HR-Business-Partner_JR102338",
+      "location": "Lahore",
+      "postedAt": "Posted 30+ Days Ago",
+      "jobCode": "JR102338",
+      "state": "open"
+    },
+    {
+      "id": "bd35a767abc98d4420e0c14660ccc7d1",
+      "title": "Associate - Learning & Development",
+      "link": "https://curemd.wd1.myworkdayjobs.com/en-US/CureMD/job/Lahore/Associate---Learning---Development_JR102339",
+      "location": "Lahore",
+      "postedAt": "Posted 30+ Days Ago",
+      "jobCode": "JR102339",
       "state": "open"
     }
   ]

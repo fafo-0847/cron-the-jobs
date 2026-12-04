@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.overjet.com/careers",
-  "fetchedAt": "2026-12-03T09:26:38.616771+00:00",
+  "fetchedAt": "2026-12-04T16:25:19.466591+00:00",
   "state": "open",
   "jobs": [
     {
@@ -161,6 +161,16 @@
       "department": "Sales & Marketing",
       "jobType": "FullTime",
       "postedAt": "2026-09-23T17:33:35.356+00:00",
+      "state": "open"
+    },
+    {
+      "id": "137f96d897b27115331a55309874b780",
+      "title": "Recruiter",
+      "link": "https://jobs.ashbyhq.com/Overjet/c999fb78-d57f-4036-bdf0-293c45f20b35",
+      "location": "Egypt",
+      "department": "G&A",
+      "jobType": "FullTime",
+      "postedAt": "2026-12-03T19:14:30.420+00:00",
       "state": "open"
     },
     {

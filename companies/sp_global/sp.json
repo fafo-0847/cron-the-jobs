@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://spglobalcareers.dejobs.org/locations/pak/jobs/",
-  "fetchedAt": "2026-12-03T09:27:52.432533+00:00",
+  "fetchedAt": "2026-12-04T16:26:35.790106+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "8e6cbf5b965cff5d98428cf4829c1767",
+      "title": "Analyst, Sales Operations/Support",
+      "link": "https://spglobalcareers.dejobs.org/islamabad-pak/analyst-sales-operationssupport/5EF077BD84DC48A8B1F4B10C6B371691/job/",
+      "location": "Islamabad, PAK",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "397626ff14f5979f3783f08f353afc1a",
       "title": "Associate, Technical Client Support",

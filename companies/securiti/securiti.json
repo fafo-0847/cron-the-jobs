@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-03T09:27:31.884932+00:00",
+  "fetchedAt": "2026-12-04T16:26:15.673670+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "21d0c34f05b788d89f2ab5a1f65469a4",
+      "title": "Senior Software Engineer - Access Entitlements",
+      "link": "https://careers.veeam.com/job/british-columbia/senior-software-engineer-access-entitlements/22681/100624014048",
+      "location": "British Columbia, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "398a8a343d17009947e2da092321238d",
       "title": "Sales Specialist - Data & AI Security",
@@ -398,16 +408,6 @@
       "title": "Senior Engineer - Hyperscale Analytics",
       "link": "https://careers.veeam.com/job/san-jose/senior-engineer-hyperscale-analytics/22681/100632516864",
       "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "6261300f16b5215511dba2fb260cfb37",
-      "title": "Senior Engineer - Access Entitlements",
-      "link": "https://careers.veeam.com/job/british-columbia/senior-engineer-access-entitlements/22681/100624014048",
-      "location": "British Columbia, CA",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",

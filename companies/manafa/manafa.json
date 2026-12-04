@@ -1,37 +1,6 @@
 {
   "sourceUrl": "https://manafatechnologies.applytojob.com",
-  "fetchedAt": "2026-12-03T09:25:34.558726+00:00",
+  "fetchedAt": "2026-12-04T16:24:20.115689+00:00",
   "state": "open",
-  "jobs": [
-    {
-      "id": "db825b07bee1f4824341a719da42fefb",
-      "title": "Manafa Graduate Trainee Program - Backend (PHP Laravel)",
-      "link": "https://manafatechnologies.applytojob.com/apply/7XbrahaIsH/Manafa-Graduate-Trainee-Program-Backend-PHP-Laravel",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "3013fdb659f94e587806097e4790d3f1",
-      "title": "Manafa Graduate Trainee Program - Frontend (Vue.js, Nuxt.js)",
-      "link": "https://manafatechnologies.applytojob.com/apply/lM9GdZRm59/Manafa-Graduate-Trainee-Program-Frontend-Vuejs-Nuxtjs",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "46b57eea90d3cb8c3b9bf4a6af541ada",
-      "title": "Manafa Graduate Trainee Program - SQA",
-      "link": "https://manafatechnologies.applytojob.com/apply/v3yuiGe7jV/Manafa-Graduate-Trainee-Program-SQA",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    }
-  ]
+  "jobs": []
 }

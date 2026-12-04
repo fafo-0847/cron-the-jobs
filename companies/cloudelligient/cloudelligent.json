@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://cloudelligent.applytojob.com/apply",
-  "fetchedAt": "2026-12-03T09:24:06.768450+00:00",
+  "fetchedAt": "2026-12-04T16:22:34.589321+00:00",
   "state": "open",
   "jobs": [
     {
@@ -18,6 +18,16 @@
       "title": "AWS Solutions Architect- AI/ML",
       "link": "https://cloudelligent.applytojob.com/apply/U7AN6RaboB/AWS-Solutions-Architect-AIML",
       "location": "Austin, TX",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "30b5186b70fd612ca0cfc4740abf9809",
+      "title": "Client Support Specialist- Tier 1",
+      "link": "https://cloudelligent.applytojob.com/apply/f1m8r1j4DR/Client-Support-Specialist-Tier-1",
+      "location": "Islamabad, Islamabad Capital Territory, Pakistan",
       "department": "",
       "jobType": "",
       "postedAt": "",
@@ -78,26 +88,6 @@
       "title": "Sr. AWS AI Engineer",
       "link": "https://cloudelligent.applytojob.com/apply/HzXEKApTsW/Sr-AWS-AI-Engineer",
       "location": "Karachi, Sindh, Pakistan",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "bb65c3eb2c77de24147078338449824f",
-      "title": "Sr. AWS DevOps Engineer",
-      "link": "https://cloudelligent.applytojob.com/apply/OBh7RYBMjP/Sr-AWS-DevOps-Engineer",
-      "location": "Dallas, TX",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "55cf995e7b0d43fc1f8ae526255f45e9",
-      "title": "Sr. AWS DevOps Engineer",
-      "link": "https://cloudelligent.applytojob.com/apply/qUyWs2dTXl/Sr-AWS-DevOps-Engineer",
-      "location": "Austin, TX",
       "department": "",
       "jobType": "",
       "postedAt": "",

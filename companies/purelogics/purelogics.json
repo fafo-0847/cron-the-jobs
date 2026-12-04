@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://hiring.purelogics.com/careers",
-  "fetchedAt": "2026-12-03T09:26:52.127905+00:00",
+  "fetchedAt": "2026-12-04T16:25:30.581799+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "1cd07c322613a13fdb89b6f47a01eeb0",
+      "title": "Senior Ceph Developer",
+      "link": "https://hiring.purelogics.com/careers/job/2290",
+      "location": "Lahore",
+      "department": "Development",
+      "jobType": "Full Time, Remote",
+      "postedAt": "2026-12-03T11:28:11.188787",
+      "state": "open"
+    },
     {
       "id": "d033f7c1edd4cd68797047997c4f81c5",
       "title": "Salesforce Developer",

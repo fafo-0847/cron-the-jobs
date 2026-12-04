@@ -1,8 +1,125 @@
 {
   "sourceUrl": "https://arbisoft.hirestream.io/api/v1/jobs/published-jobs/?timezone=Asia%2FKarachi&offset=0&limit=20&order=featured",
-  "fetchedAt": "2026-12-03T09:23:18.988220+00:00",
+  "fetchedAt": "2026-12-04T16:21:42.331944+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "4559a35190e2bb89450f277b11360545",
+      "title": "Governance Tool Administrator & Automation Specialist",
+      "link": "https://arbisoft.hirestream.io/jobs/3864ffe3-7dc4-4e54-b48e-39806bb229dd",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:34:46.111599Z",
+      "state": "open"
+    },
+    {
+      "id": "86136dc739872f2013437db21b5cbac7",
+      "title": "Data Scientist",
+      "link": "https://arbisoft.hirestream.io/jobs/098a4a14-3dd0-4e03-8192-a01469bca053",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:33:46.581282Z",
+      "state": "open"
+    },
+    {
+      "id": "de5f5aedacb9e3f816d77be05cee0c1f",
+      "title": "Data Analyst",
+      "link": "https://arbisoft.hirestream.io/jobs/b7af26f7-1e18-47ec-a1c4-497375f9706e",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:33:07.054352Z",
+      "state": "open"
+    },
+    {
+      "id": "4d119a373aa69d54a95104b00e03c901",
+      "title": "Training & Adoption Specialist",
+      "link": "https://arbisoft.hirestream.io/jobs/4503e9ca-2df2-4635-bf1c-5f1dde6e31fe",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:32:26.660968Z",
+      "state": "open"
+    },
+    {
+      "id": "1288d9a5922204599cac55172371f364",
+      "title": "Data Steward (Domain-Specific)",
+      "link": "https://arbisoft.hirestream.io/jobs/613e0154-acbb-4edd-a025-c09c1895ff04",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:31:17.655118Z",
+      "state": "open"
+    },
+    {
+      "id": "5eaaed9337693af0e6c90107b8480e05",
+      "title": "Data Quality Specialist",
+      "link": "https://arbisoft.hirestream.io/jobs/973319f1-b1eb-4be0-89f8-3a1100b65e5f",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:30:16.908159Z",
+      "state": "open"
+    },
+    {
+      "id": "2ce8fcd4be63da69d010f74b54f3579a",
+      "title": "Metadata & Catalogue Specialist",
+      "link": "https://arbisoft.hirestream.io/jobs/3af558b1-dac7-44b0-a849-7c4e8657db3a",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:29:40.441697Z",
+      "state": "open"
+    },
+    {
+      "id": "27eccad45acc2bee2cfa8fea5df0d69f",
+      "title": "Personal Data Protection Specialist",
+      "link": "https://arbisoft.hirestream.io/jobs/b11ac693-85ea-4db8-86b6-f1fbd67a6b7f",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:29:11.234436Z",
+      "state": "open"
+    },
+    {
+      "id": "797ed0dd18d9a1e162020d697c111a19",
+      "title": "Data Sharing & Open Data Specialist",
+      "link": "https://arbisoft.hirestream.io/jobs/66deb60d-a461-4e8a-adaf-f0990e1cdec9",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:28:31.685664Z",
+      "state": "open"
+    },
+    {
+      "id": "976319b211a029b98af206f6aa2ff2c2",
+      "title": "Artificial Intelligence / Machine Learning (AI/ML) Engineer",
+      "link": "https://arbisoft.hirestream.io/jobs/58c95e32-bd42-400b-998c-2946bc8e4b05",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:27:56.617034Z",
+      "state": "open"
+    },
+    {
+      "id": "4fc47dea77fc17e03205bf5ba18a987a",
+      "title": "Data Governance & Compliance Analyst",
+      "link": "https://arbisoft.hirestream.io/jobs/7f930453-e911-4e00-80b5-e60ca9c348e0",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:27:25.321011Z",
+      "state": "open"
+    },
+    {
+      "id": "ed92c69b372950c2ff5788ff4e0478be",
+      "title": "Data Management Office (DMO) Manager",
+      "link": "https://arbisoft.hirestream.io/jobs/42896230-75c1-4478-8962-51ed8cd956cd",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:26:44.628014Z",
+      "state": "open"
+    },
+    {
+      "id": "4ecddef87bb415d1c65d7dfdb6a76160",
+      "title": "Data Engineer",
+      "link": "https://arbisoft.hirestream.io/jobs/c7766648-0805-41fa-a15e-2bc7516a91f8",
+      "location": "Qatar, Doha",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T09:00:23.794548Z",
+      "state": "open"
+    },
     {
       "id": "6c05be6c2b16a88d847038b5326339a7",
       "title": "Product Manager",

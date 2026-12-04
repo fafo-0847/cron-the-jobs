@@ -1,18 +1,8 @@
 {
   "sourceUrl": "https://careers.zones.com/search/jobs?cfm3=Information%20Technology&ns_category=information-technology",
-  "fetchedAt": "2026-12-03T09:30:37.988085+00:00",
+  "fetchedAt": "2026-12-04T16:29:25.956410+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "190c6b3ba520b86d9507dacf2c8a0b48",
-      "title": "Senior Analyst - Insights & Analytics",
-      "link": "https://careers.zones.com/jobs/18527001-senior-analyst-insights-and-analytics",
-      "location": "Islamabad, Pakistan",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-11-30",
-      "state": "open"
-    },
     {
       "id": "ab6beda7b9218793896b30e4217b4594",
       "title": "Technical Support Manager — D365 CE or FNO",
@@ -20,7 +10,7 @@
       "location": "Bombay, India",
       "department": "",
       "jobType": "",
-      "postedAt": "2026-10-30",
+      "postedAt": "2026-12-03",
       "state": "open"
     },
     {
@@ -30,7 +20,7 @@
       "location": "Pune, India",
       "department": "",
       "jobType": "",
-      "postedAt": "2026-10-30",
+      "postedAt": "2026-12-03",
       "state": "open"
     },
     {
@@ -40,7 +30,7 @@
       "location": "Noida, India",
       "department": "",
       "jobType": "",
-      "postedAt": "2026-10-30",
+      "postedAt": "2026-12-03",
       "state": "open"
     },
     {
@@ -50,7 +40,17 @@
       "location": "Bangalore, India",
       "department": "",
       "jobType": "",
-      "postedAt": "2026-10-30",
+      "postedAt": "2026-12-03",
+      "state": "open"
+    },
+    {
+      "id": "190c6b3ba520b86d9507dacf2c8a0b48",
+      "title": "Senior Analyst - Insights & Analytics",
+      "link": "https://careers.zones.com/jobs/18527001-senior-analyst-insights-and-analytics",
+      "location": "Islamabad, Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "2026-12-03",
       "state": "open"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ats.rippling.com/en-GB/netwrix-corporation/jobs?page=0&jobBoardSlug=netwrix-corporation",
-  "fetchedAt": "2026-12-03T09:26:23.938783+00:00",
+  "fetchedAt": "2026-12-04T16:25:02.592901+00:00",
   "state": "open",
   "jobs": [
     {
@@ -224,6 +224,16 @@
       "state": "open"
     },
     {
+      "id": "361fee850c2f5c2b0ebc531d68d53fbc",
+      "title": "Enterprise Account Executive III- Northern California",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/d40fefca-c22c-4720-81ae-cb99f036c7f5",
+      "location": "Remote (United States)",
+      "department": "Sales",
+      "jobType": "REMOTE",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "2d5f2972a9d38d7d8c43ec02cbb1833f",
       "title": "Enterprise Account Executive III- West (Austin or Houston)",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/ffa3ac66-204e-4dea-8ed0-8425d7d40319",
@@ -290,16 +300,6 @@
       "location": "Lahore, Pakistan",
       "department": "Technical Support",
       "jobType": "ON_SITE",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "47397c581393752822c0601626c053e4",
-      "title": "Technical Support Engineer",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/ca5e67a1-003e-4aa1-83db-59ebbc51c8e0",
-      "location": "Pakistan",
-      "department": "Technical Support",
-      "jobType": "HYBRID",
       "postedAt": "",
       "state": "open"
     },

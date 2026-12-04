@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.finova.tech/#jobs",
-  "fetchedAt": "2026-12-03T09:24:43.218600+00:00",
+  "fetchedAt": "2026-12-04T16:23:20.640610+00:00",
   "state": "open",
   "jobs": [
     {
@@ -27,16 +27,6 @@
       "id": "e367170b98a101b68a88d5cdc90b401f",
       "title": "Principal Site Reliability Engineer",
       "link": "https://careers.finova.tech/jobs/8697496-principal-site-reliability-engineer",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "88869ca20899327c2990ed1e8d65acfe",
-      "title": "Senior Site Reliability Engineer",
-      "link": "https://careers.finova.tech/jobs/8652786-senior-site-reliability-engineer",
       "location": "",
       "department": "",
       "jobType": "",

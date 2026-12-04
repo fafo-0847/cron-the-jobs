@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://telerelation.com/careers",
-  "fetchedAt": "2026-12-03T09:28:59.054669+00:00",
+  "fetchedAt": "2026-12-04T16:27:38.101722+00:00",
   "state": "open",
   "jobs": [
     {
@@ -49,6 +49,18 @@
       "postedAt": "",
       "state": "open",
       "experience": "5+",
+      "workMode": "Onsite"
+    },
+    {
+      "id": "83773279a42e95dd3429b1eaa973d107",
+      "title": "Mechanical Intern",
+      "link": "https://telerelation.com/careers?job=Mechanical-Intern",
+      "location": "Islamabad",
+      "department": "MECHANICAL ENGINEERING",
+      "jobType": "Internship",
+      "postedAt": "",
+      "state": "open",
+      "experience": "0-1",
       "workMode": "Onsite"
     },
     {

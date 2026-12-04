@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-03T09:24:14.737448+00:00",
+  "fetchedAt": "2026-12-04T16:22:45.185164+00:00",
   "state": "open",
   "jobs": [
     {
@@ -10,15 +10,25 @@
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
       "jobType": "",
-      "postedAt": "Posted today",
+      "postedAt": "Posted 1 day ago",
       "state": "open"
     },
     {
       "id": "44d55855327acd835cbaf950ac039c5c",
       "title": "Project Manager - IT Infrastructure Modernization Projects",
       "link": "https://apply.workable.com/codeninjapk/j/072401CEA1/",
-      "location": "",
-      "department": "",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
+      "jobType": "",
+      "postedAt": "Posted 1 day ago",
+      "state": "open"
+    },
+    {
+      "id": "84a2868851db41bc1781768c780bfb3e",
+      "title": "Project Manager - BT Strategic Projects",
+      "link": "https://apply.workable.com/codeninjapk/j/A43D610072/",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
       "jobType": "",
       "postedAt": "",
       "state": "open"

@@ -1,19 +1,8 @@
 {
   "sourceUrl": "https://www.togetherwork.com/jobs/togetherwork/",
-  "fetchedAt": "2026-12-03T09:29:34.392491+00:00",
+  "fetchedAt": "2026-12-04T16:28:15.405170+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "f33bdeff338da1473c0e948dc52df8e7",
-      "title": "Delivery Product Manager – Payments & Marketplace",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/delivery-product-manager-payments-marketplace/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Delivery Product Manager – Payments & Marketplace Department: Product Reports To: Vice President of Product and Strategy – Platform Location: Austin, TX (Hybrid Preferred; Travel Required)   Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, […]",
-      "postedAt": "",
-      "state": "open"
-    },
     {
       "id": "f9f379c2ec1a62dcb24a89909b4550c6",
       "title": "Delivery Manager",
@@ -22,6 +11,17 @@
       "department": "",
       "jobType": "",
       "description": "Delivery Manager Department: Product Reports To: Vice President of Product & Strategy Location: Austin, TX (Hybrid Required 2 days/week)   Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, including but not limited to OPT, STEM […]",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "f33bdeff338da1473c0e948dc52df8e7",
+      "title": "Delivery Product Manager – Payments & Marketplace",
+      "link": "https://www.togetherwork.com/jobs/togetherwork/delivery-product-manager-payments-marketplace/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "description": "Delivery Product Manager – Payments & Marketplace Department: Product Reports To: Vice President of Product and Strategy – Platform Location: Austin, TX (Hybrid Preferred; Travel Required)   Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, […]",
       "postedAt": "",
       "state": "open"
     },
@@ -43,29 +43,7 @@
       "location": "",
       "department": "",
       "jobType": "",
-      "description": "Senior Product Marketing Manager Austin, TX – Hybrid or Remote   Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, including but not limited to OPT, STEM OPT, H-1B, or any other visa classification. We are […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "1979a426c62dda782dd0a08b7898e701",
-      "title": "Demand Generation Manager",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/demand-generation-manager/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Title: Demand Generation Manager  Location: Austin, TX (Hybrid Preferred; Open to Remote) We are looking for an Demand Gen/Integrated Marketing Manager to serve as the primary driver of demand generation and pipeline growth across TogetherWork’s portfolio of vertical software and payments solutions. This role is responsible for developing integrated marketing campaigns that translate product positioning […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "69ea4b7d7d04698b329df71753fd5c01",
-      "title": "Demand Generation Manager",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/demand-generation-manager-2/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Title: Demand Generation Manager  Location: Austin, TX (Hybrid Preferred; Open to Remote) We are looking for an Demand Generation Manager to serve as the primary driver of demand generation and pipeline growth across TogetherWork’s portfolio of vertical software and payments solutions. This role is responsible for developing integrated marketing campaigns that translate product positioning into […]",
+      "description": "Senior Product Marketing Manager Austin, TX – Hybrid Required (must be local to Austin, TX)   Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, including but not limited to OPT, STEM OPT, H-1B, or any […]",
       "postedAt": "",
       "state": "open"
     },
@@ -110,17 +88,6 @@
       "department": "",
       "jobType": "",
       "description": "Client Accounting Manager Location: Columbus, GA | Hybrid, minimum three days onsiteType: Full-Time | Exempt About Us TogetherWork provides software and services that help organizations manage their operations and serve their communities. Within our OmegaFi business, LegFi supports organizations in the Greek life and higher education markets with technology-enabled financial management and client services. Our Managed Services […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "a95659edf66fa29317c4bd0491971984",
-      "title": "Senior Marketing Operations Manager",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/senior-marketing-operations-manager/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Senior Marketing Operations Manager Austin, TX | Hybrid Preferred or Remote  TogetherWork is looking for a Senior Marketing Operations Manager to lead the execution, optimization, and continuous improvement of the systems, processes, data, and technology that support marketing across assigned products or verticals within our portfolio of 20+ software products. This role will serve as […]",
       "postedAt": "",
       "state": "open"
     },
@@ -176,17 +143,6 @@
       "department": "",
       "jobType": "",
       "description": "Senior Project Manager Location: Austin, TX (Hybrid) or Remote (US) What You’ll Do: The Senior Project Manager is accountable for the successful delivery of complex, high-impact customer projects across Togetherwork’s Professional Services portfolio. This role leads large-scale, multi-workstream initiatives from initiation through closeout, ensuring outcomes are delivered on time, within budget, and aligned with customer […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "cc0c2f6ffd46058b200a4422e614b143",
-      "title": "Salesforce Developer",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/salesforce-developer/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Salesforce Developer Location: Remote Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, including but not limited to OPT, STEM OPT, H-1B, or any other visa classification. About Us: TogetherWork is a $250M recurring revenue SaaS business with over 33 […]",
       "postedAt": "",
       "state": "open"
     }

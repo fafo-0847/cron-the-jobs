@@ -1,11 +1,11 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nakisa/jobs?content=true",
-  "fetchedAt": "2026-12-03T09:26:22.607060+00:00",
+  "fetchedAt": "2026-12-04T16:25:00.524922+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "442c84b0007a12bbc43a7d252c17268b",
-      "title": "Pre-Sales Consultant - Commercial Real Estate Software",
+      "id": "ec68bf0b82518f660babf102b9a0c463",
+      "title": "Lead Solutions Consultant, IWMS",
       "link": "https://nakisa.com/career-opportunities/?gh_jid=4995870101",
       "location": "Montréal, Quebec, Canada",
       "department": "Business Development",

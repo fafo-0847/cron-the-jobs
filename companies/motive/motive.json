@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-03T09:26:22.463368+00:00",
+  "fetchedAt": "2026-12-04T16:25:00.387685+00:00",
   "state": "open",
   "jobs": [
     {
@@ -28,6 +28,24 @@
       "location": "United States - Remote",
       "department": "Billing/Collections",
       "postedAt": "2026-11-23T13:00:16-05:00",
+      "state": "open"
+    },
+    {
+      "id": "a8653031660348f95301df61fb51bbb7",
+      "title": "Strategic Accounts Customer Success Manager (CSM IC) ",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8056629002",
+      "location": "United States - Remote",
+      "department": "Customer Success Strategic",
+      "postedAt": "2026-12-03T16:50:32-05:00",
+      "state": "open"
+    },
+    {
+      "id": "a55e06d67760ad8ccad0bf6d751f4481",
+      "title": "Technical Support Engineer",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/6903824002",
+      "location": "Hybrid - Islamabad & Lahore",
+      "department": "Customer Support (CSP)",
+      "postedAt": "2026-12-03T15:04:28-05:00",
       "state": "open"
     },
     {
@@ -79,9 +97,9 @@
       "id": "871dd1be18970ab21fab19bd3f2786cd",
       "title": "Data Analyst II",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8858120002",
-      "location": "Hybrid - Lahore; Remote - Islamabad",
+      "location": "Remote - Islamabad & Lahore",
       "department": "Customer Support (CSP)",
-      "postedAt": "2026-11-19T15:33:27-05:00",
+      "postedAt": "2026-12-03T16:52:16-05:00",
       "state": "open"
     },
     {
@@ -115,9 +133,9 @@
       "id": "fcce1e3cfef24a6f7c3d908c9a6d6de7",
       "title": "Program Manager, Strategy Operations",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8893712002",
-      "location": "Hybrid - Islamabad & Lahore",
+      "location": "Remote - Islamabad & Lahore",
       "department": "Customer Support (CSP)",
-      "postedAt": "2026-11-16T13:23:43-05:00",
+      "postedAt": "2026-12-03T16:52:20-05:00",
       "state": "open"
     },
     {
@@ -127,15 +145,6 @@
       "location": "Pakistan - Remote",
       "department": "Customer Support (CSP)",
       "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "5ef430fb6afb57c8dcd02705eceabef8",
-      "title": "Business Intelligence Analyst II",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8925908002",
-      "location": "Hybrid - Lahore; Remote - Islamabad",
-      "department": "Customer Support (CSP)",
-      "postedAt": "2026-11-19T15:33:52-05:00",
       "state": "open"
     },
     {
@@ -279,7 +288,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8202194002",
       "location": "United States - Remote",
       "department": "Financial Products G&A",
-      "postedAt": "2026-11-16T13:23:43-05:00",
+      "postedAt": "2026-12-04T08:46:11-05:00",
       "state": "open"
     },
     {
@@ -567,7 +576,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8360640002",
       "location": "United States - Remote",
       "department": "Legal",
-      "postedAt": "2026-11-18T11:23:23-05:00",
+      "postedAt": "2026-12-04T07:08:32-05:00",
       "state": "open"
     },
     {
@@ -629,15 +638,6 @@
       "title": "Internal Communications, Lead (Individual Contributor) ",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8750397002",
       "location": "United States - Remote",
-      "department": "Marketing",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "652728c5076323f0cab4bd6dec51e541",
-      "title": "Customer Marketing Manager (Austin TX - hybrid)",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8811944002",
-      "location": "Hybrid - Austin, Texas",
       "department": "Marketing",
       "postedAt": "2026-11-16T13:23:43-05:00",
       "state": "open"
@@ -778,24 +778,6 @@
       "state": "open"
     },
     {
-      "id": "85380e2e896a98de06dec056a27e08fd",
-      "title": "Revenue Operations Specialist, Operations",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8883193002",
-      "location": "Hybrid - Islamabad & Lahore",
-      "department": "Order Management",
-      "postedAt": "2026-11-26T04:26:26-05:00",
-      "state": "open"
-    },
-    {
-      "id": "e2ddae12bf656775b1427a404a34ab7b",
-      "title": "Order Management Specialist, Returns",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8940839002",
-      "location": "Pakistan - Islamabad",
-      "department": "Order Management",
-      "postedAt": "2026-11-27T08:20:11-05:00",
-      "state": "open"
-    },
-    {
       "id": "6671993c95ce2a93530438259d62acf0",
       "title": "Staff Product Manager",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8191727002",
@@ -844,9 +826,9 @@
       "id": "03e67e81d8893d5046f886ce61bd49a4",
       "title": "Director, Product Strategy & Monetization",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8880889002",
-      "location": "United States - Remote",
+      "location": "Hybrid - San Francisco, California",
       "department": "Product",
-      "postedAt": "2026-11-16T13:23:43-05:00",
+      "postedAt": "2026-12-03T14:04:55-05:00",
       "state": "open"
     },
     {
@@ -1017,7 +999,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/7895290002",
       "location": "United States - Remote",
       "department": "Sales Engineer ENT",
-      "postedAt": "2026-11-24T11:57:02-05:00",
+      "postedAt": "2026-12-04T10:20:59-05:00",
       "state": "open"
     },
     {
@@ -1026,7 +1008,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8635231002",
       "location": "United States - Remote",
       "department": "Sales Engineer ENT",
-      "postedAt": "2026-11-24T11:57:00-05:00",
+      "postedAt": "2026-12-04T10:20:55-05:00",
       "state": "open"
     },
     {
@@ -1071,15 +1053,6 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8936524002",
       "location": "United States - Remote",
       "department": "Sales Engineer Shared Service",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "b64bf3da755b818df3a6928d1375ba2e",
-      "title": "AVP, Customer Success - Enterprise and Strategic Accounts",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8882841002",
-      "location": "United States - Austin, Texas; United States - Nashville, Tennessee; United States - San Francisco, California",
-      "department": "Sales ENT EXP",
       "postedAt": "2026-11-16T13:23:43-05:00",
       "state": "open"
     },
@@ -1444,21 +1417,21 @@
       "state": "open"
     },
     {
-      "id": "45ed3ea1dc4fc44e21ced5b94f6cf606",
-      "title": "Staff Agentic AI Platform Engineer",
+      "id": "ffb69ec61b560376d418e855215ec031",
+      "title": "Staff Platform Engineer - DevOps",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8371597002",
       "location": "Hybrid - San Francisco, California",
       "department": "Software Engineering",
-      "postedAt": "2026-11-20T12:58:38-05:00",
+      "postedAt": "2026-12-03T15:44:30-05:00",
       "state": "open"
     },
     {
-      "id": "40479c61f224fed38e14f7dbe37db481",
-      "title": "Staff Agentic AI Platform Engineer",
+      "id": "b7233c7fc5501a3f2af7cec676cf6966",
+      "title": "Staff Platform Engineer - DevOps",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8504960002",
-      "location": "Hybrid - Toronto; Hybrid - Vancouver",
+      "location": "Hybrid - Vancouver",
       "department": "Software Engineering",
-      "postedAt": "2026-11-20T12:58:40-05:00",
+      "postedAt": "2026-12-03T15:45:23-05:00",
       "state": "open"
     },
     {
@@ -1597,12 +1570,12 @@
       "state": "open"
     },
     {
-      "id": "0191150c0d868f4079c1a59323f25ff2",
-      "title": "Staff Agentic AI Platform Engineer",
+      "id": "b209a66a268c391b93d4c34b7eccdcf3",
+      "title": "Staff Platform Engineer - DevOps",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8925281002",
       "location": "Hybrid - Seattle",
       "department": "Software Engineering",
-      "postedAt": "2026-11-20T12:58:43-05:00",
+      "postedAt": "2026-12-03T15:44:36-05:00",
       "state": "open"
     },
     {

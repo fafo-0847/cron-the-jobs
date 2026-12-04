@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/volga-partners",
-  "fetchedAt": "2026-12-03T09:29:54.098819+00:00",
+  "fetchedAt": "2026-12-04T16:28:39.637063+00:00",
   "state": "open",
   "jobs": [
     {
@@ -638,19 +638,6 @@
       "state": "open",
       "experience": "Mid-Senior level",
       "education": "Bachelor's Degree",
-      "isRemote": false
-    },
-    {
-      "id": "96e0d709077ca10a80cb6c768e66ebb7",
-      "title": "Junior Auditor (Full-Time, English Language Expertise)",
-      "link": "https://apply.workable.com/j/7EC8298874",
-      "location": "Islamabad, Pakistan",
-      "department": "VP's_Global Delivery Division",
-      "jobType": "Full-time",
-      "postedAt": "2026-11-11",
-      "state": "open",
-      "experience": "Associate",
-      "education": "Unspecified",
       "isRemote": false
     },
     {

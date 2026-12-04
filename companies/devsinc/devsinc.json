@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-03T09:24:32.548414+00:00",
+  "fetchedAt": "2026-12-04T16:23:07.617657+00:00",
   "state": "open",
   "jobs": [
     {
@@ -30,19 +30,6 @@
       "isRemote": false
     },
     {
-      "id": "50e63af6660cb532b4aaca82e017e5cf",
-      "title": "Associate Software Engineer",
-      "link": "https://apply.workable.com/j/92E81236AE",
-      "location": "Lahore, Pakistan",
-      "department": "Cluster Head",
-      "jobType": "Full-time",
-      "postedAt": "2026-12-02",
-      "state": "open",
-      "experience": "Associate",
-      "education": "",
-      "isRemote": false
-    },
-    {
       "id": "a9241f693438b790e19cc98124774197",
       "title": "Associate Software Engineer - AI/ML",
       "link": "https://apply.workable.com/j/FB6819D66A",
@@ -50,6 +37,19 @@
       "department": "Cluster Head",
       "jobType": "Full-time",
       "postedAt": "2026-10-22",
+      "state": "open",
+      "experience": "Associate",
+      "education": "",
+      "isRemote": false
+    },
+    {
+      "id": "657d287ade03fdca4c827ca23509da4c",
+      "title": "Associate Software Engineer - Data + AI",
+      "link": "https://apply.workable.com/j/92E81236AE",
+      "location": "Lahore, Pakistan",
+      "department": "Cluster Head",
+      "jobType": "Full-time",
+      "postedAt": "2026-12-02",
       "state": "open",
       "experience": "Associate",
       "education": "",

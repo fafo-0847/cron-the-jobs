@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://nextbridge.com/careers/?a=1",
-  "fetchedAt": "2026-12-03T09:26:30.684824+00:00",
+  "fetchedAt": "2026-12-04T16:25:10.253693+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "ad07614dc6d92d5fbd82c0fd72f6ece1",
+      "title": "Sales Executive",
+      "link": "https://nextbridge.com/job-detail?job_id=6b1163e107d597282e5b9b67",
+      "location": "Lahore,Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "94d6cb9afed440737c0ac10ac9c32ef3",
       "title": "CNC VMC Operator.",

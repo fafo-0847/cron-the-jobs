@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://strategic-systems-international.breezy.hr",
-  "fetchedAt": "2026-12-03T09:27:54.397974+00:00",
+  "fetchedAt": "2026-12-04T16:26:37.921698+00:00",
   "state": "open",
   "jobs": [
     {
@@ -20,6 +20,16 @@
       "location": "Multiple Locations",
       "department": "",
       "jobType": "Full-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "0db46290fa13d05ee58ba1df3b8193b6",
+      "title": "Business Central Technical Developer",
+      "link": "https://strategic-systems-international.breezy.hr/p/195a5ffe0ad8-business-central-technical-developer",
+      "location": "Lahore, PK",
+      "department": "",
+      "jobType": "Temporary",
       "postedAt": "",
       "state": "open"
     },
@@ -84,6 +94,26 @@
       "state": "open"
     },
     {
+      "id": "f2b5b9d53f9dbe339d41ae757bbb89c5",
+      "title": "DevOps Engineer",
+      "link": "https://strategic-systems-international.breezy.hr/p/b5f3db468d3c-devops-engineer",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "Full-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "13b267f6e58b9eb2ab7ed10ffa05d654",
+      "title": "Microsoft Purview Compliance & Records Specialist (Contract)",
+      "link": "https://strategic-systems-international.breezy.hr/p/d0c2c562fb81-microsoft-purview-compliance-records-specialist-contract",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "Full-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "3a2315400061e9477d577131270789cd",
       "title": "Senior Data Lead (Data Engineering, AI/ML & Analytics)",
       "link": "https://strategic-systems-international.breezy.hr/p/a4ebf2e4de30-senior-data-lead-data-engineering-ai-ml-analytics",
@@ -114,6 +144,16 @@
       "state": "open"
     },
     {
+      "id": "db839e94948a8843cc47efe6ddf01484",
+      "title": "SharePoint & Integration Developer",
+      "link": "https://strategic-systems-international.breezy.hr/p/25c020514b0e-sharepoint-integration-developer",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "Part-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "b3d652af3d931b6b9e5ba1264eac6a03",
       "title": "Accessibility Tester",
       "link": "https://strategic-systems-international.breezy.hr/p/625352227dde-accessibility-tester",
@@ -130,6 +170,16 @@
       "location": "Multiple Locations",
       "department": "",
       "jobType": "Full-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "fbe6ec43c2a3160064570e65aa101007",
+      "title": "Project Manager/Business Analyst",
+      "link": "https://strategic-systems-international.breezy.hr/p/b19eb2d43f09-project-manager-business-analyst",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Temporary",
       "postedAt": "",
       "state": "open"
     }

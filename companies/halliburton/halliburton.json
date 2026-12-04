@@ -1,8 +1,58 @@
 {
   "sourceUrl": "https://careers.halliburton.com/category/engineering-science-technology-jobs/543/8646032/1",
-  "fetchedAt": "2026-12-03T09:25:01.615415+00:00",
+  "fetchedAt": "2026-12-04T16:23:43.256299+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "d017814fb0a38881ad4f123018c47b2c",
+      "title": "R&D Mechanical Engineer (Engineer - Principal) -213518",
+      "link": "https://careers.halliburton.com/job/carrollton/r-and-d-mechanical-engineer-engineer-principal-213518/543/104171771920",
+      "location": "Carrollton, TX , United States",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "10ad39f7b1cf81dd86292987964ebf72",
+      "title": "Aberdeen - Field Prof-DD, I",
+      "link": "https://careers.halliburton.com/job/aberdeen/aberdeen-field-prof-dd-i/543/98050946560",
+      "location": "Aberdeen, Scotland , United Kingdom",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "1bfce92fdc2611c7b466484dfb9a0a48",
+      "title": "Lead SRE - AI",
+      "link": "https://careers.halliburton.com/job/abingdon/lead-sre-ai/543/98081428032",
+      "location": "Abingdon, Oxfordshire, England , United Kingdom",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "09123c444f7f875a1e97146e88872575",
+      "title": "Tech Prof-Completions, Assoc",
+      "link": "https://careers.halliburton.com/job/ploiesti/tech-prof-completions-assoc/543/101072660976",
+      "location": "Ploieşti, Prahova , Romania",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "c2d567372e6b91c8e72a92dc17ad98a5",
+      "title": "Technical Professional-Consulting",
+      "link": "https://careers.halliburton.com/job/mumbai/technical-professional-consulting/543/104118690368",
+      "location": "Mumbai, Maharashtra , India",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "3e3b8175e4e46b1d97a8feeb1631b2f1",
       "title": "R&M Electrical Tech I",
@@ -168,16 +218,6 @@
       "title": "Senior Data Scientist - Landmark",
       "link": "https://careers.halliburton.com/job/houston/senior-data-scientist-landmark/543/103736085264",
       "location": "Houston, TX , United States",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "09123c444f7f875a1e97146e88872575",
-      "title": "Tech Prof-Completions, Assoc",
-      "link": "https://careers.halliburton.com/job/ploiesti/tech-prof-completions-assoc/543/101072660976",
-      "location": "Ploieşti, Prahova , Romania",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",
@@ -737,16 +777,6 @@
       "id": "e52772287ac6757b8ab4c1969ff8c538",
       "title": "Geoscience Specialist",
       "link": "https://careers.halliburton.com/job/abingdon/geoscience-specialist/543/99667378016",
-      "location": "Abingdon, Oxfordshire, England , United Kingdom",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "1bfce92fdc2611c7b466484dfb9a0a48",
-      "title": "Lead SRE - AI",
-      "link": "https://careers.halliburton.com/job/abingdon/lead-sre-ai/543/98081428032",
       "location": "Abingdon, Oxfordshire, England , United Kingdom",
       "department": "Engineering/Science/Technology",
       "jobType": "",

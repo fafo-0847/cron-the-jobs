@@ -1,19 +1,8 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/moniepoint/jobs?content=true",
-  "fetchedAt": "2026-12-03T09:26:22.338571+00:00",
+  "fetchedAt": "2026-12-04T16:25:00.200518+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "d01dbcb1d26d09960533babe3bece555",
-      "title": "Analytics Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941669101",
-      "location": "Remote, Poland",
-      "department": "Marketing & Sales",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-07-30T09:04:50-04:00",
-      "state": "open"
-    },
     {
       "id": "7bb3eade24a18f6a29aa825536c5b775",
       "title": "Analytics Manager",
@@ -45,6 +34,17 @@
       "jobType": "",
       "requisitionId": null,
       "postedAt": "2026-07-30T09:06:28-04:00",
+      "state": "open"
+    },
+    {
+      "id": "d01dbcb1d26d09960533babe3bece555",
+      "title": "Analytics Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941669101",
+      "location": "Remote, Poland",
+      "department": "Marketing & Sales",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-07-30T09:04:50-04:00",
       "state": "open"
     },
     {
@@ -122,17 +122,6 @@
       "jobType": "",
       "requisitionId": null,
       "postedAt": "2026-11-25T09:12:54-05:00",
-      "state": "open"
-    },
-    {
-      "id": "f63321fc34a1febb52e9557363892886",
-      "title": "Business Relationship Manager (Bauchi)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4119429101",
-      "location": "Bauchi, Nigeria",
-      "department": "Enterprise Sales",
-      "jobType": "",
-      "requisitionId": "488",
-      "postedAt": "2023-01-26T07:23:59-05:00",
       "state": "open"
     },
     {
@@ -345,25 +334,14 @@
       "state": "open"
     },
     {
-      "id": "79da89db960bb1c7f8f49c9ad9a90485",
-      "title": "Performance Marketing Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5017181101",
-      "location": "Remote, Poland",
-      "department": "Digital Marketing",
+      "id": "5f157f37d5d4fccad03d0b49a59c2bba",
+      "title": "KYC Support Officer",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4027355101",
+      "location": "Lagos, Nigeria",
+      "department": "Customer Success",
       "jobType": "",
-      "requisitionId": "820",
-      "postedAt": "2026-10-27T04:16:46-04:00",
-      "state": "open"
-    },
-    {
-      "id": "62bb51c14e869cff235b3a5c175065d1",
-      "title": "Performance Marketing Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5028342101",
-      "location": "Remote, Portugal",
-      "department": "Digital Marketing",
-      "jobType": "",
-      "requisitionId": "820",
-      "postedAt": "2026-11-05T04:52:14-05:00",
+      "requisitionId": "341",
+      "postedAt": "2022-03-22T08:35:48-04:00",
       "state": "open"
     },
     {
@@ -378,6 +356,28 @@
       "state": "open"
     },
     {
+      "id": "62bb51c14e869cff235b3a5c175065d1",
+      "title": "Performance Marketing Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5028342101",
+      "location": "Remote, Portugal",
+      "department": "Digital Marketing",
+      "jobType": "",
+      "requisitionId": "820",
+      "postedAt": "2026-11-05T04:52:14-05:00",
+      "state": "open"
+    },
+    {
+      "id": "79da89db960bb1c7f8f49c9ad9a90485",
+      "title": "Performance Marketing Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5017181101",
+      "location": "Remote, Poland",
+      "department": "Digital Marketing",
+      "jobType": "",
+      "requisitionId": "820",
+      "postedAt": "2026-10-27T04:16:46-04:00",
+      "state": "open"
+    },
+    {
       "id": "dd13fdd8117e7bc8b88a76c57e8515a4",
       "title": "POS Repair Technician (Lagos)",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4634345101",
@@ -386,17 +386,6 @@
       "jobType": "",
       "requisitionId": "158",
       "postedAt": "2025-07-08T12:02:08-04:00",
-      "state": "open"
-    },
-    {
-      "id": "538567cb8532e2ad34cc1b841e97320b",
-      "title": "POS Technician (Federal Capital Territory)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4008231101",
-      "location": "FCT, Nigeria",
-      "department": "Repairs and Insurance",
-      "jobType": "",
-      "requisitionId": "159",
-      "postedAt": "2021-11-26T02:28:07-05:00",
       "state": "open"
     },
     {
@@ -543,17 +532,6 @@
       "state": "open"
     },
     {
-      "id": "a7b6692027a942af8ae35bcc0afe0285",
-      "title": "Senior Business Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912941101",
-      "location": "Remote, Portugal",
-      "department": "",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-06-30T06:57:02-04:00",
-      "state": "open"
-    },
-    {
       "id": "7f3586b9386836e8a935a6997c2d2899",
       "title": "Senior Business Analyst",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936515101",
@@ -562,6 +540,17 @@
       "jobType": "",
       "requisitionId": null,
       "postedAt": "2026-07-24T07:02:26-04:00",
+      "state": "open"
+    },
+    {
+      "id": "a7b6692027a942af8ae35bcc0afe0285",
+      "title": "Senior Business Analyst",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912941101",
+      "location": "Remote, Portugal",
+      "department": "",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-06-30T06:57:02-04:00",
       "state": "open"
     },
     {
@@ -576,28 +565,6 @@
       "state": "open"
     },
     {
-      "id": "863495a1e1bfae9365bd98b86ce567a2",
-      "title": "Senior Data Analyst - Fraud",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943297101",
-      "location": "Remote, London, United Kingdom",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1529",
-      "postedAt": "2026-08-03T06:07:23-04:00",
-      "state": "open"
-    },
-    {
-      "id": "e882a18a84a327dc8a7cee2e04434ccc",
-      "title": "Senior Data Analyst - Fraud",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101",
-      "location": "Remote, Spain",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1529",
-      "postedAt": "2026-08-03T06:08:12-04:00",
-      "state": "open"
-    },
-    {
       "id": "d7fe521715e00886707b98b7103626f4",
       "title": "Senior Data Analyst - Fraud",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
@@ -606,6 +573,17 @@
       "jobType": "",
       "requisitionId": "1529",
       "postedAt": "2026-08-03T06:09:45-04:00",
+      "state": "open"
+    },
+    {
+      "id": "863495a1e1bfae9365bd98b86ce567a2",
+      "title": "Senior Data Analyst - Fraud",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943297101",
+      "location": "Remote, London, United Kingdom",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1529",
+      "postedAt": "2026-08-03T06:07:23-04:00",
       "state": "open"
     },
     {
@@ -620,14 +598,14 @@
       "state": "open"
     },
     {
-      "id": "c643dd5fcf2bcd41c31c3500d516caba",
-      "title": "Senior Principal, Talent Marketing",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4980860101",
-      "location": "Remote, Poland",
-      "department": "Talent Acquisition",
+      "id": "e882a18a84a327dc8a7cee2e04434ccc",
+      "title": "Senior Data Analyst - Fraud",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101",
+      "location": "Remote, Spain",
+      "department": "Banking Operations",
       "jobType": "",
-      "requisitionId": "1588",
-      "postedAt": "2026-09-21T07:37:37-04:00",
+      "requisitionId": "1529",
+      "postedAt": "2026-08-03T06:08:12-04:00",
       "state": "open"
     },
     {
@@ -639,6 +617,28 @@
       "jobType": "",
       "requisitionId": "1588",
       "postedAt": "2026-10-26T01:42:37-04:00",
+      "state": "open"
+    },
+    {
+      "id": "c643dd5fcf2bcd41c31c3500d516caba",
+      "title": "Senior Principal, Talent Marketing",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4980860101",
+      "location": "Remote, Poland",
+      "department": "Talent Acquisition",
+      "jobType": "",
+      "requisitionId": "1588",
+      "postedAt": "2026-09-21T07:37:37-04:00",
+      "state": "open"
+    },
+    {
+      "id": "66c2a253aecdd5979d5cd4680fc7d3f3",
+      "title": "Service Center Operations Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4776246101",
+      "location": "Lagos, Nigeria",
+      "department": "Business Operations",
+      "jobType": "",
+      "requisitionId": "1348",
+      "postedAt": "2026-02-06T07:51:34-05:00",
       "state": "open"
     },
     {
