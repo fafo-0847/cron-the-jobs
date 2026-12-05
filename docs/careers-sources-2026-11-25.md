@@ -1,12 +1,12 @@
 # Career sources added from the 2026 lock-in sheet (2026-11-25)
 
 Scope: rows with a maroon E cell, every row after 314 (cogentlabs), and the existing
-`companies/` folders that had no scraper. 98 companies now have scrapers with open
-jobs, 20 are tracked but currently show no openings, 229 were skipped.
+`companies/` folders that had no scraper. 99 companies now have scrapers with open
+jobs, 20 are tracked but currently show no openings, 228 were skipped.
 Job counts are from a full run on 2026-11-25. Each new company's first run only records a
 baseline, so it does not email its current jobs as "new".
 
-## Added (98)
+## Added (99)
 
 | Row | Company | Folder | Source | Jobs | Careers URL |
 |---|---|---|---|---|---|
@@ -68,6 +68,7 @@ baseline, so it does not email its current jobs as "new".
 | 452 | finja | finja | html | 3 | https://finja.pk/careers |
 | 453 | chakor | chakor | smartrecruiters | 1 | https://careers.smartrecruiters.com/chakor |
 | 463 | mountainaise | mountainaise | html | 11 | https://mountainise.com/career/ |
+| 467 | astute | astute | html | 2 | https://hiring.astutesoftwares00.com/jobs |
 | 469 | ciylo | ciylo | html | 3 | https://www.ciylo.com/careers |
 | 477 | zeen tech | zeentech | html | 2 | https://zeentechnologies.com/careers |
 | 481 | meissasoft | meissasoft | html | 3 | https://www.meissasoft.com/careers |
@@ -137,7 +138,7 @@ result is not reported as an error; new postings will be emailed when they appea
 | 583 | brandsurge | brandsurge | html | https://brandsurge.io/careers |
 |  | kualitatem | kualitatem | html | https://www.kualitatem.com/careers/ |
 
-## Skipped (229)
+## Skipped (228)
 
 | Row | Company | Reason | Page checked |
 |---|---|---|---|
@@ -286,7 +287,6 @@ result is not reported as an error; new postings will be emailed when they appea
 | 464 | consultwise tech | website unreachable (domain down/expired or blocks automated requests) |  |
 | 465 | mavericks lab | website unreachable (domain down/expired or blocks automated requests) |  |
 | 466 | vita | careers page has no job list to track (CV form/email only) or the page found was not a careers page | https://vitadetection.com/careers/ |
-| 467 | astute | careers page has no job list to track (CV form/email only) or the page found was not a careers page | https://astutesoftwares.com/careers |
 | 468 | hire nexa | careers page has no job list to track (CV form/email only) or the page found was not a careers page | https://hirenexa.ai/careers |
 | 470 | ikonic | no careers page found on the website |  |
 | 471 | devyra systems | website unreachable (domain down/expired or blocks automated requests) |  |
