@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://mission.dev/api/opportunities?page=1&perPage=12",
-  "fetchedAt": "2026-12-04T16:24:26.382751+00:00",
+  "fetchedAt": "2026-12-05T16:36:17.932570+00:00",
   "state": "open",
   "jobs": [
     {
@@ -20,22 +20,6 @@
       "state": "open"
     },
     {
-      "id": "8f5fb44d4985d521a1f0ba78c18d4e5f",
-      "title": "Backend-Leaning Full Stack Engineer",
-      "link": "",
-      "location": "United States of America",
-      "department": "AI Developer, Back-End Developer",
-      "jobType": "ONSITE",
-      "engagementType": "FULL_TIME_EMPLOYMENT",
-      "primarySkills": "Python, TypeScript",
-      "secondarySkills": "React",
-      "slug": "SYNAIBA001377",
-      "missionName": "AI & Engineering Talent Wanted: Multiple Roles, All Levels",
-      "missionDescription": "Specialized talent firm on a broad, multi-role hiring mandate across engineering, AI, and product. Openings span the full spectrum, from individual contributors like software developers, AI/ML engineers, MLOps and data engineers, and product designers to engineering managers and senior technology leaders. The focus is on production-ready professionals who have shipped real systems at scale and can contribute from day one. Supporting fast-moving tech companies building ambitious AI and software roadmaps. If you're looking for your next challenge with high-growth teams, we'd love to connect.",
-      "postedAt": "2026-10-28T18:35:34Z",
-      "state": "open"
-    },
-    {
       "id": "9f78f541828a27a08c1389ff1a530564",
       "title": "Senior Compliance Manager",
       "link": "",
@@ -49,22 +33,6 @@
       "missionName": "AI & Engineering Talent Wanted: Multiple Roles, All Levels",
       "missionDescription": "Specialized talent firm on a broad, multi-role hiring mandate across engineering, AI, and product. Openings span the full spectrum, from individual contributors like software developers, AI/ML engineers, MLOps and data engineers, and product designers to engineering managers and senior technology leaders. The focus is on production-ready professionals who have shipped real systems at scale and can contribute from day one. Supporting fast-moving tech companies building ambitious AI and software roadmaps. If you're looking for your next challenge with high-growth teams, we'd love to connect.",
       "postedAt": "2026-10-26T21:55:56Z",
-      "state": "open"
-    },
-    {
-      "id": "e7d757042f55c8ae6969b57526a826ec",
-      "title": "Senior Founding Full Stack Engineer",
-      "link": "",
-      "location": "United States of America",
-      "department": "AI Developer, Back-End Developer, Front-End Developer",
-      "jobType": "ONSITE",
-      "engagementType": "FULL_TIME_EMPLOYMENT",
-      "primarySkills": "TypeScript, React",
-      "secondarySkills": "Twilio, WebRTC",
-      "slug": "SYNAISE001373",
-      "missionName": "AI & Engineering Talent Wanted: Multiple Roles, All Levels",
-      "missionDescription": "Specialized talent firm on a broad, multi-role hiring mandate across engineering, AI, and product. Openings span the full spectrum, from individual contributors like software developers, AI/ML engineers, MLOps and data engineers, and product designers to engineering managers and senior technology leaders. The focus is on production-ready professionals who have shipped real systems at scale and can contribute from day one. Supporting fast-moving tech companies building ambitious AI and software roadmaps. If you're looking for your next challenge with high-growth teams, we'd love to connect.",
-      "postedAt": "2026-10-26T20:22:33Z",
       "state": "open"
     },
     {

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-04T16:25:00.387685+00:00",
+  "fetchedAt": "2026-12-05T16:36:50.823622+00:00",
   "state": "open",
   "jobs": [
     {
@@ -28,15 +28,6 @@
       "location": "United States - Remote",
       "department": "Billing/Collections",
       "postedAt": "2026-11-23T13:00:16-05:00",
-      "state": "open"
-    },
-    {
-      "id": "a8653031660348f95301df61fb51bbb7",
-      "title": "Strategic Accounts Customer Success Manager (CSM IC) ",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8056629002",
-      "location": "United States - Remote",
-      "department": "Customer Success Strategic",
-      "postedAt": "2026-12-03T16:50:32-05:00",
       "state": "open"
     },
     {
@@ -1594,6 +1585,15 @@
       "location": "Hybrid - Seattle",
       "department": "Software Engineering",
       "postedAt": "2026-11-30T10:50:18-05:00",
+      "state": "open"
+    },
+    {
+      "id": "c14f6aae4229ac2ec8510c45370fe4a7",
+      "title": "Vehicle Operation Specialist ",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8965469002",
+      "location": "United States - San Francisco, California",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-04T14:46:37-05:00",
       "state": "open"
     },
     {

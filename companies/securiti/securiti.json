@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-04T16:26:15.673670+00:00",
+  "fetchedAt": "2026-12-05T16:37:58.042752+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "914038f7db99fed6effd7860516cdd5e",
+      "title": "Staff Engineer, Graph & Graph APIs",
+      "link": "https://careers.veeam.com/job/san-jose/staff-engineer-graph-and-graph-apis/22681/103778893456",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "887ddb71bcc780f4cb5a49da7fe4f639",
+      "title": "Staff Security Engineer - App Security & Compliance",
+      "link": "https://careers.veeam.com/job/san-jose/staff-security-engineer-app-security-and-compliance/22681/103792260368",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "21d0c34f05b788d89f2ab5a1f65469a4",
       "title": "Senior Software Engineer - Access Entitlements",
@@ -58,26 +78,6 @@
       "title": "Sales Specialist - Data & AI Security",
       "link": "https://careers.veeam.com/job/bengaluru/sales-specialist-data-and-ai-security/22681/91677244544",
       "location": "Bengaluru, Karnataka",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "6524eccdbafb731a69fd0cec1f8b5a67",
-      "title": "Sr. Tech Lead - App Security & Compliance",
-      "link": "https://careers.veeam.com/job/san-jose/sr-tech-lead-app-security-and-compliance/22681/103792260368",
-      "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "8166042d2186017070ee8d06d13dccb4",
-      "title": "Sr. Tech Lead - Graph & Graph APIs",
-      "link": "https://careers.veeam.com/job/san-jose/sr-tech-lead-graph-and-graph-apis/22681/103778893456",
-      "location": "San Jose, CA",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",
@@ -364,16 +364,6 @@
       "state": "open"
     },
     {
-      "id": "e8a1b2de0895cd2e470305bb26137bc1",
-      "title": "Staff Software Development Engineer in Test (Infrastructure)",
-      "link": "https://careers.veeam.com/job/san-jose/staff-software-development-engineer-in-test-infrastructure/22681/100712610224",
-      "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "02ccd06dd94994495e746d6cfb2d8da4",
       "title": "Staff Software Development Engineer in Test (Graph Database)",
       "link": "https://careers.veeam.com/job/san-jose/staff-software-development-engineer-in-test-graph-database/22681/100712610240",
@@ -388,16 +378,6 @@
       "title": "Staff Software Development Engineer in Test (Connectors)",
       "link": "https://careers.veeam.com/job/san-jose/staff-software-development-engineer-in-test-connectors/22681/100678472768",
       "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "3c97fd337e04aca196dc232ce2d05cbd",
-      "title": "Senior Sales Engineer - Data & AI Security",
-      "link": "https://careers.veeam.com/job/munich/senior-sales-engineer-data-and-ai-security/22681/99804119936",
-      "location": "Munich, Bavaria",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",

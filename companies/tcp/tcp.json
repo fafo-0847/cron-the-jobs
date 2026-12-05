@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://tcpsoftware.com/careers/",
-  "fetchedAt": "2026-12-04T16:27:27.007829+00:00",
+  "fetchedAt": "2026-12-05T16:39:17.722336+00:00",
   "state": "open",
   "jobs": [
     {
@@ -160,6 +160,16 @@
       "location": "Plano, Texas, United States",
       "department": "Sales",
       "jobType": "Remote",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "8e5340ccc89361d899a874330429c54a",
+      "title": "Manager of Growth and Expansion",
+      "link": "https://tcpsoftware.com/careers/?job=F5C1A9CE84",
+      "location": "Plano, Texas, United States",
+      "department": "Sales",
+      "jobType": "On-site",
       "postedAt": "",
       "state": "open"
     },

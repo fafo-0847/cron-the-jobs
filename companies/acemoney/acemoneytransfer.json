@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://acemoneytransfer.applytojob.com/apply",
-  "fetchedAt": "2026-12-04T16:21:30.144126+00:00",
+  "fetchedAt": "2026-12-05T16:32:48.330056+00:00",
   "state": "open",
   "jobs": [
     {
@@ -44,16 +44,6 @@
       "state": "open"
     },
     {
-      "id": "32fff6cc2a4ad1561bdc8496dff1a816",
-      "title": "Financial Crime Manager",
-      "link": "https://acemoneytransfer.applytojob.com/apply/bIiaxyZT72/Financial-Crime-Manager",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "Compliance",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "15821fd1b43550bd7200c52408e5ede1",
       "title": "Head of Pricing & Margin",
       "link": "https://acemoneytransfer.applytojob.com/apply/u95BYwkahc/Head-Of-Pricing-Margin",
@@ -89,6 +79,16 @@
       "link": "https://acemoneytransfer.applytojob.com/apply/kISPydCs8R/PartTime-Junior-School-Teacher-Early-Years",
       "location": "Kharian, Punjab, Pakistan",
       "department": "Citizen Society Academy",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "1de00a71148c160a9ec63b9b0980516d",
+      "title": "Procurement Control & Quality Officer",
+      "link": "https://acemoneytransfer.applytojob.com/apply/gxne9bTEvj/Procurement-Control-Quality-Officer",
+      "location": "Kharian, Punjab, Pakistan",
+      "department": "Procurement",
       "jobType": "",
       "postedAt": "",
       "state": "open"
