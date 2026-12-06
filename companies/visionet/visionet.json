@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.visionet.com/job",
-  "fetchedAt": "2026-12-05T16:40:45.887930+00:00",
+  "fetchedAt": "2026-12-06T16:40:53.385563+00:00",
   "state": "open",
   "jobs": [
     {
@@ -71,18 +71,6 @@
       "department": "",
       "jobType": "",
       "experience": "2+years",
-      "jobLevel": "Professional",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "adc64bd9f85838388e2011bbd6146919",
-      "title": "All",
-      "link": "https://www.visionet.com/job/project-management-specialists",
-      "location": "North America",
-      "department": "",
-      "jobType": "",
-      "experience": "2+ years",
       "jobLevel": "Professional",
       "postedAt": "",
       "state": "open"

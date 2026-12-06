@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs?apikey=jB0b57gnKdU9rqBWvqQpxzITAPrHUFaz",
-  "fetchedAt": "2026-12-05T16:32:43.966556+00:00",
+  "fetchedAt": "2026-12-06T16:33:55.234993+00:00",
   "state": "open",
   "jobs": [
     {
@@ -24,6 +24,16 @@
       "state": "open"
     },
     {
+      "id": "6dbfe06fbb26aabf560fc0e3075e3a22",
+      "title": "Senior AI Infrastructure Engineer - Afternoon",
+      "link": "https://10pearls.resumatorsite.com/apply/MkFNvCYpYc/job_20261202121842_5RKCH43KGGI8XNRS",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-02",
+      "state": "open"
+    },
+    {
       "id": "7b1e7c3abbe1870e2a444d017be5db4a",
       "title": "Senior Full-Stack Developer",
       "link": "https://10pearls.resumatorsite.com/apply/c4KqYz7cGQ/job_20261202090833_4UP9D0CZZPQUWM9A",
@@ -44,13 +54,13 @@
       "state": "open"
     },
     {
-      "id": "6dbfe06fbb26aabf560fc0e3075e3a22",
-      "title": "Senior AI Infrastructure Engineer - Afternoon",
-      "link": "https://10pearls.resumatorsite.com/apply/MkFNvCYpYc/job_20261202121842_5RKCH43KGGI8XNRS",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "id": "258e8dd677bcb1c433922012f816ebd3",
+      "title": "Senior Manager HR Shared Services",
+      "link": "https://10pearls.resumatorsite.com/apply/Xpjpf0ZZgj/job_20261130054806_REQQ7LQBGUWP2CET",
+      "location": "Lahore, Pakistan",
       "department": "",
       "jobType": "Full Time",
-      "postedAt": "2026-12-02",
+      "postedAt": "2026-11-30",
       "state": "open"
     },
     {
@@ -58,16 +68,6 @@
       "title": "Staff Data Consultant - (.NET / Angular / PostgresSQL)  - Evening Shift",
       "link": "https://10pearls.resumatorsite.com/apply/n2FCvM1Jj1/job_20261130101008_MINJABE9ZVAYELDM",
       "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-11-30",
-      "state": "open"
-    },
-    {
-      "id": "258e8dd677bcb1c433922012f816ebd3",
-      "title": "Senior Manager HR Shared Services",
-      "link": "https://10pearls.resumatorsite.com/apply/Xpjpf0ZZgj/job_20261130054806_REQQ7LQBGUWP2CET",
-      "location": "Lahore, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-11-30",
@@ -94,16 +94,6 @@
       "state": "open"
     },
     {
-      "id": "2bf981a860583dc715b3d3cd1a330b9d",
-      "title": "Staff DevSecOps Consultant - Afternoon Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/qM3FJtUDXe/job_20261126081222_JJ5B6O0G9Y1HAT4D",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-11-26",
-      "state": "open"
-    },
-    {
       "id": "1e8b73447cfd51ba2071743e11a146b4",
       "title": "Data and Connectors Engineer",
       "link": "https://10pearls.resumatorsite.com/apply/Q5Jcmy3uo0/job_20261126054500_4QOQGMBCT5KYABDH",
@@ -114,13 +104,13 @@
       "state": "open"
     },
     {
-      "id": "b701cb114935b1e7cd9ff733c1bddaa5",
-      "title": "Senior DevOps Consultant - Azure",
-      "link": "https://10pearls.resumatorsite.com/apply/XGW7T3qJht/job_20261124121911_KUGTGYIPZFWGOLNX",
-      "location": "Karachi, Pakistan",
+      "id": "2bf981a860583dc715b3d3cd1a330b9d",
+      "title": "Staff DevSecOps Consultant - Afternoon Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/qM3FJtUDXe/job_20261126081222_JJ5B6O0G9Y1HAT4D",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
-      "postedAt": "2026-11-24",
+      "postedAt": "2026-11-26",
       "state": "open"
     },
     {
@@ -134,13 +124,13 @@
       "state": "open"
     },
     {
-      "id": "2613691428c258f2a8d7798397e3a76b",
-      "title": "Test Manager - Microsoft Dynamics 365 (ERP)",
-      "link": "https://10pearls.resumatorsite.com/apply/38qmE3SUDd/job_20261119121615_KI4BB3IJHE0DNZZD",
-      "location": "Lahore, Karachi, Islamabad, Pakistan",
+      "id": "b701cb114935b1e7cd9ff733c1bddaa5",
+      "title": "Senior DevOps Consultant - Azure",
+      "link": "https://10pearls.resumatorsite.com/apply/XGW7T3qJht/job_20261124121911_KUGTGYIPZFWGOLNX",
+      "location": "Karachi, Pakistan",
       "department": "",
       "jobType": "Full Time",
-      "postedAt": "2026-11-19",
+      "postedAt": "2026-11-24",
       "state": "open"
     },
     {
@@ -164,6 +154,16 @@
       "state": "open"
     },
     {
+      "id": "2613691428c258f2a8d7798397e3a76b",
+      "title": "Test Manager - Microsoft Dynamics 365 (ERP)",
+      "link": "https://10pearls.resumatorsite.com/apply/38qmE3SUDd/job_20261119121615_KI4BB3IJHE0DNZZD",
+      "location": "Lahore, Karachi, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-11-19",
+      "state": "open"
+    },
+    {
       "id": "88f44b7ae45ba35309abfa18feead720",
       "title": "Principal/Staff Platform Consultant - SharePoint",
       "link": "https://10pearls.resumatorsite.com/apply/tEfO6wHZ7Z/job_20261118131737_YGLYUWFEOOQNR7MI",
@@ -171,16 +171,6 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-11-18",
-      "state": "open"
-    },
-    {
-      "id": "b9e2a8ce091a2a7eb2197df15886a307",
-      "title": "Delivery Manager",
-      "link": "https://10pearls.resumatorsite.com/apply/K9bL50C003/job_20261117054425_LRRZBMW73WYWRNH2",
-      "location": "London, United Kingdom",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-11-17",
       "state": "open"
     },
     {
@@ -194,13 +184,13 @@
       "state": "open"
     },
     {
-      "id": "89f55f9de4440f824c02ed99a923fe14",
-      "title": "Business Analyst",
-      "link": "https://10pearls.resumatorsite.com/apply/7iC4nhtwCv/job_20261110121704_VQDYAUPYZNDWYOUB",
-      "location": "Lahore, Karachi, Islamabad, Pakistan",
+      "id": "b9e2a8ce091a2a7eb2197df15886a307",
+      "title": "Delivery Manager",
+      "link": "https://10pearls.resumatorsite.com/apply/K9bL50C003/job_20261117054425_LRRZBMW73WYWRNH2",
+      "location": "London, United Kingdom",
       "department": "",
       "jobType": "Full Time",
-      "postedAt": "2026-11-10",
+      "postedAt": "2026-11-17",
       "state": "open"
     },
     {
@@ -214,13 +204,13 @@
       "state": "open"
     },
     {
-      "id": "f17c113c21f344405501937327fea215",
-      "title": "Associate Software Consultant - IBM SOA",
-      "link": "https://10pearls.resumatorsite.com/apply/cHtg2BLSFv/job_20261106115057_VFIRLMHRVTJBC9LY",
-      "location": "Karachi, Lahore, Pakistan",
+      "id": "89f55f9de4440f824c02ed99a923fe14",
+      "title": "Business Analyst",
+      "link": "https://10pearls.resumatorsite.com/apply/7iC4nhtwCv/job_20261110121704_VQDYAUPYZNDWYOUB",
+      "location": "Lahore, Karachi, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
-      "postedAt": "2026-11-06",
+      "postedAt": "2026-11-10",
       "state": "open"
     },
     {
@@ -294,16 +284,6 @@
       "state": "open"
     },
     {
-      "id": "bf6879fd3633902083708d45b6954806",
-      "title": "Lead Finance - Night Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/XJmCeUzqXu/job_20260901112935_TBPVTZFDVCKD49SS",
-      "location": "Karachi, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-09-01",
-      "state": "open"
-    },
-    {
       "id": "bd8760fbbf2c52529f00db461da9f508",
       "title": "Senior Client Partner - AI Solutions",
       "link": "https://10pearls.resumatorsite.com/apply/BZjeF7kdzB/job_20260819115600_YZRREYEPGEOFXAKK",
@@ -321,26 +301,6 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-07-08",
-      "state": "open"
-    },
-    {
-      "id": "8f3cf788c2922bf94b26c54ebb1dee0f",
-      "title": "Senior Technical Project Manager",
-      "link": "https://10pearls.resumatorsite.com/apply/xflQh1hH7Z/job_20240503073633_T48N0CLJIV2LWEDV",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2024-05-03",
-      "state": "open"
-    },
-    {
-      "id": "475cac24bdc2684e5c230d11fe05ace1",
-      "title": "Manager Resource Allocation",
-      "link": "https://10pearls.resumatorsite.com/apply/2Lhf9aBxOA/job_20230330075151_IPVWLGYGF5TJ7C12",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2023-03-30",
       "state": "open"
     },
     {
@@ -444,20 +404,20 @@
       "state": "open"
     },
     {
-      "id": "7ff088e1bc8b29686bc81cab7ac9f25b",
-      "title": "Senior Manager Platform Services - Banking Sector",
-      "link": "https://10pearls.resumatorsite.com/apply/IlmESINV9V/job_20260714070646_EQTWKXUPTZNSZQRS",
-      "location": "Karachi,Lahore,Islamabad, Pakistan",
+      "id": "91d4328a08c5226bd3192ac061f5c481",
+      "title": "Senior Manager - Unix Infrastructure",
+      "link": "https://10pearls.resumatorsite.com/apply/3mt1pplNBx/job_20260714105537_L8IJRSELXSEO63ZC",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-07-14",
       "state": "open"
     },
     {
-      "id": "91d4328a08c5226bd3192ac061f5c481",
-      "title": "Senior Manager - Unix Infrastructure",
-      "link": "https://10pearls.resumatorsite.com/apply/3mt1pplNBx/job_20260714105537_L8IJRSELXSEO63ZC",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "id": "7ff088e1bc8b29686bc81cab7ac9f25b",
+      "title": "Senior Manager Platform Services - Banking Sector",
+      "link": "https://10pearls.resumatorsite.com/apply/IlmESINV9V/job_20260714070646_EQTWKXUPTZNSZQRS",
+      "location": "Karachi,Lahore,Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-07-14",
@@ -494,6 +454,16 @@
       "state": "open"
     },
     {
+      "id": "8a2182fa78a7c1ac5094157e17edb5a4",
+      "title": "Senior Application Support Consultant - Morning Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/EDERfiPh87/job_20260629111408_Y8LJYHN6RCDK965N",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-06-29",
+      "state": "open"
+    },
+    {
       "id": "94d3055bc9359ba58a19e468845d7788",
       "title": "Principal Platform Consultant - OBPM - Morning Shift",
       "link": "https://10pearls.resumatorsite.com/apply/DiZvbAlzFN/job_20260629122826_PXWDL0R3UEIJRXJA",
@@ -508,16 +478,6 @@
       "title": "Operations Support Manager - Morning Shift",
       "link": "https://10pearls.resumatorsite.com/apply/hVS0vIUE1t/job_20260629061545_H1GIGJUWXF8UFH1Y",
       "location": "Lahore, Karachi, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-06-29",
-      "state": "open"
-    },
-    {
-      "id": "8a2182fa78a7c1ac5094157e17edb5a4",
-      "title": "Senior Application Support Consultant - Morning Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/EDERfiPh87/job_20260629111408_Y8LJYHN6RCDK965N",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-06-29",
@@ -874,9 +834,9 @@
       "state": "open"
     },
     {
-      "id": "e95e9d733fa2b2714dfc280196a2d948",
-      "title": "Project Manager - Night Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/6U03GeCGBR/job_20260105113928_H6G7MJZVRVOAMVQO",
+      "id": "6c4cc93ea90c208ee127e0cdf9d6fa4a",
+      "title": "Application Support Lead",
+      "link": "https://10pearls.resumatorsite.com/apply/d3idTar2Op/job_20260105130618_WBFFX0QUO7NUJ4YZ",
       "location": "Lahore, Karachi, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
@@ -884,9 +844,9 @@
       "state": "open"
     },
     {
-      "id": "6c4cc93ea90c208ee127e0cdf9d6fa4a",
-      "title": "Application Support Lead",
-      "link": "https://10pearls.resumatorsite.com/apply/d3idTar2Op/job_20260105130618_WBFFX0QUO7NUJ4YZ",
+      "id": "e95e9d733fa2b2714dfc280196a2d948",
+      "title": "Project Manager - Night Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/6U03GeCGBR/job_20260105113928_H6G7MJZVRVOAMVQO",
       "location": "Lahore, Karachi, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
@@ -964,20 +924,20 @@
       "state": "open"
     },
     {
-      "id": "6a0d386d67b812beb19f2c610d678a8a",
-      "title": "Senior Software Consultant - React - Evening Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/4P2Zwpav1a/job_20251027134158_LU90EFWM6Z8JKPYM",
-      "location": "Lahore, Karachi, Islamabad, Pakistan",
+      "id": "36b54307b8faa72178e55c26dc5a4955",
+      "title": "Senior Software Consultant - Java Fullstack - Evening Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/7lZerZ2Eqv/job_20251027105300_QISBOEP7LVBGFJ0K",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2025-10-27",
       "state": "open"
     },
     {
-      "id": "36b54307b8faa72178e55c26dc5a4955",
-      "title": "Senior Software Consultant - Java Fullstack - Evening Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/7lZerZ2Eqv/job_20251027105300_QISBOEP7LVBGFJ0K",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "id": "6a0d386d67b812beb19f2c610d678a8a",
+      "title": "Senior Software Consultant - React - Evening Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/4P2Zwpav1a/job_20251027134158_LU90EFWM6Z8JKPYM",
+      "location": "Lahore, Karachi, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2025-10-27",
@@ -1001,6 +961,46 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2025-09-30",
+      "state": "open"
+    },
+    {
+      "id": "811a36d359b943703c84e66d92ad5d60",
+      "title": "Senior Test Consultant - Manual",
+      "link": "https://10pearls.resumatorsite.com/apply/x3wxMC7MOS/job_20250926095140_UHGGYWG4R1UXXEXF",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2025-09-26",
+      "state": "open"
+    },
+    {
+      "id": "0e5844bffe95af4a27add702d4d089f3",
+      "title": "Staff/Senior Software Consultant - Python - Afternoon Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/ULSi3VqPbG/job_20250918101034_8STW3G0VBK5WQ6SX",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2025-09-18",
+      "state": "open"
+    },
+    {
+      "id": "61beb57e74da004f1bdb1eeeee95ca69",
+      "title": "Manager Marketing",
+      "link": "https://10pearls.resumatorsite.com/apply/JA66NAq0Qi/job_20250724114555_WCRYF60KNMDPJ8IR",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2025-07-24",
+      "state": "open"
+    },
+    {
+      "id": "9e92ff27b274ff59cabbfcebbf840b5f",
+      "title": "Senior/Staff Software Consultant - NodeJS (Express/NestJS) - Afternoon Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/ajO6wt6Jpg/job_20250709141039_VZSCYRQ6CYUYR7N8",
+      "location": "Lahore, Karachi, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2025-07-09",
       "state": "open"
     }
   ]

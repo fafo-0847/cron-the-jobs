@@ -1,12 +1,22 @@
 {
   "sourceUrl": "https://codedistrict.com/careers",
-  "fetchedAt": "2026-12-05T16:34:05.633540+00:00",
+  "fetchedAt": "2026-12-06T16:35:06.153647+00:00",
   "state": "open",
   "jobs": [
     {
       "id": "79cc7859e5e44c1332b5121c4869aa52",
       "title": "Business Development Executive",
       "link": "https://codedistrict.com/job-details/?529891",
+      "location": "Lahore, Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "2ea089eb74f329c1251ea53f386d8c2b",
+      "title": "Data Scraper",
+      "link": "https://codedistrict.com/job-details/?3138235",
       "location": "Lahore, Pakistan",
       "department": "",
       "jobType": "",

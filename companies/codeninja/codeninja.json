@@ -1,34 +1,34 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-05T16:34:07.668874+00:00",
+  "fetchedAt": "2026-12-06T16:35:09.062295+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "516dabca963abadb6ed208958676c163",
-      "title": "Project Manager - Operational Resilience Projects",
-      "link": "https://apply.workable.com/codeninjapk/j/CF73850CE1/",
+      "id": "ee95f49cfa83cd16a4248d841e92a1b5",
+      "title": "Senior ETL Developer - Informatica",
+      "link": "https://apply.workable.com/codeninjapk/j/F7D9E89A00/",
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
-      "jobType": "",
-      "postedAt": "Posted 3 days ago",
+      "jobType": "Contract",
+      "postedAt": "Posted 6 days ago",
       "state": "open"
     },
     {
-      "id": "44d55855327acd835cbaf950ac039c5c",
-      "title": "Project Manager - IT Infrastructure Modernization Projects",
-      "link": "https://apply.workable.com/codeninjapk/j/072401CEA1/",
-      "location": "Riyadh, Riyadh Province, Saudi Arabia",
-      "department": "Professional Services",
-      "jobType": "",
-      "postedAt": "Posted 3 days ago",
-      "state": "open"
-    },
-    {
-      "id": "84a2868851db41bc1781768c780bfb3e",
-      "title": "Project Manager - BT Strategic Projects",
-      "link": "https://apply.workable.com/codeninjapk/j/A43D610072/",
+      "id": "783ced398f015016acac8ec9a24fc527",
+      "title": "Account Executive, AI Infrastructure",
+      "link": "https://apply.workable.com/codeninjapk/j/827CE14434/",
       "location": "Dallas, Texas, United States",
-      "department": "Professional Services",
+      "department": "Sales",
+      "jobType": "Full time",
+      "postedAt": "Posted 1 month ago",
+      "state": "open"
+    },
+    {
+      "id": "213c74a95b18f38e440e30da5e8b087e",
+      "title": "Sales Development Representative, Enterprise AI",
+      "link": "https://apply.workable.com/codeninjapk/j/5788C0434F/",
+      "location": "Dallas, Texas, United States",
+      "department": "Sales",
       "jobType": "Full time",
       "postedAt": "Posted 1 month ago",
       "state": "open"
