@@ -13,6 +13,7 @@ Source config keys (type "html"):
   titleFromParam take the title from a link query parameter (e.g. "subject" of a mailto link)
   titleStripPattern regex removed from titles (e.g. " – \\[Your Name\\]")
   jsonLd         True to read schema.org JobPosting / ItemList JSON-LD instead of links
+  allowErrorStatus True for single-page apps that return HTTP 404 but still render jobs (render mode)
   emptyPattern   regex; when it appears on the page and no jobs are found the board
                  is confirmed empty (clears old jobs instead of reporting an error)
   maxPages / nextPattern  follow ?page=N style pagination (optional)
@@ -223,7 +224,7 @@ async def fetchPageHttp(url: str) -> str:
 			return await response.text()
 
 
-async def fetchPagesRendered(urls: list[str], waitFor: str) -> list[str]:
+async def fetchPagesRendered(urls: list[str], waitFor: str, allowErrorStatus: bool = False) -> list[str]:
 	from playwright.async_api import async_playwright
 
 	from companies._shared import browser as sharedBrowser
@@ -234,7 +235,7 @@ async def fetchPagesRendered(urls: list[str], waitFor: str) -> list[str]:
 		try:
 			page = await sharedBrowser.newPage(browserInstance)
 			for url in urls:
-				await sharedBrowser.gotoChecked(page, url, waitUntil="domcontentloaded", timeoutMs=45000)
+				await sharedBrowser.gotoChecked(page, url, waitUntil="domcontentloaded", timeoutMs=45000, allowErrorStatus=allowErrorStatus)
 				if waitFor:
 					try:
 						await page.wait_for_selector(waitFor, state="attached", timeout=20000)
@@ -261,7 +262,7 @@ def pageUrls(source: dict) -> list[str]:
 async def fetchHtmlJobs(source: dict) -> dict[str, Any]:
 	urls = pageUrls(source)
 	if source.get("render"):
-		htmlPages = await fetchPagesRendered(urls, source.get("waitFor", ""))
+		htmlPages = await fetchPagesRendered(urls, source.get("waitFor", ""), bool(source.get("allowErrorStatus")))
 	else:
 		htmlPages = [await fetchPageHttp(url) for url in urls]
 	jobs: list[dict[str, str]] = []

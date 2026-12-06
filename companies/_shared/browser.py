@@ -43,7 +43,7 @@ async def waitForChallengeToClear(page, timeoutMs: int) -> bool:
 	return False
 
 
-async def gotoChecked(page, url: str, waitUntil: str = "domcontentloaded", timeoutMs: int = 30000, attempts: int = 2, challengeWaitMs: int = 15000):
+async def gotoChecked(page, url: str, waitUntil: str = "domcontentloaded", timeoutMs: int = 30000, attempts: int = 2, challengeWaitMs: int = 15000, allowErrorStatus: bool = False):
 	"""page.goto with retries; raises PageLoadError with a readable reason when the page is unusable."""
 	lastError: Exception | None = None
 	for attempt in range(1, attempts + 1):
@@ -57,7 +57,8 @@ async def gotoChecked(page, url: str, waitUntil: str = "domcontentloaded", timeo
 				if cleared:
 					return response
 				raise PageLoadError(f"Blocked by Cloudflare bot challenge at {url} (title {title!r}, HTTP {status})")
-			if status >= 400:
+			if status >= 400 and not allowErrorStatus:
+				# allowErrorStatus: single-page apps that answer 404 but still render their content
 				raise PageLoadError(f"HTTP {status} for {url} (page removed or site down)")
 			return response
 		except PageLoadError as error:
