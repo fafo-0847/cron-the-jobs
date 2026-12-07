@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs?apikey=jB0b57gnKdU9rqBWvqQpxzITAPrHUFaz",
-  "fetchedAt": "2026-12-06T16:33:55.234993+00:00",
+  "fetchedAt": "2026-12-07T20:58:45.429055+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "3a0985945a90cf2cd4bf9a402b7cf0bd",
+      "title": "HR Business Partner",
+      "link": "https://10pearls.resumatorsite.com/apply/FExoKLDGF8/job_20261207123749_R0HIWJTTW9U2VKCU",
+      "location": "Karachi, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-07",
+      "state": "open"
+    },
+    {
+      "id": "4e42eca107047adae087458caa5c6b0c",
+      "title": "Kong Integration Developer - Morning Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/XxzGbO9mep/job_20261207084524_EIB4WM3AZEEBXI8P",
+      "location": "Karachi, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-07",
+      "state": "open"
+    },
     {
       "id": "ed56d109ed8bc2931a37e04d2ba53686",
       "title": "Data and AI Digital Transformation Consultant - Morning Shift",
@@ -981,26 +1001,6 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2025-09-18",
-      "state": "open"
-    },
-    {
-      "id": "61beb57e74da004f1bdb1eeeee95ca69",
-      "title": "Manager Marketing",
-      "link": "https://10pearls.resumatorsite.com/apply/JA66NAq0Qi/job_20250724114555_WCRYF60KNMDPJ8IR",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-07-24",
-      "state": "open"
-    },
-    {
-      "id": "9e92ff27b274ff59cabbfcebbf840b5f",
-      "title": "Senior/Staff Software Consultant - NodeJS (Express/NestJS) - Afternoon Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/ajO6wt6Jpg/job_20250709141039_VZSCYRQ6CYUYR7N8",
-      "location": "Lahore, Karachi, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-07-09",
       "state": "open"
     }
   ]

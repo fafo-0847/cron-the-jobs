@@ -1,8 +1,19 @@
 {
   "sourceUrl": "https://www.togetherwork.com/jobs/togetherwork/",
-  "fetchedAt": "2026-12-06T16:40:31.481868+00:00",
+  "fetchedAt": "2026-12-07T21:05:27.919928+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "1979a426c62dda782dd0a08b7898e701",
+      "title": "Demand Generation Manager",
+      "link": "https://www.togetherwork.com/jobs/togetherwork/demand-generation-manager/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "description": "Title: Demand Generation Manager  Location: Austin, TX (Hybrid Preferred; Open to Remote) We are looking for an Demand Generation Manager to serve as the primary driver of demand generation and pipeline growth across TogetherWork’s portfolio of vertical software and payments solutions. This role is responsible for developing integrated marketing campaigns that translate product positioning into […]",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "f9f379c2ec1a62dcb24a89909b4550c6",
       "title": "Delivery Manager",

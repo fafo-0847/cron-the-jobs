@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://hiring.purelogics.com/careers",
-  "fetchedAt": "2026-12-06T16:37:42.560922+00:00",
+  "fetchedAt": "2026-12-07T21:03:22.505609+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "75770c7f998ffa3c09f6672d57dbcb38",
+      "title": "SaaS Sales & Customer Success Lead",
+      "link": "https://hiring.purelogics.com/careers/job/2291",
+      "location": "Lahore",
+      "department": "SaaS Sales & Customer Success Lead",
+      "jobType": "Full Time, Onsite",
+      "postedAt": "2026-12-07T08:52:14.385321",
+      "state": "open"
+    },
     {
       "id": "1cd07c322613a13fdb89b6f47a01eeb0",
       "title": "Senior Ceph Developer",
@@ -31,16 +41,6 @@
       "department": "Business Development / LinkedIn",
       "jobType": "Full Time, Onsite",
       "postedAt": "2026-11-23T12:49:14.606286",
-      "state": "open"
-    },
-    {
-      "id": "572eb7b84d42db40bdb268a2eff46313",
-      "title": "Sr. DevSecOps Engineer",
-      "link": "https://hiring.purelogics.com/careers/job/2279",
-      "location": "Lahore",
-      "department": "Sr DevSecOps Engineer",
-      "jobType": "Full Time, Onsite",
-      "postedAt": "2026-11-05T12:56:36.122042",
       "state": "open"
     },
     {
@@ -101,6 +101,16 @@
       "department": "Marketing / Social Media",
       "jobType": "Full Time, Onsite",
       "postedAt": "2026-10-20T10:47:25.518238",
+      "state": "open"
+    },
+    {
+      "id": "d5ebf50da107a009c398d27b2aaa5421",
+      "title": "Product Analytics Lead",
+      "link": "https://hiring.purelogics.com/careers/job/2259",
+      "location": "Lahore",
+      "department": "Product Management",
+      "jobType": "Full Time, Onsite",
+      "postedAt": "2026-10-15T09:08:36.461085",
       "state": "open"
     }
   ]

@@ -1,8 +1,48 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-06T16:38:25.378087+00:00",
+  "fetchedAt": "2026-12-07T21:04:02.152345+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "8c144ba0fa3f303f7ef95c9bf5c27efc",
+      "title": "Lead Technical Program Manager",
+      "link": "https://careers.veeam.com/job/san-jose/lead-technical-program-manager/22681/104310465616",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "75f159fb237e1c27148cdffb457ce94d",
+      "title": "Sales Specialist - Data & AI Security",
+      "link": "https://careers.veeam.com/job/bengaluru/sales-specialist-data-and-ai-security/22681/104297940544",
+      "location": "Bengaluru, Karnataka",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "3d1f07631ff98d91c2c4f17a8120177a",
+      "title": "Sales Specialist - Data & AI Security",
+      "link": "https://careers.veeam.com/job/new-delhi/sales-specialist-data-and-ai-security/22681/91677244544",
+      "location": "New Delhi, National Capital Territory of Delhi",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "f9b29248b87eb7656fd5f587cd0bfa7e",
+      "title": "Technical Writer",
+      "link": "https://careers.veeam.com/job/islamabad/technical-writer/22681/94717080672",
+      "location": "Islamabad, Islamabad",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "914038f7db99fed6effd7860516cdd5e",
       "title": "Staff Engineer, Graph & Graph APIs",
@@ -68,16 +108,6 @@
       "title": "Senior Forward Deployed Engineer",
       "link": "https://careers.veeam.com/job/san-jose/senior-forward-deployed-engineer/22681/100820734912",
       "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "3d1f07631ff98d91c2c4f17a8120177a",
-      "title": "Sales Specialist - Data & AI Security",
-      "link": "https://careers.veeam.com/job/bengaluru/sales-specialist-data-and-ai-security/22681/91677244544",
-      "location": "Bengaluru, Karnataka",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",
@@ -288,16 +318,6 @@
       "title": "Product Marketing Director, DataAI Privacy",
       "link": "https://careers.veeam.com/job/seattle/product-marketing-director-dataai-privacy/22681/99393836160",
       "location": "Seattle, WA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "33a094bb55e0972fdd39cbab2d92a75e",
-      "title": "Senior Sales Engineer - Data & AI Security",
-      "link": "https://careers.veeam.com/job/france/senior-sales-engineer-data-and-ai-security/22681/102152011552",
-      "location": "France",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",

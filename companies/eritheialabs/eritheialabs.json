@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.eritheialabs.com/careers",
-  "fetchedAt": "2026-12-06T16:35:38.283325+00:00",
+  "fetchedAt": "2026-12-07T21:00:54.304871+00:00",
   "state": "open",
   "jobs": [
     {
@@ -24,6 +24,18 @@
       "jobType": "",
       "jobCode": "EL-JOBS-BGL-0727",
       "closesAt": "Nov 30,2026",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "fd98db1950421a258a5f29df8fcc3155",
+      "title": "Full Stack Developer",
+      "link": "https://www.eritheialabs.com/job-offerings/el-jobs-be-fs-0725",
+      "location": "Lahore",
+      "department": "Engineering Department",
+      "jobType": "",
+      "jobCode": "EL-JOBS-BE-FS-0725",
+      "closesAt": "Jan 31,2027",
       "postedAt": "",
       "state": "open"
     }

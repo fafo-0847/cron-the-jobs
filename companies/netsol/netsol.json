@@ -1,6 +1,17 @@
 {
   "sourceUrl": "https://careers.netsoltech.com/openings/",
-  "fetchedAt": "2026-12-06T16:37:15.393623+00:00",
+  "fetchedAt": "2026-12-07T21:02:55.814015+00:00",
   "state": "open",
-  "jobs": []
+  "jobs": [
+    {
+      "id": "c51e1d75d2b651768f0968b2208c7a02",
+      "title": "Manager Marketing Operations (MarOps)",
+      "link": "https://careers.netsoltech.com/openings/marketing-operations-manager/",
+      "type": "Permanent",
+      "location": "Lahore",
+      "postedAt": "2026-12-01T12:34:27+00:00",
+      "category": "Marketing",
+      "state": "open"
+    }
+  ]
 }

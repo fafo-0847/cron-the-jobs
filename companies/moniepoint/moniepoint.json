@@ -1,17 +1,17 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/moniepoint/jobs?content=true",
-  "fetchedAt": "2026-12-06T16:37:14.368443+00:00",
+  "fetchedAt": "2026-12-07T21:02:53.914836+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "7bb3eade24a18f6a29aa825536c5b775",
+      "id": "d01dbcb1d26d09960533babe3bece555",
       "title": "Analytics Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936062101",
-      "location": "London, United Kingdom",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941669101",
+      "location": "Remote, Poland",
       "department": "Marketing & Sales",
       "jobType": "",
       "requisitionId": null,
-      "postedAt": "2026-07-23T04:55:33-04:00",
+      "postedAt": "2026-07-30T09:04:50-04:00",
       "state": "open"
     },
     {
@@ -37,14 +37,14 @@
       "state": "open"
     },
     {
-      "id": "d01dbcb1d26d09960533babe3bece555",
+      "id": "7bb3eade24a18f6a29aa825536c5b775",
       "title": "Analytics Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941669101",
-      "location": "Remote, Poland",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936062101",
+      "location": "London, United Kingdom",
       "department": "Marketing & Sales",
       "jobType": "",
       "requisitionId": null,
-      "postedAt": "2026-07-30T09:04:50-04:00",
+      "postedAt": "2026-07-23T04:55:33-04:00",
       "state": "open"
     },
     {
@@ -158,17 +158,6 @@
       "state": "open"
     },
     {
-      "id": "45dab88dedada5b82743acdea25c2936",
-      "title": "Data Entry Officer (Lagos)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4828361101",
-      "location": "Lagos, Nigeria",
-      "department": "Moniebook Business Management Tools",
-      "jobType": "",
-      "requisitionId": "1437",
-      "postedAt": "2026-04-01T03:07:44-04:00",
-      "state": "open"
-    },
-    {
       "id": "68301b86edd598aa8ac8778f660ad697",
       "title": "Early Careers Talent Acquisition Specialist",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4981411101",
@@ -177,17 +166,6 @@
       "jobType": "",
       "requisitionId": "1589",
       "postedAt": "2026-09-22T08:49:44-04:00",
-      "state": "open"
-    },
-    {
-      "id": "a1b3fe8ba85a535cc5f6740cd5699b78",
-      "title": "E-Business Control Officer",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4378144101",
-      "location": "Remote, Nigeria",
-      "department": "Moniepoint MFB",
-      "jobType": "",
-      "requisitionId": "979",
-      "postedAt": "2024-08-09T19:22:46-04:00",
       "state": "open"
     },
     {
@@ -345,17 +323,6 @@
       "state": "open"
     },
     {
-      "id": "30dc1ea794dba19ebf173916ce259101",
-      "title": "Performance Marketing Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4244613101",
-      "location": "Remote, Spain",
-      "department": "Digital Marketing",
-      "jobType": "",
-      "requisitionId": "820",
-      "postedAt": "2023-11-09T07:20:28-05:00",
-      "state": "open"
-    },
-    {
       "id": "62bb51c14e869cff235b3a5c175065d1",
       "title": "Performance Marketing Manager",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5028342101",
@@ -375,6 +342,17 @@
       "jobType": "",
       "requisitionId": "820",
       "postedAt": "2026-10-27T04:16:46-04:00",
+      "state": "open"
+    },
+    {
+      "id": "30dc1ea794dba19ebf173916ce259101",
+      "title": "Performance Marketing Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4244613101",
+      "location": "Remote, Spain",
+      "department": "Digital Marketing",
+      "jobType": "",
+      "requisitionId": "820",
+      "postedAt": "2023-11-09T07:20:28-05:00",
       "state": "open"
     },
     {
@@ -565,28 +543,6 @@
       "state": "open"
     },
     {
-      "id": "d7fe521715e00886707b98b7103626f4",
-      "title": "Senior Data Analyst - Fraud",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
-      "location": "Remote, Poland",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1529",
-      "postedAt": "2026-08-03T06:09:45-04:00",
-      "state": "open"
-    },
-    {
-      "id": "863495a1e1bfae9365bd98b86ce567a2",
-      "title": "Senior Data Analyst - Fraud",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943297101",
-      "location": "Remote, London, United Kingdom",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1529",
-      "postedAt": "2026-08-03T06:07:23-04:00",
-      "state": "open"
-    },
-    {
       "id": "eafec3c4b3b28c757d11aad82f9d6b22",
       "title": "Senior Data Analyst - Fraud",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912002101",
@@ -598,6 +554,17 @@
       "state": "open"
     },
     {
+      "id": "d7fe521715e00886707b98b7103626f4",
+      "title": "Senior Data Analyst - Fraud",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
+      "location": "Remote, Poland",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1529",
+      "postedAt": "2026-08-03T06:09:45-04:00",
+      "state": "open"
+    },
+    {
       "id": "e882a18a84a327dc8a7cee2e04434ccc",
       "title": "Senior Data Analyst - Fraud",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101",
@@ -606,6 +573,17 @@
       "jobType": "",
       "requisitionId": "1529",
       "postedAt": "2026-08-03T06:08:12-04:00",
+      "state": "open"
+    },
+    {
+      "id": "863495a1e1bfae9365bd98b86ce567a2",
+      "title": "Senior Data Analyst - Fraud",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943297101",
+      "location": "Remote, London, United Kingdom",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1529",
+      "postedAt": "2026-08-03T06:07:23-04:00",
       "state": "open"
     },
     {

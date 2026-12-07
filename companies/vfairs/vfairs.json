@@ -1,16 +1,26 @@
 {
   "sourceUrl": "https://vfairs.zohorecruit.com/jobs/careers?",
-  "fetchedAt": "2026-12-06T16:40:51.121968+00:00",
+  "fetchedAt": "2026-12-07T21:05:47.125123+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "1d79dad9507c5c70e0f842117e92b0c6",
-      "title": "Software Architect",
-      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000005306001/Software-Architect?source=CareerSite",
+      "id": "3b42c53cd819b58178caaffd515f6285",
+      "title": "Product Manager",
+      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000005786020/Product-Manager?source=CareerSite",
       "location": "Lahore, Punjab, Pakistan",
       "department": "",
       "jobType": "Full time",
-      "postedAt": "09/01/2026",
+      "postedAt": "10/09/2026",
+      "state": "open"
+    },
+    {
+      "id": "faaa6142571e54f16358db3b0f0d9add",
+      "title": "Content Marketer",
+      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000006487001/Content-Marketer?source=CareerSite",
+      "location": "Remote Job",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "12/07/2026",
       "state": "open"
     },
     {
@@ -21,6 +31,36 @@
       "department": "",
       "jobType": "Full time",
       "postedAt": "09/07/2026",
+      "state": "open"
+    },
+    {
+      "id": "a60d6839c03a3d2213c991de62047482",
+      "title": "Senior Technical Project Manager",
+      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000006121096/Senior-Technical-Project-Manager?source=CareerSite",
+      "location": "Lahore, Punjab, Pakistan",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "11/12/2026",
+      "state": "open"
+    },
+    {
+      "id": "85c0c23725cbbcc391c08600e7fe0c0e",
+      "title": "Account Executive (Australia)",
+      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000000676128/Account-Executive-Australia-?source=CareerSite",
+      "location": "Remote Job",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "12/01/2026",
+      "state": "open"
+    },
+    {
+      "id": "f023b7f8da77d8711fe1409f6af702a7",
+      "title": "Principal Software Engineer",
+      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000005634002/Principal-Software-Engineer?source=CareerSite",
+      "location": "Lahore, Punjab, Pakistan",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "09/23/2026",
       "state": "open"
     },
     {
@@ -41,46 +81,6 @@
       "department": "",
       "jobType": "Full time",
       "postedAt": "10/20/2026",
-      "state": "open"
-    },
-    {
-      "id": "a60d6839c03a3d2213c991de62047482",
-      "title": "Senior Technical Project Manager",
-      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000006121096/Senior-Technical-Project-Manager?source=CareerSite",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "",
-      "jobType": "Full time",
-      "postedAt": "11/12/2026",
-      "state": "open"
-    },
-    {
-      "id": "f023b7f8da77d8711fe1409f6af702a7",
-      "title": "Principal Software Engineer",
-      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000005634002/Principal-Software-Engineer?source=CareerSite",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "",
-      "jobType": "Full time",
-      "postedAt": "09/23/2026",
-      "state": "open"
-    },
-    {
-      "id": "85c0c23725cbbcc391c08600e7fe0c0e",
-      "title": "Account Executive (Australia)",
-      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000000676128/Account-Executive-Australia-?source=CareerSite",
-      "location": "Remote Job",
-      "department": "",
-      "jobType": "Full time",
-      "postedAt": "12/01/2026",
-      "state": "open"
-    },
-    {
-      "id": "3b42c53cd819b58178caaffd515f6285",
-      "title": "Product Manager",
-      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000005786020/Product-Manager?source=CareerSite",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "",
-      "jobType": "Full time",
-      "postedAt": "10/09/2026",
       "state": "open"
     }
   ]

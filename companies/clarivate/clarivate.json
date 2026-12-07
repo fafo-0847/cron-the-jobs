@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-12-06T16:34:58.795399+00:00",
+  "fetchedAt": "2026-12-07T20:59:43.293576+00:00",
   "state": "open",
   "jobs": [
     {
@@ -33,17 +33,6 @@
       "department": "Intellectual Property",
       "jobType": "Hybrid",
       "jobCode": "JREQ136062",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "356be21c782b40b5d6b85b9485112f04",
-      "title": "Senior Cloud Operations Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ136638/Senior-Cloud-Operations-Engineer",
-      "location": "Barcelona, Spain",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136638",
       "postedAt": "",
       "state": "open"
     },
@@ -81,6 +70,28 @@
       "state": "open"
     },
     {
+      "id": "f241187d16d46b9cbd16e7c6acc7b237",
+      "title": "Manager, Software Engineering (AI-Assisted Engineering)",
+      "link": "https://careers.clarivate.com/job/JREQ137146/Manager-Software-Engineering-AI-Assisted-Engineering",
+      "location": "Belgrade, Serbia",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137146",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "03718b8bb3ae588fcfdfe5574c54a4c2",
+      "title": "Lead Software Engineer (AI-Assisted Engineering)",
+      "link": "https://careers.clarivate.com/job/JREQ137147/Lead-Software-Engineer-AI-Assisted-Engineering",
+      "location": "Belgrade, Serbia",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137147",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "3389fb12502a402f633ad39a39352c9a",
       "title": "Senior Software Engineer - Agentforce",
       "link": "https://careers.clarivate.com/job/JREQ136994/Senior-Software-Engineer-Agentforce",
@@ -88,17 +99,6 @@
       "department": "Intellectual Property",
       "jobType": "Hybrid",
       "jobCode": "JREQ136994",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "589bb19b35443fc90e0bba945f3c4523",
-      "title": "Senior Storage Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ136835/Senior-Storage-Engineer",
-      "location": "Barcelona, Spain",
-      "department": "IT Services",
-      "jobType": "On-Site",
-      "jobCode": "JREQ136835",
       "postedAt": "",
       "state": "open"
     },
@@ -180,17 +180,6 @@
       "state": "open"
     },
     {
-      "id": "67c00f61a2e47a23f0d1ecb5b85b2e12",
-      "title": "Senior Development Operations Engineer - FINOPS",
-      "link": "https://careers.clarivate.com/job/JREQ137121/Senior-Development-Operations-Engineer-FINOPS",
-      "location": "Barcelona, Spain",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137121",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "eec7b288d84da6ec9daee7aa49829bab",
       "title": "Senior Solutions Architect (Oracle Financials)",
       "link": "https://careers.clarivate.com/job/JREQ135946/Senior-Solutions-Architect-Oracle-Financials",
@@ -198,28 +187,6 @@
       "department": "IT Services",
       "jobType": "Hybrid",
       "jobCode": "JREQ135946",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "f241187d16d46b9cbd16e7c6acc7b237",
-      "title": "Manager, Software Engineering (AI-Assisted Engineering)",
-      "link": "https://careers.clarivate.com/job/JREQ137146/Manager-Software-Engineering-AI-Assisted-Engineering",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137146",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "03718b8bb3ae588fcfdfe5574c54a4c2",
-      "title": "Lead Software Engineer (AI-Assisted Engineering)",
-      "link": "https://careers.clarivate.com/job/JREQ137147/Lead-Software-Engineer-AI-Assisted-Engineering",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137147",
       "postedAt": "",
       "state": "open"
     },
@@ -330,17 +297,6 @@
       "department": "IT Services",
       "jobType": "Hybrid",
       "jobCode": "JREQ136335",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "fa5d05bd5fbebf89d192ae724db062a9",
-      "title": "Sr Software Engineer(Workday)",
-      "link": "https://careers.clarivate.com/job/JREQ136020/Sr-Software-Engineer-Workday",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "jobCode": "JREQ136020",
       "postedAt": "",
       "state": "open"
     }

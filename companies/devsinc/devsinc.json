@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-06T16:35:29.268446+00:00",
+  "fetchedAt": "2026-12-07T21:00:41.222842+00:00",
   "state": "open",
   "jobs": [
     {
@@ -277,19 +277,6 @@
       "isRemote": false
     },
     {
-      "id": "00bcdef0378e32593587e2f9156df0ce",
-      "title": "Senior Software Engineer - AI/ML",
-      "link": "https://apply.workable.com/j/145399E9F5",
-      "location": "Lahore, Pakistan",
-      "department": "Cluster Head",
-      "jobType": "Full-time",
-      "postedAt": "2026-10-01",
-      "state": "open",
-      "experience": "Mid-Senior level",
-      "education": "Bachelor's Degree",
-      "isRemote": false
-    },
-    {
       "id": "23733514ff1a7caaf567842281a85601",
       "title": "Senior Software Engineer - AI/ML",
       "link": "https://apply.workable.com/j/340A63E4D1",
@@ -478,7 +465,7 @@
       "location": "Lahore, Pakistan",
       "department": "Cluster Head",
       "jobType": "",
-      "postedAt": "2026-11-16",
+      "postedAt": "2026-12-07",
       "state": "open",
       "experience": "",
       "education": "",

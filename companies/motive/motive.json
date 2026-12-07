@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-06T16:37:14.495814+00:00",
+  "fetchedAt": "2026-12-07T21:02:54.022585+00:00",
   "state": "open",
   "jobs": [
     {
@@ -274,15 +274,6 @@
       "state": "open"
     },
     {
-      "id": "b2692cf892fc32e44550fe9871962b2f",
-      "title": "Lead Compliance Manager",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8202194002",
-      "location": "United States - Remote",
-      "department": "Financial Products G&A",
-      "postedAt": "2026-12-04T08:46:11-05:00",
-      "state": "open"
-    },
-    {
       "id": "47245812f885ba5a9380d1ce83639341",
       "title": "Risk Analyst I",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8917785002",
@@ -343,6 +334,15 @@
       "location": "United States - Remote",
       "department": "GTM Strategy and Sales Operations",
       "postedAt": "2026-11-16T13:23:43-05:00",
+      "state": "open"
+    },
+    {
+      "id": "9e5ae41a27d0795f13d06bd4bd19c914",
+      "title": "Sales Operations Manager- SMB",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8811673002",
+      "location": "United States - Remote",
+      "department": "GTM Strategy and Sales Operations",
+      "postedAt": "2026-12-07T11:57:20-05:00",
       "state": "open"
     },
     {
@@ -567,7 +567,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8360640002",
       "location": "United States - Remote",
       "department": "Legal",
-      "postedAt": "2026-12-04T07:08:32-05:00",
+      "postedAt": "2026-12-07T12:27:17-05:00",
       "state": "open"
     },
     {
@@ -631,6 +631,15 @@
       "location": "United States - Remote",
       "department": "Marketing",
       "postedAt": "2026-11-16T13:23:43-05:00",
+      "state": "open"
+    },
+    {
+      "id": "f747ec7a5478329a82f042b425f3910d",
+      "title": "Demand Generation Manager - Product Campaigns & ABM ",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8758185002",
+      "location": "United States - Remote",
+      "department": "Marketing",
+      "postedAt": "2026-12-07T13:02:22-05:00",
       "state": "open"
     },
     {
@@ -922,15 +931,6 @@
       "state": "open"
     },
     {
-      "id": "b25355cada180f2b328b1bff89fd72dc",
-      "title": "MM Account Executive",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8927045002",
-      "location": "Canada - Remote",
-      "department": "Sales Canada",
-      "postedAt": "2026-12-02T15:46:16-05:00",
-      "state": "open"
-    },
-    {
       "id": "562212286243ba4bb47f846926ffd36c",
       "title": "Enterprise Account Executive- Western Canada",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8945711002",
@@ -1027,15 +1027,6 @@
       "location": "Mexico City - Hybrid",
       "department": "Sales Engineer Mexico",
       "postedAt": "2026-11-24T11:10:44-05:00",
-      "state": "open"
-    },
-    {
-      "id": "8ec4c527f43e562c22efe1d6da065d4d",
-      "title": "Solutions Engineer, Mid-Market ",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/7284384002",
-      "location": "United States - Remote",
-      "department": "Sales Engineer MM",
-      "postedAt": "2026-11-16T13:23:43-05:00",
       "state": "open"
     },
     {
@@ -1183,15 +1174,6 @@
       "state": "open"
     },
     {
-      "id": "76412f737d6937a29be8fb7c76137a20",
-      "title": "Regional Vice President, Strategic East Sales",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8906828002",
-      "location": "United States - Remote",
-      "department": "Sales Strategic",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "0e9a048b47b11092657716a1f2b921a1",
       "title": "Mid-Market Account Executive, Networks",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8912734002",
@@ -1288,6 +1270,15 @@
       "location": "Mexico City - Hybrid",
       "department": "SDR MM",
       "postedAt": "2026-11-19T15:32:50-05:00",
+      "state": "open"
+    },
+    {
+      "id": "0d505644061fb5ab3622a80f511df9e5",
+      "title": "Sales Development Manager",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8971714002",
+      "location": "Hybrid - Austin, Texas",
+      "department": "SDR MM",
+      "postedAt": "2026-12-07T11:51:50-05:00",
       "state": "open"
     },
     {
@@ -1525,15 +1516,6 @@
       "state": "open"
     },
     {
-      "id": "677b2a660239bc13ddee643316a9e773",
-      "title": "Software Engineer (Backend)",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8905068002",
-      "location": "Bangalore, India",
-      "department": "Software Engineering",
-      "postedAt": "2026-11-27T05:24:10-05:00",
-      "state": "open"
-    },
-    {
       "id": "7075f5525adfa021cc85c5aaab0cd869",
       "title": "Senior Engineering Manager, Platform",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8910519002",
@@ -1594,15 +1576,6 @@
       "location": "United States - San Francisco, California",
       "department": "Software Engineering",
       "postedAt": "2026-12-04T14:46:37-05:00",
-      "state": "open"
-    },
-    {
-      "id": "90299aa87ddb0b58cb06d8c84992c4fb",
-      "title": "Fulfillment and Logistics Manager",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8889315002",
-      "location": "Mexico City - Hybrid",
-      "department": "Supply Chain",
-      "postedAt": "2026-12-01T15:01:42-05:00",
       "state": "open"
     },
     {

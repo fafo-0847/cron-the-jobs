@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-06T16:37:46.568110+00:00",
+  "fetchedAt": "2026-12-07T21:03:26.166869+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "df71569912877b22bb4ac4ebf6629c11",
+      "title": "Assistant Manager - Financial Control",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1024",
+      "location": "DCO Corp.Office- 11th  FLOOR",
+      "department": "",
+      "jobType": "Hybrid",
+      "postedAt": "2026-12-07",
+      "state": "open"
+    },
+    {
+      "id": "ad96130f23427596a81fce1b49d9640c",
+      "title": "Assistant Relationship Manager - Commercial Assets Coverage",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1037",
+      "location": "Abu Dhabi",
+      "department": "",
+      "jobType": "On-site",
+      "postedAt": "2026-12-07",
+      "state": "open"
+    },
     {
       "id": "8973594fc0d0b8bb1baea980115446c1",
       "title": "Command Centre Lead",
@@ -414,8 +434,8 @@
       "state": "open"
     },
     {
-      "id": "23ffd3f7aa9f399cbd3d88a3199be3bc",
-      "title": "Learning & Development Specialist",
+      "id": "8a80f1cb83a858c882fcfdc755dce751",
+      "title": "Learning & Development Specialist - Collections",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/825",
       "location": "United Arab Emirates",
       "department": "",
@@ -461,16 +481,6 @@
       "department": "",
       "jobType": "Hybrid",
       "postedAt": "2026-09-18",
-      "state": "open"
-    },
-    {
-      "id": "f950651f614163257d5538b3c7f5db8e",
-      "title": "Vice President & Head of Program Lending - Business Banking Group",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/776",
-      "location": "DCO Corp.Office- 9th  FLOOR",
-      "department": "",
-      "jobType": "Hybrid",
-      "postedAt": "2026-09-14",
       "state": "open"
     },
     {

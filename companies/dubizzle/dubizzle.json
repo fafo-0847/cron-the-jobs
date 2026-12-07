@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://jobs.dubizzlelabs.com",
-  "fetchedAt": "2026-12-06T16:35:32.309072+00:00",
+  "fetchedAt": "2026-12-07T21:00:44.189160+00:00",
   "state": "open",
   "jobs": [
     {
@@ -34,16 +34,6 @@
       "state": "open"
     },
     {
-      "id": "2c1b689f47d0619e26684ea5197e3a6f",
-      "title": "Principal Full Stack Developer",
-      "link": "https://dubizzlelabs.breezy.hr/p/d58eed3efbf701-principal-full-stack-developer",
-      "location": "Lahore, PK",
-      "department": "",
-      "jobType": "Full-Time",
-      "postedAt": "2026-10-30T04:32:40.859Z",
-      "state": "open"
-    },
-    {
       "id": "de9cd5d98e18ad72fe41efe636139bcc",
       "title": "SQA Engineer",
       "link": "https://dubizzlelabs.breezy.hr/p/04f6dc661fd801-sqa-engineer",
@@ -51,16 +41,6 @@
       "department": "Software Quality Assurance",
       "jobType": "Full-Time",
       "postedAt": "2026-10-30T04:33:47.379Z",
-      "state": "open"
-    },
-    {
-      "id": "b5fc7603dd2d26f6abe7fcc9112cd020",
-      "title": "Senior Software Engineer - Laravel",
-      "link": "https://dubizzlelabs.breezy.hr/p/21f5f66ec3cc01-senior-software-engineer-laravel",
-      "location": "Lahore, PK",
-      "department": "Engineering",
-      "jobType": "Full-Time",
-      "postedAt": "2026-10-30T04:32:39.398Z",
       "state": "open"
     }
   ]

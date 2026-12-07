@@ -1,13 +1,13 @@
 {
   "sourceUrl": "https://nextbridge.com/careers/?a=1",
-  "fetchedAt": "2026-12-06T16:37:23.975986+00:00",
+  "fetchedAt": "2026-12-07T21:03:04.454211+00:00",
   "state": "open",
   "jobs": [
     {
       "id": "ad07614dc6d92d5fbd82c0fd72f6ece1",
       "title": "Sales Executive",
       "link": "https://nextbridge.com/job-detail?job_id=6b1163e107d597282e5b9b67",
-      "location": "Lahore,Pakistan",
+      "location": "islamabad,Pakistan",
       "department": "",
       "jobType": "",
       "postedAt": "",
@@ -34,16 +34,6 @@
       "state": "open"
     },
     {
-      "id": "4316baaf7999bab9843bd281435879cd",
-      "title": "Compliance Analyst",
-      "link": "https://nextbridge.com/job-detail?job_id=6ab4cf391e445c2268dfb4c2",
-      "location": "Lahore,Pakistan",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "64be75f7e756cffba6bb6e627891e067",
       "title": "Lead Generation & Business Development Executive",
       "link": "https://nextbridge.com/job-detail?job_id=6a8bfe2d5913156cf0295ad8",
@@ -57,26 +47,6 @@
       "id": "df61d4e949252e98dbfebffa161490a3",
       "title": "Sales Development Representative",
       "link": "https://nextbridge.com/job-detail?job_id=6a8bfc195913156cf02959a4",
-      "location": "Lahore,Pakistan",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "276ac0bb4b282a62cc2f0946c66f1db7",
-      "title": "Embedded Systems Engineer",
-      "link": "https://nextbridge.com/job-detail?job_id=68b03907d201354a63c104f6",
-      "location": "Lahore,Pakistan",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "2ca61652a2dc170ee3108062e23621a7",
-      "title": "Driver",
-      "link": "https://nextbridge.com/job-detail?job_id=68ad80020f532bf3ff0cb02c",
       "location": "Lahore,Pakistan",
       "department": "",
       "jobType": "",
