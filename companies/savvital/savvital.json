@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://savvital.breezy.hr",
-  "fetchedAt": "2026-12-07T21:03:48.033813+00:00",
+  "fetchedAt": "2026-12-08T19:50:20.573292+00:00",
   "state": "open",
   "jobs": [
     {
@@ -81,14 +81,25 @@
       "state": "open"
     },
     {
-      "id": "3a81621d58ed74713be3b2356bce2554",
-      "title": "Insurance Associate - Philippines",
-      "link": "https://savvital.breezy.hr/p/892594d2afce-insurance-associate-philippines",
-      "location": "Philippines",
-      "department": "Philippines",
+      "id": "da2c87d3bab5df921fab22cf40818357",
+      "title": "Insurance Sales Associate",
+      "link": "https://savvital.breezy.hr/p/4b5548cf9aa8-insurance-sales-associate",
+      "location": "Peru",
+      "department": "Peru",
       "jobType": "Full-Time",
       "remoteType": "Fully remote, no location restrictions",
-      "postedAt": "2026-12-02T22:28:39.188Z",
+      "postedAt": "2026-12-08T17:27:07.153Z",
+      "state": "open"
+    },
+    {
+      "id": "989985eb860ad817a95aa68fe7d75e5c",
+      "title": "Insurance Sales Associate",
+      "link": "https://savvital.breezy.hr/p/f1b75d7ff2ce-insurance-sales-associate",
+      "location": "Guatemala",
+      "department": "Guatemala",
+      "jobType": "Full-Time",
+      "remoteType": "Fully remote, no location restrictions",
+      "postedAt": "2026-12-08T17:28:34.015Z",
       "state": "open"
     },
     {

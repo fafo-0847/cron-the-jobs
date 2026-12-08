@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-07T21:02:54.022585+00:00",
+  "fetchedAt": "2026-12-08T19:48:54.971168+00:00",
   "state": "open",
   "jobs": [
     {
@@ -216,7 +216,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8943192002",
       "location": "United States - Remote",
       "department": "Enablement",
-      "postedAt": "2026-11-18T13:24:16-05:00",
+      "postedAt": "2026-12-07T17:19:35-05:00",
       "state": "open"
     },
     {
@@ -235,6 +235,15 @@
       "location": "United States - Remote",
       "department": "Field Operations",
       "postedAt": "2026-11-16T13:23:43-05:00",
+      "state": "open"
+    },
+    {
+      "id": "18572910f0621c83cb9c59817bf2a615",
+      "title": "Lead Financial Analyst",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8367915002",
+      "location": "Pakistan - Remote; Remote - Islamabad",
+      "department": "Finance",
+      "postedAt": "2026-12-08T07:55:00-05:00",
       "state": "open"
     },
     {
@@ -268,9 +277,9 @@
       "id": "32b236a31042778d22de5ede7f66daf2",
       "title": "Tech Lead Manager, Applied Science",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8933774002",
-      "location": "Hybrid - Bangalore",
+      "location": "India - Bangalore",
       "department": "Financial Products Eng",
-      "postedAt": "2026-12-01T23:53:21-05:00",
+      "postedAt": "2026-12-08T00:58:51-05:00",
       "state": "open"
     },
     {
@@ -463,15 +472,6 @@
       "state": "open"
     },
     {
-      "id": "9b95fe997847336dc0632a09175c6c0f",
-      "title": "Employee Relations HR Business Partner",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8838180002",
-      "location": "Hybrid - Islamabad; Hybrid - Islamabad & Lahore; Hybrid - Lahore",
-      "department": "HR",
-      "postedAt": "2026-11-23T11:45:25-05:00",
-      "state": "open"
-    },
-    {
       "id": "1bf5d954d7a1ccef0c87de2ffe9af468",
       "title": "Senior HR Business Partner — Temporary / Fixed-Term (6 Months)",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8943405002",
@@ -625,15 +625,6 @@
       "state": "open"
     },
     {
-      "id": "3c7b16b8302e3b310d4b09716175afc8",
-      "title": "Internal Communications, Lead (Individual Contributor) ",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8750397002",
-      "location": "United States - Remote",
-      "department": "Marketing",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "f747ec7a5478329a82f042b425f3910d",
       "title": "Demand Generation Manager - Product Campaigns & ABM ",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8758185002",
@@ -769,15 +760,6 @@
       "state": "open"
     },
     {
-      "id": "de3f40a0e4bd916cb754a3f778d726d9",
-      "title": "Senior Revenue Operations Specialist, Operations",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8883191002",
-      "location": "Hybrid - Islamabad & Lahore",
-      "department": "Order Management",
-      "postedAt": "2026-11-26T04:22:44-05:00",
-      "state": "open"
-    },
-    {
       "id": "6671993c95ce2a93530438259d62acf0",
       "title": "Staff Product Manager",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8191727002",
@@ -828,7 +810,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8880889002",
       "location": "Hybrid - San Francisco, California",
       "department": "Product",
-      "postedAt": "2026-12-03T14:04:55-05:00",
+      "postedAt": "2026-12-07T18:15:36-05:00",
       "state": "open"
     },
     {
@@ -865,6 +847,15 @@
       "location": "Hybrid - Austin, Texas; Hybrid - Nashville, Tennessee; Hybrid - San Francisco, California; Hybrid - Seattle",
       "department": "Product",
       "postedAt": "2026-11-18T18:54:48-05:00",
+      "state": "open"
+    },
+    {
+      "id": "72a009f3375bf55910c792df53002845",
+      "title": "Group Product Manager",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8961779002",
+      "location": "Hybrid - Bangalore",
+      "department": "Product",
+      "postedAt": "2026-12-08T13:04:46-05:00",
       "state": "open"
     },
     {
@@ -1174,24 +1165,6 @@
       "state": "open"
     },
     {
-      "id": "0e9a048b47b11092657716a1f2b921a1",
-      "title": "Mid-Market Account Executive, Networks",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8912734002",
-      "location": "United States - Remote",
-      "department": "Sales Strategic",
-      "postedAt": "2026-11-19T16:51:50-05:00",
-      "state": "open"
-    },
-    {
-      "id": "5d9dadd7ac6acb9f61e999b3f8fc9b02",
-      "title": "Enterprise Account Executive, Networks",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8950551002",
-      "location": "United States - Remote",
-      "department": "Sales Strategic",
-      "postedAt": "2026-11-19T16:50:15-05:00",
-      "state": "open"
-    },
-    {
       "id": "9c7629243a9b81ba3801850356c4ec9f",
       "title": "ENT Account Executive",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8922072002",
@@ -1288,6 +1261,15 @@
       "location": "United States - Nashville, Tennessee",
       "department": "SDR Strategic",
       "postedAt": "2026-11-16T13:23:43-05:00",
+      "state": "open"
+    },
+    {
+      "id": "03f83310d6c0656a50a7aa8e781b0c16",
+      "title": "Manager, SDR",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8971244002",
+      "location": "United Kingdom",
+      "department": "SDR UK",
+      "postedAt": "2026-12-08T14:29:40-05:00",
       "state": "open"
     },
     {
@@ -1549,15 +1531,6 @@
       "location": "Hybrid - Seattle",
       "department": "Software Engineering",
       "postedAt": "2026-12-03T15:44:36-05:00",
-      "state": "open"
-    },
-    {
-      "id": "35d8fac7d36d3f1c33d3eea3d7ded43a",
-      "title": "Software Engineer, Platform IOT",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8950900002",
-      "location": "Hybrid - San Francisco, California",
-      "department": "Software Engineering",
-      "postedAt": "2026-11-27T11:33:30-05:00",
       "state": "open"
     },
     {

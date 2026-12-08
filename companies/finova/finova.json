@@ -1,12 +1,22 @@
 {
   "sourceUrl": "https://careers.finova.tech/#jobs",
-  "fetchedAt": "2026-12-07T21:00:57.918523+00:00",
+  "fetchedAt": "2026-12-08T19:46:50.608430+00:00",
   "state": "open",
   "jobs": [
     {
       "id": "276e850835520d3275ec1d68535942d9",
       "title": "Technology Support Engineer - Mac Focused",
       "link": "https://careers.finova.tech/jobs/8799825-technology-support-engineer-mac-focused",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "3c9a26da7d862f9888d780240abdcc61",
+      "title": "Head of Cloud Operations & Release Engineering",
+      "link": "https://careers.finova.tech/jobs/8794288-head-of-cloud-operations-release-engineering",
       "location": "",
       "department": "",
       "jobType": "",

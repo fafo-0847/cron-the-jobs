@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://remotebase.com/jobs",
-  "fetchedAt": "2026-12-07T21:03:34.727179+00:00",
+  "fetchedAt": "2026-12-08T19:50:07.693887+00:00",
   "state": "open",
   "jobs": [
     {
@@ -17,26 +17,6 @@
       "id": "2806506a988f5d465234fb665d4b15a1",
       "title": "Senior GPU & AI Infrastructure Security Researcher",
       "link": "https://remotebase.com/jobs/F7CACF0843",
-      "location": "Remote",
-      "department": "Engineering Department",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "dc2a1b2d2936ee5553427924d54f16d3",
-      "title": "Senior Nodejs Developer",
-      "link": "https://remotebase.com/jobs/00F148FCE5",
-      "location": "Remote",
-      "department": "Engineering Department",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "7755800f4956f31023ea69596ca74f9d",
-      "title": "Rust Engineer (Part Time)",
-      "link": "https://remotebase.com/jobs/8820623E90",
       "location": "Remote",
       "department": "Engineering Department",
       "jobType": "",

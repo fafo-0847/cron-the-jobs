@@ -1,0 +1,197 @@
+[
+  {
+    "company": "asendia",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "asendia: fetchState failed: HTTP 404 for https://asendia.ai/jobs-board (page removed or site down)",
+    "details": [
+      "asendia: fetchState failed: HTTP 404 for https://asendia.ai/jobs-board (page removed or site down)"
+    ],
+    "oldJobCount": 12,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:44:31.835404+00:00"
+  },
+  {
+    "company": "barq",
+    "type": "zero_jobs",
+    "reason": "barq: careers page loaded but no roles parsed (layout changed?)",
+    "error": "barq: careers page loaded but no roles parsed (layout changed?)",
+    "details": [
+      "barq: careers page loaded but no roles parsed (layout changed?)"
+    ],
+    "oldJobCount": 3,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:44:42.398244+00:00"
+  },
+  {
+    "company": "burq",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "Failed to fetch burq jobs: Page.wait_for_selector: Timeout 30000ms exceeded.",
+    "details": [
+      "Failed to fetch burq jobs: Page.wait_for_selector: Timeout 30000ms exceeded."
+    ],
+    "oldJobCount": 8,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:45:22.833533+00:00"
+  },
+  {
+    "company": "careem",
+    "type": "zero_jobs",
+    "reason": "API error body: {\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}",
+    "error": "API error body: {\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}",
+    "details": [
+      "API error body: {\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}",
+      "Failed to fetch Careem jobs: HTTP Error 429: Too Many Requests"
+    ],
+    "oldJobCount": 9,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:45:28.000053+00:00"
+  },
+  {
+    "company": "cinnova",
+    "type": "zero_jobs",
+    "reason": "HTTP2 protocol error (often bot protection)",
+    "error": "Retrying https://careers.cinnova.pk/current-openings/ after transient failure (attempt 1/2): Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.cinnova.pk/current-openings/",
+    "details": [
+      "Retrying https://careers.cinnova.pk/current-openings/ after transient failure (attempt 1/2): Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.cinnova.pk/current-openings/",
+      "Failed to fetch cinnova: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.cinnova.pk/current-openings/",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=11 New=0"
+    ],
+    "oldJobCount": 11,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:45:31.859876+00:00"
+  },
+  {
+    "company": "codeninja",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=3 New=0"
+    ],
+    "oldJobCount": 3,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:46:20.573136+00:00"
+  },
+  {
+    "company": "hivebuy",
+    "type": "error_no_jobs",
+    "reason": "hivebuy: fetchState failed: join.com page has no __NEXT_DATA__ (blocked or layout changed)",
+    "error": "hivebuy: fetchState failed: join.com page has no __NEXT_DATA__ (blocked or layout changed)",
+    "details": [
+      "hivebuy: fetchState failed: join.com page has no __NEXT_DATA__ (blocked or layout changed)"
+    ],
+    "oldJobCount": 0,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:47:14.499469+00:00"
+  },
+  {
+    "company": "i2c",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=5 New=0"
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:47:44.995906+00:00"
+  },
+  {
+    "company": "infotech",
+    "type": "zero_jobs",
+    "reason": "HTTP2 protocol error (often bot protection)",
+    "error": "infotech: fetchState failed: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://infotechgroup.com/jobs-at-infotech/",
+    "details": [
+      "infotech: fetchState failed: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://infotechgroup.com/jobs-at-infotech/"
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:47:51.827450+00:00"
+  },
+  {
+    "company": "ml1",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "ML1 careers page has no job board listing (Simple Job Board removed; old job URLs 404)",
+    "details": [
+      "ML1 careers page has no job board listing (Simple Job Board removed; old job URLs 404)"
+    ],
+    "oldJobCount": 6,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:48:54.783753+00:00"
+  },
+  {
+    "company": "netsol",
+    "type": "zero_jobs",
+    "reason": "Scraper returned 0 jobs without logging an error (selectors or API shape likely changed)",
+    "error": "Scraper returned 0 jobs without logging an error (selectors or API shape likely changed)",
+    "details": [],
+    "oldJobCount": 1,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:48:56.591971+00:00"
+  },
+  {
+    "company": "qbatch",
+    "type": "zero_jobs",
+    "reason": "Domain does not resolve (DNS)",
+    "error": "qbatch: fetchState failed: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.qbatch.com/jobs",
+    "details": [
+      "qbatch: fetchState failed: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.qbatch.com/jobs"
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:49:54.115227+00:00"
+  },
+  {
+    "company": "thingtrax",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "thingtrax: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
+    "details": [
+      "thingtrax: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:51:59.103424+00:00"
+  },
+  {
+    "company": "tkxel",
+    "type": "zero_jobs",
+    "reason": "HTTP 5xx server error",
+    "error": "Failed to fetch TKXEL jobs: HTTP 520 for https://careers.tkxel.com/jobs/ (page removed or site down)",
+    "details": [
+      "Failed to fetch TKXEL jobs: HTTP 520 for https://careers.tkxel.com/jobs/ (page removed or site down)"
+    ],
+    "oldJobCount": 35,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:52:03.166483+00:00"
+  },
+  {
+    "company": "tps",
+    "type": "zero_jobs",
+    "reason": "Failed to fetch TPS jobs: WebHR API error: ORG_NOT_FOUND (TPS careers widget on tpsworldwide.com/careers is also empty)",
+    "error": "Failed to fetch TPS jobs: WebHR API error: ORG_NOT_FOUND (TPS careers widget on tpsworldwide.com/careers is also empty)",
+    "details": [
+      "Failed to fetch TPS jobs: WebHR API error: ORG_NOT_FOUND (TPS careers widget on tpsworldwide.com/careers is also empty)"
+    ],
+    "oldJobCount": 17,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:52:04.623103+00:00"
+  },
+  {
+    "company": "xgrid",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "Failed to fetch xgrid jobs: xgrid Freshteam account not found (Freshteam 'invalid domain' page); xgrid.co/open-positions shows no jobs",
+    "details": [
+      "Failed to fetch xgrid jobs: xgrid Freshteam account not found (Freshteam 'invalid domain' page); xgrid.co/open-positions shows no jobs"
+    ],
+    "oldJobCount": 7,
+    "newJobCount": 0,
+    "failedAt": "2026-12-08T19:52:33.726807+00:00"
+  }
+]

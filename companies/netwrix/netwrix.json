@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ats.rippling.com/en-GB/netwrix-corporation/jobs?page=0&jobBoardSlug=netwrix-corporation",
-  "fetchedAt": "2026-12-07T21:02:56.407487+00:00",
+  "fetchedAt": "2026-12-08T19:48:56.993373+00:00",
   "state": "open",
   "jobs": [
     {
@@ -54,16 +54,6 @@
       "state": "open"
     },
     {
-      "id": "edfbee537ff8da46b4b36d891e7d7ba4",
-      "title": "Expert Product Manager – Netwrix Auditor",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/5deaaa23-0332-4993-b82a-3be8b4cdb005",
-      "location": "United Kingdom",
-      "department": "Product Management",
-      "jobType": "REMOTE",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "81bbebc1cd2acebd411e77ac3417edc8",
       "title": "Expert Product Manager – Netwrix Auditor",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/b85c88f1-029e-455e-9d88-ee8e51bffeee",
@@ -78,6 +68,16 @@
       "title": "Expert Product Manager – Netwrix Auditor",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/747387d5-1b6e-46bd-9f9e-bd16ca2a3026",
       "location": "US",
+      "department": "Product Management",
+      "jobType": "REMOTE",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "edfbee537ff8da46b4b36d891e7d7ba4",
+      "title": "Expert Product Manager – Netwrix Auditor",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/5deaaa23-0332-4993-b82a-3be8b4cdb005",
+      "location": "United Kingdom",
       "department": "Product Management",
       "jobType": "REMOTE",
       "postedAt": "",
@@ -134,9 +134,9 @@
       "state": "open"
     },
     {
-      "id": "ca595d7dfb503d1fbc68be45768928f4",
-      "title": "Senior Software Engineer (Full Stack Web Developer with Frontend Focus)",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/0af0fbc3-f634-42f8-890d-757bfa1dd2d1",
+      "id": "3792c1be46a347c25787abd7aeb8e845",
+      "title": "Senior Software Engineer (NET Developer with SQL Knowledge)",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/02ba1298-66ea-473f-bbd2-5c422b063e1c",
       "location": "Pune, India",
       "department": "R&D",
       "jobType": "REMOTE",
@@ -244,9 +244,9 @@
       "state": "open"
     },
     {
-      "id": "e02baeedcddb0fb830248163a00a6d79",
+      "id": "9529bed14b85b78f97b07f8ea9c446e5",
       "title": "Renewals Manager",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/43eac654-7867-4140-8301-bfabdb4e21b9",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/94f44b14-236b-4e4e-b5ba-f140c2e190f0",
       "location": "Remote (United States)",
       "department": "Sales Renewals",
       "jobType": "REMOTE",
@@ -254,9 +254,9 @@
       "state": "open"
     },
     {
-      "id": "9529bed14b85b78f97b07f8ea9c446e5",
+      "id": "e02baeedcddb0fb830248163a00a6d79",
       "title": "Renewals Manager",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/94f44b14-236b-4e4e-b5ba-f140c2e190f0",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/43eac654-7867-4140-8301-bfabdb4e21b9",
       "location": "Remote (United States)",
       "department": "Sales Renewals",
       "jobType": "REMOTE",

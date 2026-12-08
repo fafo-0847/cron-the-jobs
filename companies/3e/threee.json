@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://jobs.ashbyhq.com/3e",
-  "fetchedAt": "2026-12-07T20:58:45.538792+00:00",
+  "fetchedAt": "2026-12-08T19:44:10.339557+00:00",
   "state": "open",
   "jobs": [
     {
@@ -104,7 +104,20 @@
       "jobType": "FullTime",
       "workplaceType": "Remote",
       "compensation": "",
-      "postedAt": "2026-11-25T14:27:50.379+00:00",
+      "postedAt": "2026-12-08T16:28:09.388+00:00",
+      "state": "open"
+    },
+    {
+      "id": "c2a193c59663956d1e29ed69ae81cb82",
+      "title": "Software Implementation Project Manager",
+      "link": "https://jobs.ashbyhq.com/3E/0e60deeb-0fe8-4a61-ae55-ecf13ea4a498",
+      "location": "Lancaster, UK",
+      "department": "Customer Experience",
+      "team": "Onboarding & Implementation",
+      "jobType": "FullTime",
+      "workplaceType": "Remote",
+      "compensation": "",
+      "postedAt": "2026-12-08T16:55:22.395+00:00",
       "state": "open"
     },
     {
@@ -170,6 +183,19 @@
       "workplaceType": "Remote",
       "compensation": "",
       "postedAt": "2026-11-25T16:15:12.608+00:00",
+      "state": "open"
+    },
+    {
+      "id": "4c643ae2c4c2b086c8f7e0fc63fc107e",
+      "title": "Director, AI Product Assurance",
+      "link": "https://jobs.ashbyhq.com/3E/0c0c3c74-08ee-45ea-b540-c89f72930e90",
+      "location": "Washington DC Metro Area",
+      "department": "Technology and Engineering",
+      "team": "Technology and Engineering",
+      "jobType": "FullTime",
+      "workplaceType": "Remote",
+      "compensation": "$175K – $205K",
+      "postedAt": "2026-12-07T23:08:10.646+00:00",
       "state": "open"
     }
   ]

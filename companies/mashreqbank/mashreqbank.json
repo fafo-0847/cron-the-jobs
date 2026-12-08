@@ -1,8 +1,38 @@
 {
   "sourceUrl": "https://hcld.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,locationId=300000000300311,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-07T21:02:17.545574+00:00",
+  "fetchedAt": "2026-12-08T19:48:18.335790+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "235eee03d489afd67f7c8b022979401d",
+      "title": "Manager - Digital Marketing & SEO",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6152",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-08",
+      "state": "open"
+    },
+    {
+      "id": "2ab44840350ea7cf00efc948fa078b59",
+      "title": "Assistant Manager Compliance",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6559",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-08",
+      "state": "open"
+    },
+    {
+      "id": "80ad05d3f535ea8dd337265061bb77d8",
+      "title": "Compliance Manager - Assurance",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7306",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-08",
+      "state": "open"
+    },
     {
       "id": "cf6fef488f9420ce7942799d2175f7fd",
       "title": "Domain Portfolio Lead.MGN Pak - TECH - Transformation Office.MIT - PAKCOE",

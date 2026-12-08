@@ -1,18 +1,18 @@
 {
   "sourceUrl": "https://telerelation.com/careers",
-  "fetchedAt": "2026-12-07T21:04:51.370609+00:00",
+  "fetchedAt": "2026-12-08T19:51:27.555834+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "655a642162f729d4144cadf60f66c3cb",
-      "title": "Sales & Business Development Executive",
+      "id": "46c180f25afe3912eafbc73fca16a827",
+      "title": "Sales & Marketing Analyst",
       "link": "https://telerelation.com/careers?job=sales-business-development-executive-51",
       "location": "NASTP-Lahore",
       "department": "OPERATIONS",
       "jobType": "Full Time",
       "postedAt": "",
       "state": "open",
-      "experience": "3+",
+      "experience": "2+",
       "workMode": "Onsite"
     },
     {
@@ -57,6 +57,18 @@
       "link": "https://telerelation.com/careers?job=Mechanical-Intern",
       "location": "Islamabad",
       "department": "MECHANICAL ENGINEERING",
+      "jobType": "Internship",
+      "postedAt": "",
+      "state": "open",
+      "experience": "0-1",
+      "workMode": "Onsite"
+    },
+    {
+      "id": "0416cba13056899dc510d71b2af3a924",
+      "title": "Intern",
+      "link": "https://telerelation.com/careers?job=Data-Analytics-1",
+      "location": "Lahore",
+      "department": "DATA & AI",
       "jobType": "Internship",
       "postedAt": "",
       "state": "open",

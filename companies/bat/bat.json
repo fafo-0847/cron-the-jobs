@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://careers.bat.com/en/search-jobs/Pakistan/1045/2/1168579/30/70/50/2",
-  "fetchedAt": "2026-12-07T20:59:18.614784+00:00",
+  "fetchedAt": "2026-12-08T19:44:48.853895+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "f4631d76bba3771605d726e22650c704",
+      "title": "Expression of Interest-NPI Associate Manager",
+      "link": "https://careers.bat.com/en/job/lahore/expression-of-interest-npi-associate-manager/1045/47591343424",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "1c87141d874542af294130a859143990",
+      "title": "Expression of Interest-NPI Deployment Manager",
+      "link": "https://careers.bat.com/en/job/lahore/expression-of-interest-npi-deployment-manager/1045/47591343232",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "1950aa2d8a90a9e04115d58669cffec5",
       "title": "Civil Incharge",

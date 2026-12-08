@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs/status/open?apikey=9xmcuwVUT7G1mbVPmcL25yZ74FLkAqq8",
-  "fetchedAt": "2026-12-07T21:03:04.774285+00:00",
+  "fetchedAt": "2026-12-08T19:49:35.231542+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "17069190a9c86b2ba4e08e540142d727",
+      "title": "GenAI Engineer - Arabic Speaking",
+      "link": "https://northbay.resumatorsite.com/apply/EO4Uc4Ggq8/job_20261208120541_5QRGWDVMXTFWQHVG",
+      "location": "United Arab Emirates",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-08",
+      "state": "open"
+    },
+    {
+      "id": "4e79ef4a01f74fafde37cf8bd93add09",
+      "title": "GenAI Engineer - Arabic Speaking",
+      "link": "https://northbay.resumatorsite.com/apply/AvU0CkZx4g/job_20261208172815_CSJHVQGGWFFC5YFK",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-08",
+      "state": "open"
+    },
     {
       "id": "8f01d41fbfa84dab4d54580b38d8df83",
       "title": "Network Security Engineer (L3)",
@@ -11,26 +31,6 @@
       "department": "Infrastructure",
       "jobType": "Full Time",
       "postedAt": "2026-11-24",
-      "state": "open"
-    },
-    {
-      "id": "b22c359a63b02ca4d44de8e6bc59ea93",
-      "title": "Devops Engineer - AWS",
-      "link": "https://northbay.resumatorsite.com/apply/omqplSY7ef/job_20261118123301_KQ5IYID8ONALCKYK",
-      "location": "Karachi, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-11-18",
-      "state": "open"
-    },
-    {
-      "id": "619608a0b560ad5e19aad0b7605d071c",
-      "title": "Devops Engineer - AWS",
-      "link": "https://northbay.resumatorsite.com/apply/3T9MekwUZa/job_20261118123419_DDSJBBN0BB5JNC8U",
-      "location": "Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-11-18",
       "state": "open"
     },
     {

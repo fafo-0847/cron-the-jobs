@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.algo.com/careers/#open-positions",
-  "fetchedAt": "2026-12-07T20:58:55.848210+00:00",
+  "fetchedAt": "2026-12-08T19:44:22.858752+00:00",
   "state": "open",
   "jobs": [
     {
@@ -10,6 +10,16 @@
       "location": "Lahore, Punjab",
       "department": "",
       "jobType": "Full-Time - Pakistan",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "a51261880decb3896a1a2da72500eaa4",
+      "title": "Marketing Specialist",
+      "link": "https://algomus.bamboohr.com/careers/288",
+      "location": "Calgary, Alberta",
+      "department": "Marketing",
+      "jobType": "Full Time - Canada",
       "postedAt": "",
       "state": "open"
     }

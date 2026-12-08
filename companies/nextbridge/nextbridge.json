@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://nextbridge.com/careers/?a=1",
-  "fetchedAt": "2026-12-07T21:03:04.454211+00:00",
+  "fetchedAt": "2026-12-08T19:49:33.916992+00:00",
   "state": "open",
   "jobs": [
     {
@@ -47,6 +47,16 @@
       "id": "df61d4e949252e98dbfebffa161490a3",
       "title": "Sales Development Representative",
       "link": "https://nextbridge.com/job-detail?job_id=6a8bfc195913156cf02959a4",
+      "location": "Lahore,Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "5206786034083b4adb63380d77e0d674",
+      "title": "Machinist/Fabricator",
+      "link": "https://nextbridge.com/job-detail?job_id=68caad28c31dd114be3bd0c1",
       "location": "Lahore,Pakistan",
       "department": "",
       "jobType": "",

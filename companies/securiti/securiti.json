@@ -1,12 +1,22 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-07T21:04:02.152345+00:00",
+  "fetchedAt": "2026-12-08T19:50:36.011868+00:00",
   "state": "open",
   "jobs": [
     {
       "id": "8c144ba0fa3f303f7ef95c9bf5c27efc",
       "title": "Lead Technical Program Manager",
       "link": "https://careers.veeam.com/job/san-jose/lead-technical-program-manager/22681/104310465616",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "de00e2bee5c2e4564474fe18ada6f7af",
+      "title": "Senior Engineer, Connector Framework",
+      "link": "https://careers.veeam.com/job/san-jose/senior-engineer-connector-framework/22681/103447781392",
       "location": "San Jose, CA",
       "department": "Securiti AI",
       "jobType": "",
@@ -207,16 +217,6 @@
       "id": "f2f4ff9cc9659e20774c1ff25f687cfa",
       "title": "Principal Product Manager, Graph & Reporting",
       "link": "https://careers.veeam.com/job/san-jose/principal-product-manager-graph-and-reporting/22681/100188433312",
-      "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "225de9cac8745e1cd8a84c61928cfce6",
-      "title": "Tech Lead - Connector Framework",
-      "link": "https://careers.veeam.com/job/san-jose/tech-lead-connector-framework/22681/103447781392",
       "location": "San Jose, CA",
       "department": "Securiti AI",
       "jobType": "",
