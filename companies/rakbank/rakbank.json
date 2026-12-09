@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-08T19:49:58.168750+00:00",
+  "fetchedAt": "2026-12-09T22:49:04.485318+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "743592ae6113adb080bf89dfb8907535",
+      "title": "Analyst",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1035",
+      "location": "DCO Corp.Office- 8th FLOOR",
+      "department": "",
+      "jobType": "On-site",
+      "postedAt": "2026-12-09",
+      "state": "open"
+    },
     {
       "id": "df71569912877b22bb4ac4ebf6629c11",
       "title": "Assistant Manager - Financial Control",
@@ -10,16 +20,6 @@
       "location": "DCO Corp.Office- 11th  FLOOR",
       "department": "",
       "jobType": "Hybrid",
-      "postedAt": "2026-12-07",
-      "state": "open"
-    },
-    {
-      "id": "ad96130f23427596a81fce1b49d9640c",
-      "title": "Assistant Relationship Manager - Commercial Assets Coverage",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1037",
-      "location": "Abu Dhabi",
-      "department": "",
-      "jobType": "On-site",
       "postedAt": "2026-12-07",
       "state": "open"
     },

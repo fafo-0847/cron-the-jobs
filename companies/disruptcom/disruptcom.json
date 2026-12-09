@@ -1,18 +1,29 @@
 {
   "sourceUrl": "https://disruptcom.odoo.com/jobs",
-  "fetchedAt": "2026-12-08T19:46:42.017943+00:00",
+  "fetchedAt": "2026-12-09T22:45:43.329055+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "f4c11df51a342b35ea69401f36e2ccc1",
-      "title": "Creative Director",
-      "link": "https://disruptcom.odoo.com/jobs/creative-director-98",
-      "location": "Pakistan",
+      "id": "9d50df4a5bc605149a29501088f5202c",
+      "title": "InfraStructure Engineer",
+      "link": "https://disruptcom.odoo.com/jobs/infrastructure-engineer-350",
+      "location": "Karachi, Pakistan",
       "department": "",
       "jobType": "",
       "postedAt": "",
       "state": "open",
-      "tags": "Pakistan"
+      "tags": "Karachi, Pakistan"
+    },
+    {
+      "id": "c4169883f19fdf9fa08ce6f32a21b1a6",
+      "title": "[SIMULATION] Social Media Executive (ZIG Finance)",
+      "link": "https://disruptcom.odoo.com/jobs/simulation-social-media-executive-zig-finance-362",
+      "location": "Karachi, Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open",
+      "tags": "Karachi, Pakistan"
     },
     {
       "id": "166aed9fd0730f19d5bb9934b27f8f74",
@@ -26,31 +37,20 @@
       "tags": "United States"
     },
     {
+      "id": "610f911dca30797c7d3385c41e9f9d68",
+      "title": "Legal Associate",
+      "link": "https://disruptcom.odoo.com/jobs/legal-associate-344",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open",
+      "tags": "Permanent | Pakistan"
+    },
+    {
       "id": "0381b3450193fb9028cc5c1a3f6d1d63",
       "title": "Infrastructure Engineer",
       "link": "https://disruptcom.odoo.com/jobs/infrastructure-engineer-347",
-      "location": "Remote",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open",
-      "tags": "Remote"
-    },
-    {
-      "id": "44a6a2a030bd4b99eb659334ae836b46",
-      "title": "Infrastructure Engineer",
-      "link": "https://disruptcom.odoo.com/jobs/infrastructure-engineer-348",
-      "location": "Karachi, Pakistan",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open",
-      "tags": "Karachi, Pakistan"
-    },
-    {
-      "id": "71340aace369e12fcd4b50a9bc6bc0c0",
-      "title": "Sales Manager",
-      "link": "https://disruptcom.odoo.com/jobs/sales-manager-351",
       "location": "Remote",
       "department": "",
       "jobType": "",

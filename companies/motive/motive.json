@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-08T19:48:54.971168+00:00",
+  "fetchedAt": "2026-12-09T22:48:00.273698+00:00",
   "state": "open",
   "jobs": [
     {
@@ -103,6 +103,15 @@
       "state": "open"
     },
     {
+      "id": "1b6374398ed1bc5fb289fd34fcbc4f7c",
+      "title": "Senior Backline Support Engineer",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8875595002",
+      "location": "Hybrid - Islamabad & Lahore",
+      "department": "Customer Support (CSP)",
+      "postedAt": "2026-12-09T15:42:20-05:00",
+      "state": "open"
+    },
+    {
       "id": "e4da010c9bc3e99fb8368185e94efe72",
       "title": "Technical Support Specialist",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8889321002",
@@ -175,15 +184,6 @@
       "state": "open"
     },
     {
-      "id": "88ce8eedc7b767842f4385e8cacadecc",
-      "title": "Global Director, Role Readiness",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8842429002",
-      "location": "United States - Remote",
-      "department": "Enablement",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "fd686e74d56839fdc1ef9930ba6f38bf",
       "title": "Senior Customer Education Consultant",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8935202002",
@@ -247,15 +247,6 @@
       "state": "open"
     },
     {
-      "id": "1fea3a56fb045d888137e2d11396a318",
-      "title": "Lead FP&A Analyst",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8782062002",
-      "location": "United States - Remote",
-      "department": "Finance",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "24a588f447cce08a4995552b33d0cef1",
       "title": "Manager/Senior Manager FP&A- GTM",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8922857002",
@@ -265,12 +256,12 @@
       "state": "open"
     },
     {
-      "id": "e23b19b13432d167fe00473b9f1992c4",
-      "title": "Director, FP&A",
+      "id": "8b73a17c9d89876c0a02fba43e237e31",
+      "title": "Director, Product Finance",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8941487002",
       "location": "United States - Remote",
       "department": "Finance",
-      "postedAt": "2026-11-18T13:33:18-05:00",
+      "postedAt": "2026-12-08T17:40:13-05:00",
       "state": "open"
     },
     {
@@ -343,15 +334,6 @@
       "location": "United States - Remote",
       "department": "GTM Strategy and Sales Operations",
       "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "9e5ae41a27d0795f13d06bd4bd19c914",
-      "title": "Sales Operations Manager- SMB",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8811673002",
-      "location": "United States - Remote",
-      "department": "GTM Strategy and Sales Operations",
-      "postedAt": "2026-12-07T11:57:20-05:00",
       "state": "open"
     },
     {
@@ -526,15 +508,6 @@
       "state": "open"
     },
     {
-      "id": "8d84efc160ce1b63f228b6f2c6b26f32",
-      "title": "Implementation Consultant",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8892611002",
-      "location": "Pakistan - Remote",
-      "department": "Implementation",
-      "postedAt": "2026-11-19T15:33:38-05:00",
-      "state": "open"
-    },
-    {
       "id": "397dc0971b4fb7bac8f6596379d4c165",
       "title": "Senior Manager, IT Engineering",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8756912002",
@@ -595,6 +568,15 @@
       "location": "United States - San Francisco, California",
       "department": "Marketing",
       "postedAt": "2026-11-16T19:46:04-05:00",
+      "state": "open"
+    },
+    {
+      "id": "7812d50c7a59d015ac358bf1119dac49",
+      "title": "Director, International Marketing (US remote)",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8642918002",
+      "location": "United States - Remote",
+      "department": "Marketing",
+      "postedAt": "2026-12-09T13:22:59-05:00",
       "state": "open"
     },
     {
@@ -751,30 +733,12 @@
       "state": "open"
     },
     {
-      "id": "d032d1f14761747e44b8a6d742eb10f7",
-      "title": "RevOps Strategic Initiatives Manager",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8654142002",
-      "location": "United States - Remote; United States - San Francisco, California",
-      "department": "Order Management",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "6671993c95ce2a93530438259d62acf0",
       "title": "Staff Product Manager",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8191727002",
       "location": "United Kingdom",
       "department": "Product",
       "postedAt": "2026-11-19T15:30:29-05:00",
-      "state": "open"
-    },
-    {
-      "id": "842f22dfdea2e3eb58ad22a817760974",
-      "title": "Senior Product Operations Manager ",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8235467002",
-      "location": "Mexico City - Hybrid",
-      "department": "Product",
-      "postedAt": "2026-11-19T15:30:45-05:00",
       "state": "open"
     },
     {
@@ -937,15 +901,6 @@
       "location": "Remote - Islamabad & Lahore",
       "department": "Sales CMRL EXP",
       "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "303c8ef58918581a1bc78a5dfaf854e0",
-      "title": "Senior Solutions Engineer, Enterprise (Canada)",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8916786002",
-      "location": "Canada - Remote",
-      "department": "Sales Engineer Canada",
-      "postedAt": "2026-11-19T15:33:51-05:00",
       "state": "open"
     },
     {
@@ -1269,7 +1224,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8971244002",
       "location": "United Kingdom",
       "department": "SDR UK",
-      "postedAt": "2026-12-08T14:29:40-05:00",
+      "postedAt": "2026-12-09T15:56:31-05:00",
       "state": "open"
     },
     {
@@ -1306,15 +1261,6 @@
       "location": "United States - Remote",
       "department": "Security",
       "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "8ae26f39ef420624b2c47169f19beaa9",
-      "title": "Security Software Engineer",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8831546002",
-      "location": "Canada - Hybrid",
-      "department": "Security",
-      "postedAt": "2026-11-24T12:33:55-05:00",
       "state": "open"
     },
     {

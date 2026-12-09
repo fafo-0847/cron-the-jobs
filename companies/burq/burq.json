@@ -1,24 +1,24 @@
 {
   "sourceUrl": "https://apply.workable.com/burq/",
-  "fetchedAt": "2026-12-07T20:59:25.162581+00:00",
+  "fetchedAt": "2026-12-09T22:44:55.018385+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "5e2f12315f293fb7c770f3dbca2f1cbb",
+      "title": "Sr Manager | DSP & Carrier Sourcing",
+      "link": "https://apply.workable.com/burq/j/584AC9ABBE/",
+      "location": "United States",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "f9f4a1a926badf92688bd48598c3dd14",
       "title": "VP of Finance",
       "link": "https://apply.workable.com/burq/j/4D385B6031/",
       "location": "United States Canada",
       "department": "Finance",
-      "jobType": "Full time",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "5ec54fb0999563a4d3740137e0b37914",
-      "title": "Manager, Supply Strategy & Operations",
-      "link": "https://apply.workable.com/burq/j/6A965D93C8/",
-      "location": "United States",
-      "department": "Go-to-Market",
       "jobType": "Full time",
       "postedAt": "",
       "state": "open"

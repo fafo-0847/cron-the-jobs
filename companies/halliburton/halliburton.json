@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.halliburton.com/category/engineering-science-technology-jobs/543/8646032/1",
-  "fetchedAt": "2026-12-08T19:47:11.099790+00:00",
+  "fetchedAt": "2026-12-09T22:46:15.604379+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "70c66a689d3079b60c6f44ed44c69a8c",
+      "title": "Data Scientist",
+      "link": "https://careers.halliburton.com/job/bengaluru/data-scientist/543/104376923584",
+      "location": "Bengaluru, Karnataka , India",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "10a875cd6726e8a708d5f249627c2935",
       "title": "Brazil - RJ - Computational Scientist (Physics)",
@@ -214,16 +224,6 @@
       "state": "open"
     },
     {
-      "id": "393a790149f19788f1851b5f95a6eda3",
-      "title": "Computational Geoscience Internship",
-      "link": "https://careers.halliburton.com/job/abingdon/computational-geoscience-internship/543/104041206272",
-      "location": "Abingdon, Oxfordshire, England , United Kingdom",
-      "department": "Engineering/Science/Technology|Administrative Services",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "ba268bcad11ebb5be45a8293098333db",
       "title": "Wireline Engineer",
       "link": "https://careers.halliburton.com/job/khobar/wireline-engineer/543/104028583312",
@@ -238,26 +238,6 @@
       "title": "Wireline Engineer",
       "link": "https://careers.halliburton.com/job/khobar/wireline-engineer/543/104028583280",
       "location": "31952, Al Khobar, Saudi Arabia , Saudi Arabia",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "84ebbdb6dcd13255c255867fb3103aa9",
-      "title": "Unit Mgr-SDL",
-      "link": "https://careers.halliburton.com/job/baku/unit-mgr-sdl/543/102758370304",
-      "location": "Baku, Baku City , Azerbaijan",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "06bd535722cc6c36129faec40db963d2",
-      "title": "Program Professional (Drill Bits and Service)",
-      "link": "https://careers.halliburton.com/job/ban-bo-phawong/program-professional-drill-bits-and-service/543/103986528176",
-      "location": "Ban Bo Phawong, Nakhon Sawan , Thailand",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",
@@ -918,16 +898,6 @@
       "title": "Associate Software Engineer",
       "link": "https://careers.halliburton.com/job/bengaluru/associate-software-engineer/543/96418821280",
       "location": "Bengaluru, Karnataka , India",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "0d38b2bf4cfc0a16cc136ad5afef24c2",
-      "title": "Suriname - Paramaribo: Laboratory Technician, Chemistry Associate - Cementing",
-      "link": "https://careers.halliburton.com/job/paramaribo/suriname-paramaribo-laboratory-technician-chemistry-associate-cementing/543/101005650576",
-      "location": "Paramaribo, Distrikt Paramaribo , Suriname",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",

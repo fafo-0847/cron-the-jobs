@@ -1,17 +1,28 @@
 {
   "sourceUrl": "https://savvital.breezy.hr",
-  "fetchedAt": "2026-12-08T19:50:20.573292+00:00",
+  "fetchedAt": "2026-12-09T22:49:29.073468+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "3343c47bcfb026345737fb18a7928a4d",
-      "title": "Accounting Associate",
-      "link": "https://savvital.breezy.hr/p/7385a26e47ae-accounting-associate",
-      "location": "Pakistan",
-      "department": "Pakistan",
+      "id": "5f01a341a1b23919ffcdf8704cd04066",
+      "title": "Bilingual Sales Associate",
+      "link": "https://savvital.breezy.hr/p/4b5548cf9aa8-bilingual-sales-associate",
+      "location": "Peru",
+      "department": "Peru",
       "jobType": "Full-Time",
-      "remoteType": "",
-      "postedAt": "2026-12-01T18:46:59.982Z",
+      "remoteType": "Fully remote, no location restrictions",
+      "postedAt": "2026-12-09T17:56:24.305Z",
+      "state": "open"
+    },
+    {
+      "id": "1fc74953dc8479c89656750b2698c8fb",
+      "title": "Bilingual Sales Associate",
+      "link": "https://savvital.breezy.hr/p/f1b75d7ff2ce-bilingual-sales-associate",
+      "location": "Guatemala",
+      "department": "Guatemala",
+      "jobType": "Full-Time",
+      "remoteType": "Fully remote, no location restrictions",
+      "postedAt": "2026-12-09T18:00:17.403Z",
       "state": "open"
     },
     {
@@ -81,28 +92,6 @@
       "state": "open"
     },
     {
-      "id": "da2c87d3bab5df921fab22cf40818357",
-      "title": "Insurance Sales Associate",
-      "link": "https://savvital.breezy.hr/p/4b5548cf9aa8-insurance-sales-associate",
-      "location": "Peru",
-      "department": "Peru",
-      "jobType": "Full-Time",
-      "remoteType": "Fully remote, no location restrictions",
-      "postedAt": "2026-12-08T17:27:07.153Z",
-      "state": "open"
-    },
-    {
-      "id": "989985eb860ad817a95aa68fe7d75e5c",
-      "title": "Insurance Sales Associate",
-      "link": "https://savvital.breezy.hr/p/f1b75d7ff2ce-insurance-sales-associate",
-      "location": "Guatemala",
-      "department": "Guatemala",
-      "jobType": "Full-Time",
-      "remoteType": "Fully remote, no location restrictions",
-      "postedAt": "2026-12-08T17:28:34.015Z",
-      "state": "open"
-    },
-    {
       "id": "1ecc5b7bba273eedc296b5ca6fb68a43",
       "title": "Quality of Earnings Analyst",
       "link": "https://savvital.breezy.hr/p/89be44509f52-quality-of-earnings-analyst",
@@ -122,17 +111,6 @@
       "jobType": "Full-Time",
       "remoteType": "Hybrid (Some remote, some in person)",
       "postedAt": "2026-10-20T16:40:38.048Z",
-      "state": "open"
-    },
-    {
-      "id": "143b44b7f1058762008e19ff9e72b35e",
-      "title": "Sales Associate - South Africa",
-      "link": "https://savvital.breezy.hr/p/746b2ae9122e-sales-associate-south-africa",
-      "location": "South Africa",
-      "department": "South Africa",
-      "jobType": "Full-Time",
-      "remoteType": "Fully remote, no location restrictions",
-      "postedAt": "2026-12-03T17:56:52.906Z",
       "state": "open"
     },
     {

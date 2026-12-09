@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ats.rippling.com/en-GB/netwrix-corporation/jobs?page=0&jobBoardSlug=netwrix-corporation",
-  "fetchedAt": "2026-12-08T19:48:56.993373+00:00",
+  "fetchedAt": "2026-12-09T22:48:02.751675+00:00",
   "state": "open",
   "jobs": [
     {
@@ -54,6 +54,16 @@
       "state": "open"
     },
     {
+      "id": "edfbee537ff8da46b4b36d891e7d7ba4",
+      "title": "Expert Product Manager – Netwrix Auditor",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/5deaaa23-0332-4993-b82a-3be8b4cdb005",
+      "location": "United Kingdom",
+      "department": "Product Management",
+      "jobType": "REMOTE",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "81bbebc1cd2acebd411e77ac3417edc8",
       "title": "Expert Product Manager – Netwrix Auditor",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/b85c88f1-029e-455e-9d88-ee8e51bffeee",
@@ -68,16 +78,6 @@
       "title": "Expert Product Manager – Netwrix Auditor",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/747387d5-1b6e-46bd-9f9e-bd16ca2a3026",
       "location": "US",
-      "department": "Product Management",
-      "jobType": "REMOTE",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "edfbee537ff8da46b4b36d891e7d7ba4",
-      "title": "Expert Product Manager – Netwrix Auditor",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/5deaaa23-0332-4993-b82a-3be8b4cdb005",
-      "location": "United Kingdom",
       "department": "Product Management",
       "jobType": "REMOTE",
       "postedAt": "",
@@ -100,16 +100,6 @@
       "location": "Pune, India",
       "department": "R&D",
       "jobType": "REMOTE",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "586ba5908f22f63eb1e73f43b70e3d41",
-      "title": "Senior QA Engineer - Netwrix Privilege Secure Discovery",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/2572b5ad-d830-4524-90da-fb2abee7911d",
-      "location": "Kraków, Poland",
-      "department": "R&D",
-      "jobType": "ON_SITE",
       "postedAt": "",
       "state": "open"
     },
@@ -264,22 +254,22 @@
       "state": "open"
     },
     {
-      "id": "2961570b469a55732aeace33456fda13",
-      "title": "Senior Technical Support Engineer",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/70283aba-bc12-4d4b-ae47-7705afec98ed",
-      "location": "Lahore, Pakistan",
-      "department": "Technical Support",
-      "jobType": "ON_SITE",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "ed23d9c9824e304c7b1f7588434635e8",
       "title": "Senior Technical Support Engineer",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/e430dc69-693f-4a79-8f63-d5613d07c505",
       "location": "Pakistan",
       "department": "Technical Support",
       "jobType": "HYBRID",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "2961570b469a55732aeace33456fda13",
+      "title": "Senior Technical Support Engineer",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/70283aba-bc12-4d4b-ae47-7705afec98ed",
+      "location": "Lahore, Pakistan",
+      "department": "Technical Support",
+      "jobType": "ON_SITE",
       "postedAt": "",
       "state": "open"
     },
@@ -294,9 +284,9 @@
       "state": "open"
     },
     {
-      "id": "ac7cefa0ed129328092ce370b939755b",
+      "id": "67b858c183c977a1af0c75d1650160e6",
       "title": "Technical Support Engineer",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/3f26e3ae-83bf-428a-a512-fc98e28c3dc7",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/9c906e09-58f2-496f-9a69-d0eefcb80634",
       "location": "Lahore, Pakistan",
       "department": "Technical Support",
       "jobType": "ON_SITE",
@@ -304,9 +294,9 @@
       "state": "open"
     },
     {
-      "id": "67b858c183c977a1af0c75d1650160e6",
+      "id": "ac7cefa0ed129328092ce370b939755b",
       "title": "Technical Support Engineer",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/9c906e09-58f2-496f-9a69-d0eefcb80634",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/3f26e3ae-83bf-428a-a512-fc98e28c3dc7",
       "location": "Lahore, Pakistan",
       "department": "Technical Support",
       "jobType": "ON_SITE",

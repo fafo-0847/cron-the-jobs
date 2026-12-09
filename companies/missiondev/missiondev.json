@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://mission.dev/api/opportunities?page=1&perPage=12",
-  "fetchedAt": "2026-12-08T19:48:20.794225+00:00",
+  "fetchedAt": "2026-12-09T22:47:26.338276+00:00",
   "state": "open",
   "jobs": [
     {
@@ -17,22 +17,6 @@
       "missionName": "AI Platform Solutions",
       "missionDescription": "Support enterprise customers in adopting and scaling AI solutions by partnering closely to translate business needs into practical, high-impact technical implementations. Work collaboratively to design, develop, and deploy machine learning and AI applications using the platform, ensuring solutions align with customer objectives and deliver measurable value. Contribute to end-to-end AI initiatives — from problem definition through deployment — while maintaining a strong focus on scalability, reliability, and real-world impact.",
       "postedAt": "2026-11-17T14:52:56Z",
-      "state": "open"
-    },
-    {
-      "id": "9f78f541828a27a08c1389ff1a530564",
-      "title": "Senior Compliance Manager",
-      "link": "",
-      "location": "United States of America, Canada",
-      "department": "Cybersecurity Engineer, Quality Assurance Specialist",
-      "jobType": "ONSITE",
-      "engagementType": "FULL_TIME_EMPLOYMENT",
-      "primarySkills": "Jira",
-      "secondarySkills": "HIPAA Compliance Training",
-      "slug": "SYNAISE001375",
-      "missionName": "AI & Engineering Talent Wanted: Multiple Roles, All Levels",
-      "missionDescription": "Specialized talent firm on a broad, multi-role hiring mandate across engineering, AI, and product. Openings span the full spectrum, from individual contributors like software developers, AI/ML engineers, MLOps and data engineers, and product designers to engineering managers and senior technology leaders. The focus is on production-ready professionals who have shipped real systems at scale and can contribute from day one. Supporting fast-moving tech companies building ambitious AI and software roadmaps. If you're looking for your next challenge with high-growth teams, we'd love to connect.",
-      "postedAt": "2026-10-26T21:55:56Z",
       "state": "open"
     },
     {

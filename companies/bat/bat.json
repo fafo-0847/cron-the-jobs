@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.bat.com/en/search-jobs/Pakistan/1045/2/1168579/30/70/50/2",
-  "fetchedAt": "2026-12-08T19:44:48.853895+00:00",
+  "fetchedAt": "2026-12-09T22:44:48.218876+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "bd629b4ccca81a9c2cea610a0fa8ec78",
+      "title": "Key Accounts Executive - Karachi North",
+      "link": "https://careers.bat.com/en/job/karachi/key-accounts-executive-karachi-north/1045/47615186432",
+      "location": "Karachi, Sindh",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "f4631d76bba3771605d726e22650c704",
       "title": "Expression of Interest-NPI Associate Manager",
@@ -38,16 +48,6 @@
       "title": "D&A Regional Manager - APMEA",
       "link": "https://careers.bat.com/en/job/lahore/d-and-a-regional-manager-apmea/1045/47392976128",
       "location": "Lahore, Punjab",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "18b98a917c1906befd6232fc1a85716f",
-      "title": "Senior Comms Manager",
-      "link": "https://careers.bat.com/en/job/islamabad/senior-comms-manager/1045/47195724032",
-      "location": "Islamabad, Islamabad",
       "department": "",
       "jobType": "",
       "postedAt": "",

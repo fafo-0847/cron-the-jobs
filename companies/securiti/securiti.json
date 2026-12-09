@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-08T19:50:36.011868+00:00",
+  "fetchedAt": "2026-12-09T22:50:21.939347+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "5bac83179d9c286ea34eb180fd085b04",
+      "title": "Director, Sales, US West & Canada",
+      "link": "https://careers.veeam.com/job/united-states/director-sales-us-west-and-canada/22681/104394560720",
+      "location": "United States",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "47804867070d026da26b6f709b03e647",
+      "title": "Senior DevOps Engineer",
+      "link": "https://careers.veeam.com/job/north-sydney/senior-devops-engineer/22681/104373070480",
+      "location": "North Sydney, New South Wales",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "8c144ba0fa3f303f7ef95c9bf5c27efc",
       "title": "Lead Technical Program Manager",

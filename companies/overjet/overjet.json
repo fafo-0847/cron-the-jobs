@@ -1,18 +1,8 @@
 {
   "sourceUrl": "https://www.overjet.com/careers",
-  "fetchedAt": "2026-12-08T19:49:42.981015+00:00",
+  "fetchedAt": "2026-12-09T22:48:49.472526+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "8edccaac0d2f9b2bd9c7ea1e6833df5e",
-      "title": "Account Executive",
-      "link": "https://jobs.ashbyhq.com/Overjet/482071c4-40ac-4e53-94dc-f6c4f451b0a7",
-      "location": "San Mateo, CA",
-      "department": "Sales & Marketing",
-      "jobType": "FullTime",
-      "postedAt": "2026-04-08T19:16:53.271+00:00",
-      "state": "open"
-    },
     {
       "id": "3c2d6d6ae44b21c88699d027f2fbc601",
       "title": "Forward Deployed Engineer",
@@ -77,7 +67,7 @@
       "id": "f78149efff67ec52b589e151bace8250",
       "title": "Revenue Accounting Manager",
       "link": "https://jobs.ashbyhq.com/Overjet/cf982071-e3a6-4830-b26f-4fbbb1e18435",
-      "location": "Salt Lake City, UT",
+      "location": "United States, Remote",
       "department": "G&A",
       "jobType": "FullTime",
       "postedAt": "2026-07-14T20:41:20.783+00:00",
@@ -284,16 +274,6 @@
       "state": "open"
     },
     {
-      "id": "b059505cc0befe4ede21d8d95c363504",
-      "title": "Lead Product Manager, Agentic",
-      "link": "https://jobs.ashbyhq.com/Overjet/c450ae59-3b79-4eb7-a286-6b63ef69856b",
-      "location": "Pakistan",
-      "department": "R&D",
-      "jobType": "FullTime",
-      "postedAt": "2026-11-13T17:46:42.014+00:00",
-      "state": "open"
-    },
-    {
       "id": "9b020903f2b89fcb8f35fad02ddcfda6",
       "title": "Director of Product",
       "link": "https://jobs.ashbyhq.com/Overjet/ffdfd369-499b-43e9-ac83-d3f4a8b415e1",
@@ -304,13 +284,23 @@
       "state": "open"
     },
     {
-      "id": "ee5592bcd01419163cf0691849a608a4",
-      "title": "Senior Engineering Manager",
+      "id": "e6e5fbfafa7ef4d5d88a50e2156ea1bd",
+      "title": "Director of Engineering",
       "link": "https://jobs.ashbyhq.com/Overjet/f93adca4-2a03-4fbf-b7b0-c984c2ceeb42",
       "location": "San Mateo, CA",
       "department": "R&D",
       "jobType": "FullTime",
       "postedAt": "2026-11-24T21:27:27.265+00:00",
+      "state": "open"
+    },
+    {
+      "id": "7b512502b9d11b53e2f40a59d9249373",
+      "title": "Engineering Manager",
+      "link": "https://jobs.ashbyhq.com/Overjet/0cda91b0-cc0b-4c86-bd3e-a81d80de07f3",
+      "location": "San Mateo, CA",
+      "department": "R&D",
+      "jobType": "FullTime",
+      "postedAt": "2026-12-09T14:47:22.908+00:00",
       "state": "open"
     },
     {
@@ -324,6 +314,26 @@
       "state": "open"
     },
     {
+      "id": "2cc3f44ad1167d055b92a289803907cd",
+      "title": "Senior Director of Engineering",
+      "link": "https://jobs.ashbyhq.com/Overjet/f7bddfe7-1e31-41b7-a850-95d104340944",
+      "location": "San Mateo, CA",
+      "department": "R&D",
+      "jobType": "FullTime",
+      "postedAt": "2026-12-09T14:57:01.309+00:00",
+      "state": "open"
+    },
+    {
+      "id": "b059505cc0befe4ede21d8d95c363504",
+      "title": "Lead Product Manager, Agentic",
+      "link": "https://jobs.ashbyhq.com/Overjet/c450ae59-3b79-4eb7-a286-6b63ef69856b",
+      "location": "Pakistan",
+      "department": "R&D",
+      "jobType": "FullTime",
+      "postedAt": "2026-12-09T14:56:14.685+00:00",
+      "state": "open"
+    },
+    {
       "id": "c564907ea070ee2c062f0a879aa90a68",
       "title": "Account Executive, Agentic",
       "link": "https://jobs.ashbyhq.com/Overjet/adf93c05-c50e-4908-8810-9e733762ed01",
@@ -331,6 +341,26 @@
       "department": "Sales & Marketing",
       "jobType": "FullTime",
       "postedAt": "2026-12-07T18:23:02.775+00:00",
+      "state": "open"
+    },
+    {
+      "id": "bda249ce9477d3607be30c91bc830f5e",
+      "title": "Senior Engineering Manager",
+      "link": "https://jobs.ashbyhq.com/Overjet/3ed7e254-22e2-4cbb-89e3-ea299dc23b21",
+      "location": "San Mateo, CA",
+      "department": "R&D",
+      "jobType": "FullTime",
+      "postedAt": "2026-12-09T15:04:07.548+00:00",
+      "state": "open"
+    },
+    {
+      "id": "b975ad1ba7b44462d2ed534ea536df39",
+      "title": "Senior Software Engineer",
+      "link": "https://jobs.ashbyhq.com/Overjet/aae3bf21-4cf5-4d9d-aad3-e9e5f49ecbe5",
+      "location": "San Mateo, CA",
+      "department": "R&D",
+      "jobType": "FullTime",
+      "postedAt": "2026-12-09T15:08:31.562+00:00",
       "state": "open"
     }
   ]

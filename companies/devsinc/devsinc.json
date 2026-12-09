@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-08T19:46:39.355322+00:00",
+  "fetchedAt": "2026-12-09T22:45:40.637264+00:00",
   "state": "open",
   "jobs": [
     {
@@ -313,19 +313,6 @@
       "state": "open",
       "experience": "Mid-Senior level",
       "education": "",
-      "isRemote": false
-    },
-    {
-      "id": "f252a4aab7fac1de9af43482bd79eb74",
-      "title": "Senior Software Engineer - MERN Stack",
-      "link": "https://apply.workable.com/j/8A72D35C1B",
-      "location": "Islamabad, Pakistan",
-      "department": "Cluster Head",
-      "jobType": "Full-time",
-      "postedAt": "2026-11-16",
-      "state": "open",
-      "experience": "Mid-Senior level",
-      "education": "Bachelor's Degree",
       "isRemote": false
     },
     {

@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://retailo.zohorecruit.com/jobs/Careers",
-  "fetchedAt": "2026-12-08T19:50:11.143423+00:00",
+  "fetchedAt": "2026-12-09T22:49:19.866539+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "742d94479dacbae8628069cf92a5c3e1",
+      "title": "Senior Front-end JS Developer",
+      "link": "https://retailo.zohorecruit.com/jobs/Careers/605534000021401143/Senior-Front-end-JS-Developer?source=CareerSite",
+      "location": "Islamabad, Punjab, Pakistan",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "04/24/2025",
+      "state": "open"
+    },
     {
       "id": "fa8ce54060f5761c3a0cd0f118607dcc",
       "title": "Senior Backend JS Developer",
@@ -17,16 +27,6 @@
       "id": "fa32acd02e22ceae2f8c77697268f62a",
       "title": "Full Stack Developer",
       "link": "https://retailo.zohorecruit.com/jobs/Careers/605534000021401123/Full-Stack-Developer?source=CareerSite",
-      "location": "Islamabad, Punjab, Pakistan",
-      "department": "",
-      "jobType": "Full time",
-      "postedAt": "04/24/2025",
-      "state": "open"
-    },
-    {
-      "id": "742d94479dacbae8628069cf92a5c3e1",
-      "title": "Senior Front-end JS Developer",
-      "link": "https://retailo.zohorecruit.com/jobs/Careers/605534000021401143/Senior-Front-end-JS-Developer?source=CareerSite",
       "location": "Islamabad, Punjab, Pakistan",
       "department": "",
       "jobType": "Full time",

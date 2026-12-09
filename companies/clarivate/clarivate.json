@@ -1,19 +1,8 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-12-08T19:45:41.950912+00:00",
+  "fetchedAt": "2026-12-09T22:45:11.625980+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "d777659602a75386b5866f03e98864f5",
-      "title": "Lead Infrastructure Engineer (Exchange, Entra, Intune & Microsoft 365)",
-      "link": "https://careers.clarivate.com/job/JREQ136679/Lead-Infrastructure-Engineer-Exchange-Entra-Intune-Microsoft-365",
-      "location": "Philadelphia, Pennsylvania, United States of America",
-      "department": "Other",
-      "jobType": "",
-      "jobCode": "JREQ136679",
-      "postedAt": "",
-      "state": "open"
-    },
     {
       "id": "4faa7c61c207313260090871ead1cedc",
       "title": "Senior Infrastructure Engineer (Storage, Backup)",
@@ -37,17 +26,6 @@
       "state": "open"
     },
     {
-      "id": "6a8b306516da5b941a9f8fa5e8da5207",
-      "title": "Lead Software Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ134655/Lead-Software-Engineer",
-      "location": "Ann Arbor, Michigan, United States of America",
-      "department": "Intellectual Property",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ134655",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "a8a50f4675f14d4c1483cb707a3a37f7",
       "title": "Senior Director, Software Engineering-  Annuities",
       "link": "https://careers.clarivate.com/job/JREQ137111/Senior-Director-Software-Engineering-Annuities",
@@ -55,94 +33,6 @@
       "department": "Intellectual Property",
       "jobType": "Hybrid",
       "jobCode": "JREQ137111",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "169762677efa1621e4b27fffd1b53188",
-      "title": "Senior Software Engineer (Java)",
-      "link": "https://careers.clarivate.com/job/JREQ136996/Senior-Software-Engineer-Java",
-      "location": "Belgrade, Serbia",
-      "department": "Intellectual Property",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136996",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "cc73028699c9e68ca4651c02ebc1ad98",
-      "title": "Senior Development Operations Engineer, Vega",
-      "link": "https://careers.clarivate.com/job/JREQ137192/Senior-Development-Operations-Engineer-Vega",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137192",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "eec7b288d84da6ec9daee7aa49829bab",
-      "title": "Senior Solutions Architect (Oracle Financials)",
-      "link": "https://careers.clarivate.com/job/JREQ135946/Senior-Solutions-Architect-Oracle-Financials",
-      "location": "",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ135946",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "d5dadc19ea7f1c10f7dbd27d91bd3559",
-      "title": "Senior Software Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ137186/Senior-Software-Engineer",
-      "location": "Jerusalem, Israel",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137186",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "808a3662939bba87bd8e14012a624920",
-      "title": "Lead Software Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ137191/Lead-Software-Engineer",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137191",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "3c50b881d3c72ea3578d63d798425aa0",
-      "title": "Solutions Architect",
-      "link": "https://careers.clarivate.com/job/JREQ136972/Solutions-Architect",
-      "location": "",
-      "department": "Intellectual Property",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136972",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "5eda01fba25145fe435c07be771571d4",
-      "title": "Manager, Solutions Analysis",
-      "link": "https://careers.clarivate.com/job/JREQ137202/Manager-Solutions-Analysis",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137202",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "eb2b065d6a95746e2b05e60471413fba",
-      "title": "IT Support Services Analyst",
-      "link": "https://careers.clarivate.com/job/JREQ136215/IT-Support-Services-Analyst",
-      "location": "London, United Kingdom",
-      "department": "IT Services",
-      "jobType": "On-Site",
-      "jobCode": "JREQ136215",
       "postedAt": "",
       "state": "open"
     },
@@ -169,6 +59,39 @@
       "state": "open"
     },
     {
+      "id": "d5dadc19ea7f1c10f7dbd27d91bd3559",
+      "title": "Senior Software Engineer",
+      "link": "https://careers.clarivate.com/job/JREQ137186/Senior-Software-Engineer",
+      "location": "Jerusalem, Israel",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137186",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "5eda01fba25145fe435c07be771571d4",
+      "title": "Manager, Solutions Analysis",
+      "link": "https://careers.clarivate.com/job/JREQ137202/Manager-Solutions-Analysis",
+      "location": "Belgrade, Serbia",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137202",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "eb2b065d6a95746e2b05e60471413fba",
+      "title": "IT Support Services Analyst",
+      "link": "https://careers.clarivate.com/job/JREQ136215/IT-Support-Services-Analyst",
+      "location": "London, United Kingdom",
+      "department": "IT Services",
+      "jobType": "On-Site",
+      "jobCode": "JREQ136215",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "15d6f6f3cffb3886e1f0d3b99afe5427",
       "title": "Senior Software Engineer (AI-Assisted Engineering)",
       "link": "https://careers.clarivate.com/job/JREQ137145/Senior-Software-Engineer-AI-Assisted-Engineering",
@@ -180,13 +103,57 @@
       "state": "open"
     },
     {
-      "id": "54180f362bcc85e961c83c6a15e46e85",
-      "title": "Salesforce Admin - Business Systems Analyst",
-      "link": "https://careers.clarivate.com/job/JREQ137104/Salesforce-Admin-Business-Systems-Analyst",
+      "id": "169762677efa1621e4b27fffd1b53188",
+      "title": "Senior Software Engineer (Java)",
+      "link": "https://careers.clarivate.com/job/JREQ136996/Senior-Software-Engineer-Java",
+      "location": "Belgrade, Serbia",
+      "department": "Intellectual Property",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136996",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "cc73028699c9e68ca4651c02ebc1ad98",
+      "title": "Senior Development Operations Engineer, Vega",
+      "link": "https://careers.clarivate.com/job/JREQ137192/Senior-Development-Operations-Engineer-Vega",
+      "location": "Belgrade, Serbia",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137192",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "808a3662939bba87bd8e14012a624920",
+      "title": "Lead Software Engineer",
+      "link": "https://careers.clarivate.com/job/JREQ137191/Lead-Software-Engineer",
+      "location": "Belgrade, Serbia",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137191",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "eec7b288d84da6ec9daee7aa49829bab",
+      "title": "Senior Solutions Architect (Oracle Financials)",
+      "link": "https://careers.clarivate.com/job/JREQ135946/Senior-Solutions-Architect-Oracle-Financials",
       "location": "",
       "department": "IT Services",
       "jobType": "Hybrid",
-      "jobCode": "JREQ137104",
+      "jobCode": "JREQ135946",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "3c50b881d3c72ea3578d63d798425aa0",
+      "title": "Solutions Architect",
+      "link": "https://careers.clarivate.com/job/JREQ136972/Solutions-Architect",
+      "location": "",
+      "department": "Intellectual Property",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136972",
       "postedAt": "",
       "state": "open"
     },
@@ -213,17 +180,6 @@
       "state": "open"
     },
     {
-      "id": "9d611eb5cca6f7eb25904f2b08a9b6b1",
-      "title": "Quality Assurance Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ137206/Quality-Assurance-Engineer",
-      "location": "Jerusalem, Israel",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137206",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "7b6e842f2f3bea8a12432d109b4bc303",
       "title": "Lead Software Engineer (Salesforce)",
       "link": "https://careers.clarivate.com/job/JREQ136809/Lead-Software-Engineer-Salesforce",
@@ -242,6 +198,17 @@
       "department": "IT Services",
       "jobType": "On-Site",
       "jobCode": "JREQ137125",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "9d611eb5cca6f7eb25904f2b08a9b6b1",
+      "title": "Quality Assurance Engineer",
+      "link": "https://careers.clarivate.com/job/JREQ137206/Quality-Assurance-Engineer",
+      "location": "Jerusalem, Israel",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137206",
       "postedAt": "",
       "state": "open"
     },
@@ -275,6 +242,50 @@
       "department": "IT Services",
       "jobType": "Hybrid",
       "jobCode": "JREQ136020",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "7ee4dede420cd96f78b2febfbd6da9b6",
+      "title": "Senior Team Lead, Infrastructure Engineering (Storage, Backup)",
+      "link": "https://careers.clarivate.com/job/JREQ136885/Senior-Team-Lead-Infrastructure-Engineering-Storage-Backup",
+      "location": "Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "On-Site",
+      "jobCode": "JREQ136885",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "67c00f61a2e47a23f0d1ecb5b85b2e12",
+      "title": "Senior Development Operations Engineer - FINOPS",
+      "link": "https://careers.clarivate.com/job/JREQ137121/Senior-Development-Operations-Engineer-FINOPS",
+      "location": "Barcelona, Spain",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137121",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "356be21c782b40b5d6b85b9485112f04",
+      "title": "Senior Cloud Operations Engineer",
+      "link": "https://careers.clarivate.com/job/JREQ136638/Senior-Cloud-Operations-Engineer",
+      "location": "Barcelona, Spain",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136638",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "589bb19b35443fc90e0bba945f3c4523",
+      "title": "Senior Storage Engineer",
+      "link": "https://careers.clarivate.com/job/JREQ136835/Senior-Storage-Engineer",
+      "location": "Barcelona, Spain",
+      "department": "IT Services",
+      "jobType": "On-Site",
+      "jobCode": "JREQ136835",
       "postedAt": "",
       "state": "open"
     }

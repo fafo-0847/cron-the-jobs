@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://hiring.purelogics.com/careers",
-  "fetchedAt": "2026-12-08T19:49:53.707762+00:00",
+  "fetchedAt": "2026-12-09T22:49:00.253665+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "72542b1f3ab7b499e959bde935535773",
+      "title": "Technical Project Manager",
+      "link": "https://hiring.purelogics.com/careers/job/2292",
+      "location": "Lahore",
+      "department": "Project Management",
+      "jobType": "Full Time, Onsite",
+      "postedAt": "2026-12-09T13:17:05.947073",
+      "state": "open"
+    },
     {
       "id": "75770c7f998ffa3c09f6672d57dbcb38",
       "title": "SaaS Sales & Customer Success Lead",

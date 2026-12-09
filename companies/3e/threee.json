@@ -1,34 +1,8 @@
 {
   "sourceUrl": "https://jobs.ashbyhq.com/3e",
-  "fetchedAt": "2026-12-08T19:44:10.339557+00:00",
+  "fetchedAt": "2026-12-09T22:44:03.166546+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "f0999585444cfe5c9aadaee285e355cf",
-      "title": "HR Intern",
-      "link": "https://jobs.ashbyhq.com/3E/f495c1fb-aa11-4630-a699-797a309f2596",
-      "location": "Germany",
-      "department": "Human Resources",
-      "team": "Human Resources",
-      "jobType": "FullTime",
-      "workplaceType": "OnSite",
-      "compensation": "€18K – €26K • Offers Bonus",
-      "postedAt": "2026-07-07T17:53:00.437+00:00",
-      "state": "open"
-    },
-    {
-      "id": "0f059a376c905d909ceb94e8c6a4e860",
-      "title": "HR Operations Associate – German Speaking",
-      "link": "https://jobs.ashbyhq.com/3E/13f708eb-d002-41e0-953f-82934b0f885f",
-      "location": "Sofia, Bulgaria",
-      "department": "Human Resources",
-      "team": "Human Resources",
-      "jobType": "FullTime",
-      "workplaceType": "Hybrid",
-      "compensation": "€18K – €26K",
-      "postedAt": "2026-11-11T16:08:57.478+00:00",
-      "state": "open"
-    },
     {
       "id": "3d8ac2c6bed11ed63a0b6b6c35a48a23",
       "title": "Senior / Managing Consultant – Chemical Regulatory",
@@ -37,7 +11,7 @@
       "department": "Professional Services",
       "team": "Yordas",
       "jobType": "FullTime",
-      "workplaceType": "OnSite",
+      "workplaceType": "Remote",
       "compensation": "",
       "postedAt": "2026-11-30T14:01:51.449+00:00",
       "state": "open"
@@ -95,19 +69,6 @@
       "state": "open"
     },
     {
-      "id": "c379484894c0d8c4361485f3ce769b14",
-      "title": "Software Implementation Specialist",
-      "link": "https://jobs.ashbyhq.com/3E/930933d4-7a10-4a7b-9be1-603f77863788",
-      "location": "Lancaster, UK",
-      "department": "Customer Experience",
-      "team": "Onboarding & Implementation",
-      "jobType": "FullTime",
-      "workplaceType": "Remote",
-      "compensation": "",
-      "postedAt": "2026-12-08T16:28:09.388+00:00",
-      "state": "open"
-    },
-    {
       "id": "c2a193c59663956d1e29ed69ae81cb82",
       "title": "Software Implementation Project Manager",
       "link": "https://jobs.ashbyhq.com/3E/0e60deeb-0fe8-4a61-ae55-ecf13ea4a498",
@@ -137,39 +98,13 @@
       "id": "7549ed451f34b6770df946a269f9e1b4",
       "title": "Associate Consultant - Regulatory Intelligence",
       "link": "https://jobs.ashbyhq.com/3E/8702cb3e-563f-411c-b32b-fb6009077bc4",
-      "location": "Remote, UK",
+      "location": "Lancaster, UK",
       "department": "Professional Services",
       "team": "Professional Services",
       "jobType": "FullTime",
-      "workplaceType": "Remote",
+      "workplaceType": "OnSite",
       "compensation": "",
       "postedAt": "2026-12-02T15:24:29.787+00:00",
-      "state": "open"
-    },
-    {
-      "id": "9c566b4dd452d6e56cb467e8e00a70d8",
-      "title": "Customer Success Manager, UK",
-      "link": "https://jobs.ashbyhq.com/3E/e7bd05d2-4583-49aa-8aad-2245694c4c5e",
-      "location": "Remote, UK",
-      "department": "Commercial",
-      "team": "Customer Success",
-      "jobType": "FullTime",
-      "workplaceType": "Remote",
-      "compensation": "",
-      "postedAt": "2026-11-11T20:10:52.416+00:00",
-      "state": "open"
-    },
-    {
-      "id": "b42ad87722e02fd5a4c52056036065b9",
-      "title": "Part-time HR Generalist",
-      "link": "https://jobs.ashbyhq.com/3E/3ef523d6-52ca-4a1d-ac23-34495f64ce95",
-      "location": "Germany",
-      "department": "Human Resources",
-      "team": "Human Resources",
-      "jobType": "FullTime",
-      "workplaceType": "",
-      "compensation": "€18K – €26K • Offers Bonus",
-      "postedAt": "2026-11-11T16:03:44.358+00:00",
       "state": "open"
     },
     {
@@ -183,6 +118,19 @@
       "workplaceType": "Remote",
       "compensation": "",
       "postedAt": "2026-11-25T16:15:12.608+00:00",
+      "state": "open"
+    },
+    {
+      "id": "f1c30b4c94eaba8df505fe9621f0f3d6",
+      "title": "Enterprise Account Executive",
+      "link": "https://jobs.ashbyhq.com/3E/a0317a2d-62eb-4fe9-af12-a3d29bcd7b25",
+      "location": "London, UK",
+      "department": "Commercial",
+      "team": "Sales",
+      "jobType": "FullTime",
+      "workplaceType": "Remote",
+      "compensation": "",
+      "postedAt": "2026-12-09T21:37:24.845+00:00",
       "state": "open"
     },
     {

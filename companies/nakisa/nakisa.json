@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nakisa/jobs?content=true",
-  "fetchedAt": "2026-12-08T19:48:55.041059+00:00",
+  "fetchedAt": "2026-12-09T22:48:00.365150+00:00",
   "state": "open",
   "jobs": [
     {
@@ -23,6 +23,17 @@
       "jobType": "",
       "requisitionId": "131",
       "postedAt": "2026-11-13T16:34:38-05:00",
+      "state": "open"
+    },
+    {
+      "id": "8d722eac9db3e26f99d50fac4e272682",
+      "title": "Revenue Operations Coordinator",
+      "link": "https://nakisa.com/career-opportunities/?gh_jid=5041753101",
+      "location": "Montréal, Quebec, Canada",
+      "department": "Business Development",
+      "jobType": "",
+      "requisitionId": "134",
+      "postedAt": "2026-12-09T10:17:37-05:00",
       "state": "open"
     },
     {

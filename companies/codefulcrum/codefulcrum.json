@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.codefulcrum.com/careers",
-  "fetchedAt": "2026-12-08T19:45:49.868728+00:00",
+  "fetchedAt": "2026-12-09T22:45:19.638675+00:00",
   "state": "open",
   "jobs": [
     {
@@ -15,35 +15,24 @@
       "state": "open"
     },
     {
-      "id": "525b2a5db050081b4fec149c64fee963",
-      "title": "BD Executive",
-      "link": "/careers/business-development-executive",
+      "id": "8856a9b30230d75fc32bdd685e3752ec",
+      "title": "Graphic Designer",
+      "link": "/careers/graphic-designer",
       "location": "On-Site",
       "department": "",
       "jobType": "",
-      "description": "Join our team as a Business Development Executive to connect with passion and drive our sales.",
+      "description": "Join our team to craft captivating and design intuitive graphics that delight users.",
       "postedAt": "",
       "state": "open"
     },
     {
-      "id": "88e392afa623c5543c77e23d0983ec0e",
-      "title": "UI/UX Designer",
-      "link": "/careers/ui-ux-designer",
+      "id": "5f9301f20213095862b60bbc2a8eac0b",
+      "title": "Marketing Specialist",
+      "link": "/careers/marketing-specialist",
       "location": "On-Site",
       "department": "",
       "jobType": "",
-      "description": "Join our team to craft captivating user journeys and design intuitive interfaces that delight users.",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "44f4ba5169b8fd1278397267dbf5c14d",
-      "title": "Software Engineer (Python)",
-      "link": "/careers/software-engineer-python",
-      "location": "On-Site",
-      "department": "",
-      "jobType": "",
-      "description": "Join us as a Software Engineer to build dynamic web applications and fuel our future with powerful Python magic.",
+      "description": "Join our team as a Marketing Specialist to connect with passion and drive our marketing.",
       "postedAt": "",
       "state": "open"
     },
@@ -55,39 +44,6 @@
       "department": "",
       "jobType": "",
       "description": "Join our team as a Software Engineer to create robust backend solutions and enhance our development process.",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "75c8a83a42c4f48ed76a82f35ee8cd8b",
-      "title": "Software Engineer (JavaScript)",
-      "link": "/careers/software-engineer-javascript",
-      "location": "On-Site",
-      "department": "",
-      "jobType": "",
-      "description": "Join us as a Software Engineer to bring web experiences to life with cutting-edge front-end development.",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "90b2a213623d1ab255eca570f416e3dd",
-      "title": "Human Resources (HR)",
-      "link": "/careers/human-resources",
-      "location": "On-Site",
-      "department": "",
-      "jobType": "",
-      "description": "Join our team as an HR Executive to enhance employee relations and improve our HR practices.",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "0f793248e9104703b8265e6284d14a90",
-      "title": "Fresh Graduate 2026",
-      "link": "/careers/fresh-graduate",
-      "location": "On-Site",
-      "department": "",
-      "jobType": "",
-      "description": "Ready to take your career to the next level? We’re searching for motivated, curious, and driven individuals who want to make an impact. Join a collaborative team where your ideas matter and your skills truly shine.",
       "postedAt": "",
       "state": "open"
     }

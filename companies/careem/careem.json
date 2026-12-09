@@ -1,6 +1,79 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/careem/departments",
-  "fetchedAt": "2026-12-08T19:45:27.999677+00:00",
+  "fetchedAt": "2026-12-09T22:44:59.967581+00:00",
   "state": "open",
-  "jobs": []
+  "jobs": [
+    {
+      "id": "b0cfa754cd604430f97c0a00617223ae",
+      "title": "Senior Sales Associate",
+      "link": "https://boards.greenhouse.io/careem/jobs/8963300002?gh_jid=8963300002",
+      "location": "Amman, Jordan",
+      "department": "Food & Dineout Jordan",
+      "postedAt": "2026-11-30T05:23:10-05:00",
+      "state": "open"
+    },
+    {
+      "id": "3ef162fce94927a6799b6664ba8d0b8d",
+      "title": "Account Manager I",
+      "link": "https://boards.greenhouse.io/careem/jobs/8873949002?gh_jid=8873949002",
+      "location": "Dubai, United Arab Emirates",
+      "department": "Food & Dineout UAE",
+      "postedAt": "2026-11-11T00:19:36-05:00",
+      "state": "open"
+    },
+    {
+      "id": "0ea0df75d79e170b952e205c095d17cd",
+      "title": "Sales Executive",
+      "link": "https://boards.greenhouse.io/careem/jobs/8873980002?gh_jid=8873980002",
+      "location": "Dubai, United Arab Emirates",
+      "department": "Food & Dineout UAE",
+      "postedAt": "2026-11-11T00:19:36-05:00",
+      "state": "open"
+    },
+    {
+      "id": "46606546316c405a9cbecb5d99b41305",
+      "title": "Quality Specialist",
+      "link": "https://boards.greenhouse.io/careem/jobs/8916073002?gh_jid=8916073002",
+      "location": "Dubai, United Arab Emirates",
+      "department": "Groceries Category Management",
+      "postedAt": "2026-11-11T00:19:36-05:00",
+      "state": "open"
+    },
+    {
+      "id": "15b430f1db94509daf9f3f1330a4d309",
+      "title": "Software Engineer II - Backend | NextGen Engineering",
+      "link": "https://boards.greenhouse.io/careem/jobs/7004825002?gh_jid=7004825002",
+      "location": "Lahore, Pakistan",
+      "department": "Satellite Engineering",
+      "postedAt": "2026-11-11T00:19:36-05:00",
+      "state": "open"
+    },
+    {
+      "id": "ab53522d3a293f11b202e220f7386729",
+      "title": "Software Engineer I - Backend | NextGen Engineering",
+      "link": "https://boards.greenhouse.io/careem/jobs/7107610002?gh_jid=7107610002",
+      "location": "Karachi, Pakistan; Lahore, Pakistan",
+      "department": "Satellite Engineering",
+      "postedAt": "2026-11-11T00:19:36-05:00",
+      "state": "open"
+    },
+    {
+      "id": "6c34b0d7bb35a8f92a120987b3880b01",
+      "title": "Account Manager II - Shops",
+      "link": "https://boards.greenhouse.io/careem/jobs/8899591002?gh_jid=8899591002",
+      "location": "Dubai, United Arab Emirates",
+      "department": "Shops - UAE",
+      "postedAt": "2026-11-23T02:42:34-05:00",
+      "state": "open"
+    },
+    {
+      "id": "2a8bcbe69e6e8113095b3aaf0aa4aa6c",
+      "title": "Supply Planning Lead",
+      "link": "https://boards.greenhouse.io/careem/jobs/8916303002?gh_jid=8916303002",
+      "location": "Karachi, Pakistan",
+      "department": "Supply Chain & Store Operations",
+      "postedAt": "2026-11-23T00:13:22-05:00",
+      "state": "open"
+    }
+  ]
 }

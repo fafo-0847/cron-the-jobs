@@ -1,18 +1,8 @@
 {
   "sourceUrl": "https://vfairs.zohorecruit.com/jobs/careers?",
-  "fetchedAt": "2026-12-08T19:52:22.614681+00:00",
+  "fetchedAt": "2026-12-09T22:52:08.970154+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "3b42c53cd819b58178caaffd515f6285",
-      "title": "Product Manager",
-      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000005786020/Product-Manager?source=CareerSite",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "",
-      "jobType": "Full time",
-      "postedAt": "10/09/2026",
-      "state": "open"
-    },
     {
       "id": "faaa6142571e54f16358db3b0f0d9add",
       "title": "Content Marketer",
@@ -24,13 +14,23 @@
       "state": "open"
     },
     {
-      "id": "ed9e43a595aac1df459bb8b11a6f4ba6",
-      "title": "Account Executive (UK)",
-      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000005440168/Account-Executive-UK-?source=CareerSite",
-      "location": "Remote Job",
+      "id": "3b42c53cd819b58178caaffd515f6285",
+      "title": "Product Manager",
+      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000005786020/Product-Manager?source=CareerSite",
+      "location": "Lahore, Punjab, Pakistan",
       "department": "",
       "jobType": "Full time",
-      "postedAt": "10/20/2026",
+      "postedAt": "10/09/2026",
+      "state": "open"
+    },
+    {
+      "id": "768ac63ed25801a93436d3ba1d5ada97",
+      "title": "Project Manager (KSA)",
+      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000002173005/Project-Manager-KSA-?source=CareerSite",
+      "location": "Riyadh, Ar Riyad, Saudi Arabia",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "09/07/2026",
       "state": "open"
     },
     {
@@ -44,13 +44,13 @@
       "state": "open"
     },
     {
-      "id": "85c0c23725cbbcc391c08600e7fe0c0e",
-      "title": "Account Executive (Australia)",
-      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000000676128/Account-Executive-Australia-?source=CareerSite",
+      "id": "ed9e43a595aac1df459bb8b11a6f4ba6",
+      "title": "Account Executive (UK)",
+      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000005440168/Account-Executive-UK-?source=CareerSite",
       "location": "Remote Job",
       "department": "",
       "jobType": "Full time",
-      "postedAt": "12/01/2026",
+      "postedAt": "10/20/2026",
       "state": "open"
     },
     {
@@ -64,13 +64,13 @@
       "state": "open"
     },
     {
-      "id": "768ac63ed25801a93436d3ba1d5ada97",
-      "title": "Project Manager (KSA)",
-      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000002173005/Project-Manager-KSA-?source=CareerSite",
-      "location": "Riyadh, Ar Riyad, Saudi Arabia",
+      "id": "85c0c23725cbbcc391c08600e7fe0c0e",
+      "title": "Account Executive (Australia)",
+      "link": "https://vfairs.zohorecruit.com/jobs/careers/619320000000676128/Account-Executive-Australia-?source=CareerSite",
+      "location": "Remote Job",
       "department": "",
       "jobType": "Full time",
-      "postedAt": "09/07/2026",
+      "postedAt": "12/01/2026",
       "state": "open"
     },
     {

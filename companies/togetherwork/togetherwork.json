@@ -1,8 +1,30 @@
 {
   "sourceUrl": "https://www.togetherwork.com/jobs/togetherwork/",
-  "fetchedAt": "2026-12-08T19:52:04.246444+00:00",
+  "fetchedAt": "2026-12-09T22:51:48.880534+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "2d64f1391b07f6e07ddeff1d0d57909a",
+      "title": "Senior Quality Engineer",
+      "link": "https://www.togetherwork.com/jobs/togetherwork/senior-quality-engineer/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "description": "Senior Quality Engineer Location: Location: Austin, TX, Atlanta, GA, open to remote for the right candidate Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, including but not limited to OPT, STEM OPT, H-1B, or any […]",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "69ea4b7d7d04698b329df71753fd5c01",
+      "title": "Demand Generation Manager",
+      "link": "https://www.togetherwork.com/jobs/togetherwork/demand-generation-manager-2/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "description": "Title: Demand Generation Manager  Location: Austin, TX (Hybrid Preferred; Open to Remote) We are looking for an Demand Gen/Integrated Marketing Manager to serve as the primary driver of demand generation and pipeline growth across TogetherWork’s portfolio of vertical software and payments solutions. This role is responsible for developing integrated marketing campaigns that translate product positioning […]",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "1979a426c62dda782dd0a08b7898e701",
       "title": "Demand Generation Manager",
@@ -33,17 +55,6 @@
       "department": "",
       "jobType": "",
       "description": "Delivery Product Manager – Payments & Marketplace Department: Product Reports To: Vice President of Product and Strategy – Platform Location: Austin, TX (Hybrid Preferred; Travel Required)   Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, […]",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "ec8a3c5a39e283857532ff97b889f9c2",
-      "title": "Senior Full Stack Engineer",
-      "link": "https://www.togetherwork.com/jobs/togetherwork/senior-full-stack-engineer/",
-      "location": "",
-      "department": "",
-      "jobType": "",
-      "description": "Senior Full Stack Engineer Location: Austin, TX, Atlanta, GA, open to remote for the right candidate Work Authorization Notice: Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind, including but not limited to OPT, STEM OPT, H-1B, or any […]",
       "postedAt": "",
       "state": "open"
     },
