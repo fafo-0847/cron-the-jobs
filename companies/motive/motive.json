@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-09T22:48:00.273698+00:00",
+  "fetchedAt": "2026-12-11T00:39:49.239264+00:00",
   "state": "open",
   "jobs": [
     {
@@ -360,7 +360,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8949125002",
       "location": "United States - Remote",
       "department": "GTM Strategy and Sales Operations",
-      "postedAt": "2026-12-02T12:40:49-05:00",
+      "postedAt": "2026-12-10T11:42:15-05:00",
       "state": "open"
     },
     {
@@ -370,6 +370,24 @@
       "location": "Remote - Islamabad",
       "department": "GTM Strategy and Sales Operations",
       "postedAt": "2026-12-02T09:14:55-05:00",
+      "state": "open"
+    },
+    {
+      "id": "2741c2168a1f5faef442e29a54c2564c",
+      "title": "Senior Director, GTM Strategy & Operations",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8981880002",
+      "location": "United States - Remote",
+      "department": "GTM Strategy and Sales Operations",
+      "postedAt": "2026-12-10T19:17:42-05:00",
+      "state": "open"
+    },
+    {
+      "id": "c63499f98665668a95fcb7b04362d595",
+      "title": "Vice President, Sales Operations",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8981985002",
+      "location": "United States - Remote",
+      "department": "GTM Strategy and Sales Operations",
+      "postedAt": "2026-12-10T19:39:04-05:00",
       "state": "open"
     },
     {
@@ -469,15 +487,6 @@
       "location": "Canada - Remote",
       "department": "HR",
       "postedAt": "2026-11-23T10:00:50-05:00",
-      "state": "open"
-    },
-    {
-      "id": "09f5c16ceaf16fe23063a9dfa1837576",
-      "title": "People Business Partner (HRBP)",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8961828002",
-      "location": "Hybrid - Islamabad",
-      "department": "HR",
-      "postedAt": "2026-11-30T03:55:32-05:00",
       "state": "open"
     },
     {
@@ -730,6 +739,15 @@
       "location": "Mexico City - Hybrid",
       "department": "MM Emerging Sales",
       "postedAt": "2026-11-19T15:32:39-05:00",
+      "state": "open"
+    },
+    {
+      "id": "d3f6a518653abe61b8501b4ab1437c0a",
+      "title": "Technical Program Analyst",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8978288002",
+      "location": "Pakistan - Remote",
+      "department": "Post Sale Operations",
+      "postedAt": "2026-12-10T04:46:04-05:00",
       "state": "open"
     },
     {
@@ -1062,7 +1080,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8608835002",
       "location": "United States - Remote",
       "department": "Sales MM NL",
-      "postedAt": "2026-11-16T13:23:43-05:00",
+      "postedAt": "2026-12-10T12:29:49-05:00",
       "state": "open"
     },
     {
@@ -1143,7 +1161,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8767271002",
       "location": "Hybrid - Toronto",
       "department": "SDR Canada",
-      "postedAt": "2026-11-19T15:32:54-05:00",
+      "postedAt": "2026-12-10T12:27:45-05:00",
       "state": "open"
     },
     {

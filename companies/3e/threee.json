@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://jobs.ashbyhq.com/3e",
-  "fetchedAt": "2026-12-09T22:44:03.166546+00:00",
+  "fetchedAt": "2026-12-11T00:34:59.639375+00:00",
   "state": "open",
   "jobs": [
     {
@@ -144,6 +144,19 @@
       "workplaceType": "Remote",
       "compensation": "$175K – $205K",
       "postedAt": "2026-12-07T23:08:10.646+00:00",
+      "state": "open"
+    },
+    {
+      "id": "4094ba13d02e5d164e40f62f232de3f7",
+      "title": "Implementation Project Manager",
+      "link": "https://jobs.ashbyhq.com/3E/ecb030e8-a454-4f34-833b-34ec269190f9",
+      "location": "Remote GA",
+      "department": "Customer Experience",
+      "team": "Customer Experience",
+      "jobType": "FullTime",
+      "workplaceType": "Remote",
+      "compensation": "$60K – $80K • Offers Bonus",
+      "postedAt": "2026-12-10T20:24:10.024+00:00",
       "state": "open"
     }
   ]

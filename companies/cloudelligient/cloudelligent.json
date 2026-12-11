@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://cloudelligent.applytojob.com/apply",
-  "fetchedAt": "2026-12-09T22:45:12.132020+00:00",
+  "fetchedAt": "2026-12-11T00:36:01.866234+00:00",
   "state": "open",
   "jobs": [
     {
@@ -17,6 +17,26 @@
       "id": "6e5863dbf29e8bd33e730d3e28a849eb",
       "title": "AWS Solutions Architect- AI/ML",
       "link": "https://cloudelligent.applytojob.com/apply/U7AN6RaboB/AWS-Solutions-Architect-AIML",
+      "location": "Austin, TX",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "d9888098887793c5919299b194287cff",
+      "title": "Customer Success Manager",
+      "link": "https://cloudelligent.applytojob.com/apply/zqi0H0SWsV/Customer-Success-Manager",
+      "location": "Dallas, TX",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "09cb4d313d75edb87e314dde81017f65",
+      "title": "Customer Success Manager",
+      "link": "https://cloudelligent.applytojob.com/apply/XaOJfzayLU/Customer-Success-Manager",
       "location": "Austin, TX",
       "department": "",
       "jobType": "",

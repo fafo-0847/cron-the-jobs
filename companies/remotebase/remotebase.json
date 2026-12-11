@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://remotebase.com/jobs",
-  "fetchedAt": "2026-12-09T22:49:16.145854+00:00",
+  "fetchedAt": "2026-12-11T00:41:05.043968+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "2f5c0608f71fdd9eac701368b2bb4a19",
+      "title": "Senior Data Governance & Analytics Lead",
+      "link": "https://remotebase.com/jobs/276BF825C9",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Engineering Department",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "3320d9aefa2edc77ce46b465f0e1d7be",
+      "title": "Senior Compute Sourcing | AI Hardware & GPU Cloud",
+      "link": "https://remotebase.com/jobs/B155537F24",
+      "location": "Riyadh, Saudi Arabia",
+      "department": "Engineering Department",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "9fbff28e7dd6e0be3c410d701c3ce4d8",
       "title": "Senior GeoAI Engineer (Remote Sensing & GIS)",

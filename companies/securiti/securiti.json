@@ -1,8 +1,38 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-09T22:50:21.939347+00:00",
+  "fetchedAt": "2026-12-11T00:41:35.833467+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "522cdae147d56c167790fdd8537f4953",
+      "title": "Director, Sales, US Central",
+      "link": "https://careers.veeam.com/job/united-states/director-sales-us-central/22681/104438964480",
+      "location": "United States",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "fccb03c9b3ff3965f0bcb08e9cbaef9d",
+      "title": "Staff Security Engineer, App Security & Compliance",
+      "link": "https://careers.veeam.com/job/san-jose/staff-security-engineer-app-security-and-compliance/22681/103792260368",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "6443f8f1ddcc7142f840c2e25e85047f",
+      "title": "Senior Engineer, Hyperscale Analytics",
+      "link": "https://careers.veeam.com/job/san-jose/senior-engineer-hyperscale-analytics/22681/100632516864",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "5bac83179d9c286ea34eb180fd085b04",
       "title": "Director, Sales, US West & Canada",
@@ -77,16 +107,6 @@
       "id": "914038f7db99fed6effd7860516cdd5e",
       "title": "Staff Engineer, Graph & Graph APIs",
       "link": "https://careers.veeam.com/job/san-jose/staff-engineer-graph-and-graph-apis/22681/103778893456",
-      "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "887ddb71bcc780f4cb5a49da7fe4f639",
-      "title": "Staff Security Engineer - App Security & Compliance",
-      "link": "https://careers.veeam.com/job/san-jose/staff-security-engineer-app-security-and-compliance/22681/103792260368",
       "location": "San Jose, CA",
       "department": "Securiti AI",
       "jobType": "",
@@ -424,16 +444,6 @@
       "state": "open"
     },
     {
-      "id": "e29356017ff00416257b18cb229e834f",
-      "title": "Senior Engineer - Hyperscale Analytics",
-      "link": "https://careers.veeam.com/job/san-jose/senior-engineer-hyperscale-analytics/22681/100632516864",
-      "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "41d127fe9e5615f8c454f77c6faf7773",
       "title": "Sales Specialist - Data & AI Security - SF Bay",
       "link": "https://careers.veeam.com/job/san-francisco/sales-specialist-data-and-ai-security-sf-bay/22681/101032680288",
@@ -478,16 +488,6 @@
       "title": "Sales Specialist - Data & AI Security",
       "link": "https://careers.veeam.com/job/houston/sales-specialist-data-and-ai-security/22681/91673101120",
       "location": "Houston, TX",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "bd443d99261b8977fcec8518a9ff32f0",
-      "title": "Sales Engineer - Data & AI Security",
-      "link": "https://careers.veeam.com/job/spain/sales-engineer-data-and-ai-security/22681/92297965728",
-      "location": "Spain",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",

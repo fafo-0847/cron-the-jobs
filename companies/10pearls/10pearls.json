@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs?apikey=jB0b57gnKdU9rqBWvqQpxzITAPrHUFaz",
-  "fetchedAt": "2026-12-09T22:44:03.029091+00:00",
+  "fetchedAt": "2026-12-11T00:34:59.478504+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "7917933fc379a86c74d5e98514bb547a",
+      "title": "Senior Solution Architect - (Contractual)",
+      "link": "https://10pearls.resumatorsite.com/apply/rugwnHbGwR/job_20261210122035_CZOFXICQGT9UJUFC",
+      "location": "Karachi,Lahore,Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Contracted",
+      "postedAt": "2026-12-10",
+      "state": "open"
+    },
+    {
+      "id": "6c89cd37564e64c08a2e6109e14f1c7a",
+      "title": "Senior Functional Consultant – Microsoft Dynamics 365 Supply Chain Management",
+      "link": "https://10pearls.resumatorsite.com/apply/BFhaOUnyI1/job_20261210094203_NNKWIKGDOPYTXPJO",
+      "location": "Lahore,Karachi, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-10",
+      "state": "open"
+    },
     {
       "id": "087f14cf6908a1ebee229500b7687e10",
       "title": "Senior Business Intelligence Analyst",
@@ -74,8 +94,8 @@
       "state": "open"
     },
     {
-      "id": "c0e35379356e4c2d1fff49d91ca8c39d",
-      "title": "Senior Marketing Data Analyst - Afternoon Shift",
+      "id": "baad7ed6b48786e215ce384db9f66406",
+      "title": "Senior Data Analyst - Afternoon Shift",
       "link": "https://10pearls.resumatorsite.com/apply/3CFGCjmF8O/job_20261202134359_T89XBQ1EISS9HFRV",
       "location": "Karachi, Lahore, Islamabad, Pakistan",
       "department": "",
@@ -981,26 +1001,6 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2025-09-30",
-      "state": "open"
-    },
-    {
-      "id": "811a36d359b943703c84e66d92ad5d60",
-      "title": "Senior Test Consultant - Manual",
-      "link": "https://10pearls.resumatorsite.com/apply/x3wxMC7MOS/job_20250926095140_UHGGYWG4R1UXXEXF",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-09-26",
-      "state": "open"
-    },
-    {
-      "id": "0e5844bffe95af4a27add702d4d089f3",
-      "title": "Staff/Senior Software Consultant - Python - Afternoon Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/ULSi3VqPbG/job_20250918101034_8STW3G0VBK5WQ6SX",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-09-18",
       "state": "open"
     }
   ]

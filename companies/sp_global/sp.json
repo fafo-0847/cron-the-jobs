@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://spglobalcareers.dejobs.org/locations/pak/jobs/",
-  "fetchedAt": "2026-12-09T22:50:42.946146+00:00",
+  "fetchedAt": "2026-12-11T00:41:56.531426+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "746472e159e3a6bd07296b32db8bbd87",
+      "title": "Associate, Client Support",
+      "link": "https://spglobalcareers.dejobs.org/islamabad-pak/associate-client-support/FAA7947267F74D3191311E39FA6D5709/job/",
+      "location": "Islamabad, PAK",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "9ada6b76de7c6e7b1a2a0f6bb15aa9bb",
       "title": "Associate, MI Commercial Data",

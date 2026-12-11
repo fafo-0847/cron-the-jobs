@@ -1,16 +1,56 @@
 {
   "sourceUrl": "https://hcld.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,locationId=300000000300311,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-09T22:47:24.051978+00:00",
+  "fetchedAt": "2026-12-11T00:39:06.927209+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "80ad05d3f535ea8dd337265061bb77d8",
-      "title": "Compliance Manager - Assurance",
-      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7306",
+      "id": "6a814f908271482752f0cac55644c507",
+      "title": "Relationship Officer.MGN Pak - RBG -Mortgage.Retail Banking Group-PAKCOE",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7404",
       "location": "Pakistan",
       "department": "",
       "jobType": "Remote work (RW)",
-      "postedAt": "2026-12-08",
+      "postedAt": "2026-12-10",
+      "state": "open"
+    },
+    {
+      "id": "61cfba4ad1d1cb7293cd8968a719688b",
+      "title": "Senior Product Owner SME Acceptance. Neo Biz MBPK Ltd",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7408",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Fulltime office (FTO)",
+      "postedAt": "2026-12-10",
+      "state": "open"
+    },
+    {
+      "id": "665adf6a9e89c2dc014d37aba2599785",
+      "title": "Customer Service Officer -CXCG-MGN Pakistan",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7503",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-10",
+      "state": "open"
+    },
+    {
+      "id": "4746950e92ce9c3c9727af85d832b1fa",
+      "title": "Customer Service Officer -CXCG-MGN Pakistan",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7502",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-10",
+      "state": "open"
+    },
+    {
+      "id": "b32b177ada5bdaceed15388d50315abc",
+      "title": "Lead Compliance.COE Pak - Compliance Div.-RBG.Compliance Group-PAKCOE",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7510",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-10",
       "state": "open"
     },
     {
@@ -71,16 +111,6 @@
       "department": "",
       "jobType": "Fulltime office (FTO)",
       "postedAt": "2026-11-30",
-      "state": "open"
-    },
-    {
-      "id": "e2576c3c774f0068286352c1f9100e0b",
-      "title": "Vice President - Global Contract Management",
-      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7391",
-      "location": "Pakistan",
-      "department": "",
-      "jobType": "Fulltime office (FTO)",
-      "postedAt": "2026-11-27",
       "state": "open"
     },
     {
@@ -164,16 +194,6 @@
       "state": "open"
     },
     {
-      "id": "f42af0c544975cf15d9351d7276a2141",
-      "title": "QA Engineer (Mashreq Global Network, Pakistan) - Retail Banking Group",
-      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7335",
-      "location": "Pakistan",
-      "department": "",
-      "jobType": "Remote work (RW)",
-      "postedAt": "2026-11-20",
-      "state": "open"
-    },
-    {
       "id": "6d5d174b1bb370ae26575defdc642f5d",
       "title": "Assistant Manager - Technology.MGN Pak - Tech - Digital - GTB Titan.MIT-MGNPAK",
       "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6957",
@@ -211,16 +231,6 @@
       "department": "",
       "jobType": "Fulltime office (FTO)",
       "postedAt": "2026-11-16",
-      "state": "open"
-    },
-    {
-      "id": "cb77c7b036af014d56185f78f9c9a9d7",
-      "title": "Senior Manager, Quality Assurance-Digital Banking Products-Mashreq Bank Pakistan-Retail Banking Group",
-      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7127",
-      "location": "Pakistan",
-      "department": "",
-      "jobType": "Hybrid",
-      "postedAt": "2026-11-11",
       "state": "open"
     },
     {

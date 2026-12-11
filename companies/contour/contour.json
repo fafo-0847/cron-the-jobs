@@ -1,14 +1,50 @@
 {
   "sourceUrl": "https://contour-software.com/jobs/",
-  "fetchedAt": "2026-12-09T22:45:32.416114+00:00",
+  "fetchedAt": "2026-12-11T00:36:20.353214+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "eefc47bb3a474537c625468f07aeb948",
+      "title": "Junior SQA Analyst",
+      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Islamabad-PK/Junior-SQA-Analyst_R55978",
+      "location": "PER - Islamabad, PK",
+      "postedAt": "Posted Today",
+      "jobCode": "R55978",
+      "state": "open"
+    },
+    {
+      "id": "5f1e8741ed4a6e6006762c88804d8428",
+      "title": "Business Analyst",
+      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Islamabad-PK/Business-Analyst_R55977",
+      "location": "PER - Islamabad, PK",
+      "postedAt": "Posted Today",
+      "jobCode": "R55977",
+      "state": "open"
+    },
+    {
+      "id": "70954ba5c3f86b5decc34ec605ce1f1a",
+      "title": "Customer Implementation Specialist",
+      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/Customer-Implementation-Specialist_R55963",
+      "location": "2 Locations",
+      "postedAt": "Posted Today",
+      "jobCode": "R55963",
+      "state": "open"
+    },
+    {
+      "id": "38900add1e676e388b8d87e03f0e0c25",
+      "title": "Principal SQA Analyst",
+      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/Principal-SQA-Analyst_R55964",
+      "location": "PER - Lahore, PK",
+      "postedAt": "Posted Today",
+      "jobCode": "R55964",
+      "state": "open"
+    },
     {
       "id": "61d66bb607abbad537b5eba692644939",
       "title": "D365 F&O Functional Specialist",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/D365-F-O-Functional-Specialist_R55840",
       "location": "PER - Karachi, PK",
-      "postedAt": "Posted Today",
+      "postedAt": "Posted Yesterday",
       "jobCode": "R55840",
       "state": "open"
     },
@@ -17,7 +53,7 @@
       "title": "Junior NetSuite Engineer",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/Junior-NetSuite-Engineer_R55865",
       "location": "PER - Karachi, PK",
-      "postedAt": "Posted Today",
+      "postedAt": "Posted Yesterday",
       "jobCode": "R55865",
       "state": "open"
     },
@@ -26,7 +62,7 @@
       "title": "IT Security Engineer",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/IT-Security-Engineer_R55836",
       "location": "3 Locations",
-      "postedAt": "Posted Today",
+      "postedAt": "Posted Yesterday",
       "jobCode": "R55836",
       "state": "open"
     },
@@ -35,7 +71,7 @@
       "title": "Senior Staff Accountant",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/Senior-Staff-Accountant_R55678",
       "location": "PER - Karachi, PK",
-      "postedAt": "Posted Today",
+      "postedAt": "Posted Yesterday",
       "jobCode": "R55678",
       "state": "open"
     },
@@ -44,7 +80,7 @@
       "title": "DevOps Engineer",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/DevOps-Engineer_R55834",
       "location": "3 Locations",
-      "postedAt": "Posted Today",
+      "postedAt": "Posted Yesterday",
       "jobCode": "R55834",
       "state": "open"
     },
@@ -53,7 +89,7 @@
       "title": "Software Developer",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Islamabad-PK/Software-Developer_R55847",
       "location": "PER - Islamabad, PK",
-      "postedAt": "Posted 2 Days Ago",
+      "postedAt": "Posted 3 Days Ago",
       "jobCode": "R55847",
       "state": "open"
     },
@@ -62,7 +98,7 @@
       "title": "Support Engineer",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/Support-Engineer_R55377",
       "location": "3 Locations",
-      "postedAt": "Posted 2 Days Ago",
+      "postedAt": "Posted 3 Days Ago",
       "jobCode": "R55377",
       "state": "open"
     },
@@ -71,44 +107,8 @@
       "title": "Financial Analyst",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/Financial-Analyst_R55787",
       "location": "2 Locations",
-      "postedAt": "Posted 5 Days Ago",
+      "postedAt": "Posted 6 Days Ago",
       "jobCode": "R55787",
-      "state": "open"
-    },
-    {
-      "id": "479e5d50fcea2bf7b8d68fa7094f615a",
-      "title": "AI Engineer (Agentic)",
-      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/AI-Engineer--Agentic-_R55841",
-      "location": "2 Locations",
-      "postedAt": "Posted 5 Days Ago",
-      "jobCode": "R55841",
-      "state": "open"
-    },
-    {
-      "id": "d85c54fcebf557db68f807a9a1aea136",
-      "title": "Senior VoIP and AI Communications Developer",
-      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/VoIP-and-AI-Communications-Developer_R53968",
-      "location": "3 Locations",
-      "postedAt": "Posted 6 Days Ago",
-      "jobCode": "R53968",
-      "state": "open"
-    },
-    {
-      "id": "1dda43b57a31fcfcc2d476bf355f0191",
-      "title": "Senior Staff Accountant",
-      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/Senior-Staff-Accountant_R55851",
-      "location": "PER - Karachi, PK",
-      "postedAt": "Posted 6 Days Ago",
-      "jobCode": "R55851",
-      "state": "open"
-    },
-    {
-      "id": "6a456acf16df212b41a78e845d04a61c",
-      "title": "DevSecOps Engineer",
-      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/DevSecOps-Engineer_R55240",
-      "location": "PER - Karachi, PK",
-      "postedAt": "Posted 7 Days Ago",
-      "jobCode": "R55240",
       "state": "open"
     }
   ]

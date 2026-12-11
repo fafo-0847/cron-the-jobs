@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nakisa/jobs?content=true",
-  "fetchedAt": "2026-12-09T22:48:00.365150+00:00",
+  "fetchedAt": "2026-12-11T00:39:49.330682+00:00",
   "state": "open",
   "jobs": [
     {
@@ -12,6 +12,28 @@
       "jobType": "",
       "requisitionId": "127",
       "postedAt": "2026-10-15T19:42:21-04:00",
+      "state": "open"
+    },
+    {
+      "id": "f13a93f9e85baad167f4f90750225b8b",
+      "title": "Lead Solutions Consultant, Workforce Planning",
+      "link": "https://nakisa.com/career-opportunities/?gh_jid=5064097101",
+      "location": "Montréal, Quebec, Canada",
+      "department": "Sales",
+      "jobType": "",
+      "requisitionId": "136",
+      "postedAt": "2026-12-10T09:37:08-05:00",
+      "state": "open"
+    },
+    {
+      "id": "fe3c8452163e90f80769e7d0625864f7",
+      "title": "Marketing Specialist",
+      "link": "https://nakisa.com/career-opportunities/?gh_jid=5041734101",
+      "location": "Montréal, Quebec, Canada",
+      "department": "Marketing",
+      "jobType": "",
+      "requisitionId": "133",
+      "postedAt": "2026-12-10T11:29:42-05:00",
       "state": "open"
     },
     {

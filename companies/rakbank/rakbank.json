@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-09T22:49:04.485318+00:00",
+  "fetchedAt": "2026-12-11T00:40:55.134075+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "41a24e3098014b6f3a863fed3c089d75",
+      "title": "Operational Risk Analyst (UAE Nationals Only)",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/935",
+      "location": "RAKBANK Corporate Office Dubai",
+      "department": "",
+      "jobType": "",
+      "postedAt": "2026-12-10",
+      "state": "open"
+    },
+    {
+      "id": "cdece8eaeb58539d06f504f1117b80fb",
+      "title": "Associate Vice President-Solution Architect-Wealth",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/994",
+      "location": "RAKBANK Corporate Office Dubai",
+      "department": "",
+      "jobType": "On-site",
+      "postedAt": "2026-12-10",
+      "state": "open"
+    },
     {
       "id": "743592ae6113adb080bf89dfb8907535",
       "title": "Analyst",
@@ -294,16 +314,6 @@
       "state": "open"
     },
     {
-      "id": "007a4bd4db8bb4cfefaba80a5738a652",
-      "title": "Associate Vice President - Scrum Master, Everyday Banking",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/886",
-      "location": "DCO Corp.Office- 7th  FLOOR",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-11-05",
-      "state": "open"
-    },
-    {
       "id": "c2979e7a692b0c1d0a51d51fe3c5f397",
       "title": "Associate Vice President \u2013 Digital Product Owner",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/953",
@@ -418,16 +428,6 @@
       "title": "Staff Data Scientist",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/567",
       "location": "DCO Corp.Office- 8th FLOOR",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-10-08",
-      "state": "open"
-    },
-    {
-      "id": "72ba482269646926e8c9a452e2ec8e1a",
-      "title": "Associate Vice President - Scrum Master, Everyday Banking - Business Banking Group",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/870",
-      "location": "DCO Corp.Office- 7th  FLOOR",
       "department": "",
       "jobType": "",
       "postedAt": "2026-10-08",

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://telerelation.com/careers",
-  "fetchedAt": "2026-12-09T22:51:12.625091+00:00",
+  "fetchedAt": "2026-12-11T00:42:29.017709+00:00",
   "state": "open",
   "jobs": [
     {
@@ -57,18 +57,6 @@
       "link": "https://telerelation.com/careers?job=Mechanical-Intern",
       "location": "Islamabad",
       "department": "MECHANICAL ENGINEERING",
-      "jobType": "Internship",
-      "postedAt": "",
-      "state": "open",
-      "experience": "0-1",
-      "workMode": "Onsite"
-    },
-    {
-      "id": "0416cba13056899dc510d71b2af3a924",
-      "title": "Intern",
-      "link": "https://telerelation.com/careers?job=Data-Analytics-1",
-      "location": "Lahore",
-      "department": "DATA & AI",
       "jobType": "Internship",
       "postedAt": "",
       "state": "open",

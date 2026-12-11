@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-12-09T22:45:11.625980+00:00",
+  "fetchedAt": "2026-12-11T00:36:01.262601+00:00",
   "state": "open",
   "jobs": [
     {
@@ -22,17 +22,6 @@
       "department": "Intellectual Property",
       "jobType": "Hybrid",
       "jobCode": "JREQ136062",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "a8a50f4675f14d4c1483cb707a3a37f7",
-      "title": "Senior Director, Software Engineering-  Annuities",
-      "link": "https://careers.clarivate.com/job/JREQ137111/Senior-Director-Software-Engineering-Annuities",
-      "location": "",
-      "department": "Intellectual Property",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137111",
       "postedAt": "",
       "state": "open"
     },
@@ -235,17 +224,6 @@
       "state": "open"
     },
     {
-      "id": "fa5d05bd5fbebf89d192ae724db062a9",
-      "title": "Sr Software Engineer(Workday)",
-      "link": "https://careers.clarivate.com/job/JREQ136020/Sr-Software-Engineer-Workday",
-      "location": "Karnātaka, India",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136020",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "7ee4dede420cd96f78b2febfbd6da9b6",
       "title": "Senior Team Lead, Infrastructure Engineering (Storage, Backup)",
       "link": "https://careers.clarivate.com/job/JREQ136885/Senior-Team-Lead-Infrastructure-Engineering-Storage-Backup",
@@ -286,6 +264,28 @@
       "department": "IT Services",
       "jobType": "On-Site",
       "jobCode": "JREQ136835",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "fa5d05bd5fbebf89d192ae724db062a9",
+      "title": "Sr Software Engineer(Workday)",
+      "link": "https://careers.clarivate.com/job/JREQ136020/Sr-Software-Engineer-Workday",
+      "location": "Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136020",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "9a8a16438f510fa950c78679774e1969",
+      "title": "Lead Software Engineer-Salesforce",
+      "link": "https://careers.clarivate.com/job/JREQ135892/Lead-Software-Engineer-Salesforce",
+      "location": "Bangalore, Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ135892",
       "postedAt": "",
       "state": "open"
     }
