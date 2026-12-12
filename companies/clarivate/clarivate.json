@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-12-11T00:36:01.262601+00:00",
+  "fetchedAt": "2026-12-12T00:47:53.816675+00:00",
   "state": "open",
   "jobs": [
     {
@@ -99,17 +99,6 @@
       "department": "Intellectual Property",
       "jobType": "Hybrid",
       "jobCode": "JREQ136996",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "cc73028699c9e68ca4651c02ebc1ad98",
-      "title": "Senior Development Operations Engineer, Vega",
-      "link": "https://careers.clarivate.com/job/JREQ137192/Senior-Development-Operations-Engineer-Vega",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137192",
       "postedAt": "",
       "state": "open"
     },
@@ -224,17 +213,6 @@
       "state": "open"
     },
     {
-      "id": "7ee4dede420cd96f78b2febfbd6da9b6",
-      "title": "Senior Team Lead, Infrastructure Engineering (Storage, Backup)",
-      "link": "https://careers.clarivate.com/job/JREQ136885/Senior-Team-Lead-Infrastructure-Engineering-Storage-Backup",
-      "location": "Karnātaka, India",
-      "department": "IT Services",
-      "jobType": "On-Site",
-      "jobCode": "JREQ136885",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "67c00f61a2e47a23f0d1ecb5b85b2e12",
       "title": "Senior Development Operations Engineer - FINOPS",
       "link": "https://careers.clarivate.com/job/JREQ137121/Senior-Development-Operations-Engineer-FINOPS",
@@ -286,6 +264,17 @@
       "department": "IT Services",
       "jobType": "Hybrid",
       "jobCode": "JREQ135892",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "a8a50f4675f14d4c1483cb707a3a37f7",
+      "title": "Senior Director, Software Engineering-  Annuities",
+      "link": "https://careers.clarivate.com/job/JREQ137111/Senior-Director-Software-Engineering-Annuities",
+      "location": "",
+      "department": "Intellectual Property",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137111",
       "postedAt": "",
       "state": "open"
     }

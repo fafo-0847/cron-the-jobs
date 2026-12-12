@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.halliburton.com/category/engineering-science-technology-jobs/543/8646032/1",
-  "fetchedAt": "2026-12-11T00:38:01.143800+00:00",
+  "fetchedAt": "2026-12-12T00:48:56.391570+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "f9d26311440506a2bd926d5b28fac9c4",
+      "title": "Brazil - RJ Tech Center - R&D Mechanical Engineer (Wireline & Perforating)",
+      "link": "https://careers.halliburton.com/job/rio-de-janeiro/brazil-rj-tech-center-r-and-d-mechanical-engineer-wireline-and-perforating/543/104482918112",
+      "location": "Rio de Janeiro, Rio de Janeiro , Brazil",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "1ae6e1a9e0364af1a28109f9b7ff7f64",
       "title": "Mechanical Engineer, Associate (Associate - Senior) - 213783",
@@ -204,16 +214,6 @@
       "state": "open"
     },
     {
-      "id": "c2d567372e6b91c8e72a92dc17ad98a5",
-      "title": "Technical Professional-Consulting",
-      "link": "https://careers.halliburton.com/job/mumbai/technical-professional-consulting/543/104118690368",
-      "location": "Mumbai, Maharashtra , India",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "3e3b8175e4e46b1d97a8feeb1631b2f1",
       "title": "R&M Electrical Tech I",
       "link": "https://careers.halliburton.com/job/huizhou/r-and-m-electrical-tech-i/543/104113111728",
@@ -289,16 +289,6 @@
       "link": "https://careers.halliburton.com/job/france/associate-technical-professional-completions/543/84986952816",
       "location": "France , France",
       "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "675ef2fb27130a3e30a8641b01f75efb",
-      "title": "K943-ESG-Associate Technical Professional- Cementing",
-      "link": "https://careers.halliburton.com/job/mumbai/k943-esg-associate-technical-professional-cementing/543/93714233040",
-      "location": "Mumbai, Maharashtra , India",
-      "department": "Engineering/Science/Technology|Operations",
       "jobType": "",
       "postedAt": "",
       "state": "open"
@@ -448,16 +438,6 @@
       "title": "Field Professional, Associate - II (Directional Drilling)",
       "link": "https://careers.halliburton.com/job/bangkok/field-professional-associate-ii-directional-drilling/543/103460078384",
       "location": "Bangkok, Bangkok , Thailand",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "003d904d147ade2535ec0b22e40821a0",
-      "title": "Field Prof-/LWD, II - Baku",
-      "link": "https://careers.halliburton.com/job/baku/field-prof-lwd-ii-baku/543/103460078352",
-      "location": "Baku, Baku City , Azerbaijan",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",

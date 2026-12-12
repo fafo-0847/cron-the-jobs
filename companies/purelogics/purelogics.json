@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://hiring.purelogics.com/careers",
-  "fetchedAt": "2026-12-11T00:40:50.497273+00:00",
+  "fetchedAt": "2026-12-12T00:51:30.035690+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "3ff00765941a07126955e73af35e622b",
+      "title": "AI Adoption & Business Transformation Lead",
+      "link": "https://hiring.purelogics.com/careers/job/2294",
+      "location": "Lahore",
+      "department": "Development",
+      "jobType": "Full Time, Onsite",
+      "postedAt": "2026-12-11T09:52:34.661145",
+      "state": "open"
+    },
+    {
+      "id": "87896a5809961ea9ad053d8ccedbf0ba",
+      "title": "Account Executive (Sales)",
+      "link": "https://hiring.purelogics.com/careers/job/2293",
+      "location": "Lahore",
+      "department": "Account Executive",
+      "jobType": "Full Time, Onsite",
+      "postedAt": "2026-12-11T09:30:02.795729",
+      "state": "open"
+    },
     {
       "id": "72542b1f3ab7b499e959bde935535773",
       "title": "Technical Project Manager",

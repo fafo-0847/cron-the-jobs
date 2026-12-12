@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-11T00:41:35.833467+00:00",
+  "fetchedAt": "2026-12-12T00:52:14.061540+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "6200b0e676361228be0ae842ff95aef8",
+      "title": "Senior Software Engineer, Test",
+      "link": "https://careers.veeam.com/job/bengaluru/senior-software-engineer-test/22681/104464584368",
+      "location": "Bengaluru, Karnataka",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "522cdae147d56c167790fdd8537f4953",
       "title": "Director, Sales, US Central",

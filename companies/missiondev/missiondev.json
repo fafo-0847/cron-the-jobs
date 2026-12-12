@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://mission.dev/api/opportunities?page=1&perPage=12",
-  "fetchedAt": "2026-12-11T00:39:14.695173+00:00",
+  "fetchedAt": "2026-12-12T00:50:01.343017+00:00",
   "state": "open",
   "jobs": [
     {
@@ -81,22 +81,6 @@
       "missionName": "AI & Engineering Talent Wanted: Multiple Roles, All Levels",
       "missionDescription": "Specialized talent firm on a broad, multi-role hiring mandate across engineering, AI, and product. Openings span the full spectrum, from individual contributors like software developers, AI/ML engineers, MLOps and data engineers, and product designers to engineering managers and senior technology leaders. The focus is on production-ready professionals who have shipped real systems at scale and can contribute from day one. Supporting fast-moving tech companies building ambitious AI and software roadmaps. If you're looking for your next challenge with high-growth teams, we'd love to connect.",
       "postedAt": "2026-10-09T21:13:46Z",
-      "state": "open"
-    },
-    {
-      "id": "d4c02fabaf29ca4081347bc109b2a38c",
-      "title": "Founding Senior AI Infrastructure Engineer",
-      "link": "",
-      "location": "Canada",
-      "department": "DevOps Engineer, AI Developer",
-      "jobType": "HYBRID",
-      "engagementType": "FULL_TIME_EMPLOYMENT",
-      "primarySkills": "Python, Kubernetes",
-      "secondarySkills": "Terraform, Helm, Ansible, Ray",
-      "slug": "CARNEFO001347",
-      "missionName": "Next Generation Infrastructure",
-      "missionDescription": "You'll join a cutting edge team that is building next-generation infrastructure solutions to help organizations scale AI more efficiently. As AI workloads continue to grow, the team is focused on optimizing performance, reducing compute costs, and improving energy efficiency across the AI stack. Founded by experienced AI researchers and entrepreneurs, the company works across hardware, software, and model-serving technologies to deliver faster, more scalable AI systems. This is an exciting chance to join a highly technical team working at the forefront of AI infrastructure innovation. It's an opportunity of a lifetime!",
-      "postedAt": "2026-09-09T23:03:27Z",
       "state": "open"
     }
   ]

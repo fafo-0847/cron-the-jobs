@@ -1,19 +1,8 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nakisa/jobs?content=true",
-  "fetchedAt": "2026-12-11T00:39:49.330682+00:00",
+  "fetchedAt": "2026-12-12T00:50:34.849665+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "ec68bf0b82518f660babf102b9a0c463",
-      "title": "Lead Solutions Consultant, IWMS",
-      "link": "https://nakisa.com/career-opportunities/?gh_jid=4995870101",
-      "location": "Montréal, Quebec, Canada",
-      "department": "Business Development",
-      "jobType": "",
-      "requisitionId": "127",
-      "postedAt": "2026-10-15T19:42:21-04:00",
-      "state": "open"
-    },
     {
       "id": "f13a93f9e85baad167f4f90750225b8b",
       "title": "Lead Solutions Consultant, Workforce Planning",

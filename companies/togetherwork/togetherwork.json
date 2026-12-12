@@ -1,8 +1,19 @@
 {
   "sourceUrl": "https://www.togetherwork.com/jobs/togetherwork/",
-  "fetchedAt": "2026-12-11T00:43:06.055924+00:00",
+  "fetchedAt": "2026-12-12T00:53:37.521661+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "22a6d1aba95183beb2a43340817f400b",
+      "title": "Customer Support Representative",
+      "link": "https://www.togetherwork.com/jobs/togetherwork/customer-support-representative/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "description": "Customer Support Representative Location: Remote, with Eastern Standard Time coverage preferredType: Full-Time About Us TogetherWork provides software solutions that help organizations manage their operations and better serve their communities. Doubleknot is a SaaS platform supporting organizations such as museums, parks, and youth-serving nonprofits. Our customers rely on Doubleknot to support important operational activities, and our support team […]",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "69ea4b7d7d04698b329df71753fd5c01",
       "title": "Demand Generation Manager",

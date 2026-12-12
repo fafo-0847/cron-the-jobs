@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-11T00:37:25.511001+00:00",
+  "fetchedAt": "2026-12-12T00:48:22.519356+00:00",
   "state": "open",
   "jobs": [
     {
@@ -117,6 +117,19 @@
       "postedAt": "2026-09-11",
       "state": "open",
       "experience": "Associate",
+      "education": "",
+      "isRemote": false
+    },
+    {
+      "id": "ac23f7dc0fbaf7b920ec0b3b14aebc36",
+      "title": "Graphic Designer",
+      "link": "https://apply.workable.com/j/49162FD150",
+      "location": "Lahore, Pakistan",
+      "department": "Global Marketing and Business Development",
+      "jobType": "",
+      "postedAt": "2026-12-11",
+      "state": "open",
+      "experience": "",
       "education": "",
       "isRemote": false
     },

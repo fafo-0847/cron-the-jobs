@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ats.rippling.com/en-GB/netwrix-corporation/jobs?page=0&jobBoardSlug=netwrix-corporation",
-  "fetchedAt": "2026-12-11T00:39:51.586922+00:00",
+  "fetchedAt": "2026-12-12T00:50:36.199069+00:00",
   "state": "open",
   "jobs": [
     {
@@ -224,16 +224,6 @@
       "state": "open"
     },
     {
-      "id": "9529bed14b85b78f97b07f8ea9c446e5",
-      "title": "Renewals Manager",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/94f44b14-236b-4e4e-b5ba-f140c2e190f0",
-      "location": "Remote (United States)",
-      "department": "Sales Renewals",
-      "jobType": "REMOTE",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "e02baeedcddb0fb830248163a00a6d79",
       "title": "Renewals Manager",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/43eac654-7867-4140-8301-bfabdb4e21b9",
@@ -244,12 +234,12 @@
       "state": "open"
     },
     {
-      "id": "ed23d9c9824e304c7b1f7588434635e8",
-      "title": "Senior Technical Support Engineer",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/e430dc69-693f-4a79-8f63-d5613d07c505",
-      "location": "Pakistan",
-      "department": "Technical Support",
-      "jobType": "HYBRID",
+      "id": "9529bed14b85b78f97b07f8ea9c446e5",
+      "title": "Renewals Manager",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/94f44b14-236b-4e4e-b5ba-f140c2e190f0",
+      "location": "Remote (United States)",
+      "department": "Sales Renewals",
+      "jobType": "REMOTE",
       "postedAt": "",
       "state": "open"
     },

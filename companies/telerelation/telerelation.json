@@ -1,8 +1,20 @@
 {
   "sourceUrl": "https://telerelation.com/careers",
-  "fetchedAt": "2026-12-11T00:42:29.017709+00:00",
+  "fetchedAt": "2026-12-12T00:53:02.173642+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "d435c549cd9715f77bbc5d1ea7063ffc",
+      "title": "Sales & Marketing Analyst",
+      "link": "https://telerelation.com/careers?job=sales-marketing-analyst-54",
+      "location": "NSTP/NUST - Islamabad",
+      "department": "OPERATIONS",
+      "jobType": "Full Time",
+      "postedAt": "",
+      "state": "open",
+      "experience": "3+",
+      "workMode": "Onsite"
+    },
     {
       "id": "46c180f25afe3912eafbc73fca16a827",
       "title": "Sales & Marketing Analyst",

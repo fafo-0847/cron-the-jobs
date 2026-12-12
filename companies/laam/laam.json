@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://laam.peopleforce.io/careers",
-  "fetchedAt": "2026-12-11T00:38:57.764831+00:00",
+  "fetchedAt": "2026-12-12T00:49:50.186334+00:00",
   "state": "open",
   "jobs": [
     {
@@ -110,6 +110,16 @@
       "location": "NASTP, Lahore",
       "department": "Commercials",
       "jobType": "Full-time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "b92f2878fda41d6904a24a42e2f2200c",
+      "title": "CCTV Technician",
+      "link": "https://laam.peopleforce.io/careers/v/179324-cctv-technician",
+      "location": "Gajju Matah - Lahore",
+      "department": "Administration",
+      "jobType": "Individual Contributor",
       "postedAt": "",
       "state": "open"
     },

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://savvital.breezy.hr",
-  "fetchedAt": "2026-12-11T00:41:18.524096+00:00",
+  "fetchedAt": "2026-12-12T00:51:58.011650+00:00",
   "state": "open",
   "jobs": [
     {
@@ -111,17 +111,6 @@
       "jobType": "Full-Time",
       "remoteType": "Hybrid (Some remote, some in person)",
       "postedAt": "2026-12-10T16:35:19.055Z",
-      "state": "open"
-    },
-    {
-      "id": "e387c3f902892fbbf760c09b37245e81",
-      "title": "Senior Accounting Associate",
-      "link": "https://savvital.breezy.hr/p/4c9232961171-senior-accounting-associate",
-      "location": "Pakistan",
-      "department": "Pakistan",
-      "jobType": "Full-Time",
-      "remoteType": "Fully remote, no location restrictions",
-      "postedAt": "2026-12-01T17:14:47.582Z",
       "state": "open"
     }
   ]

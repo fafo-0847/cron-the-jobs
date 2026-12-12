@@ -1,24 +1,24 @@
 {
   "sourceUrl": "https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?42414=%5B812046%5D&42414_format=17570&listFilterMode=1&folderRecordsPerPage=6&",
-  "fetchedAt": "2026-12-11T00:41:50.984951+00:00",
+  "fetchedAt": "2026-12-12T00:52:29.443408+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "837825a4fc42d0710e95f58b301f3dec",
+      "title": "Siemens PTI MEA Delivery Manager",
+      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532568",
+      "location": "Multiple Locations",
+      "department": "Engineering",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "6a0c51ab1551c6d3830710949f4cf368",
       "title": "Software Engineer",
       "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531415",
       "location": "Multiple Locations",
       "department": "Research & Development",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "faa7f9ff06709c146af9e65a9e1ddc76",
-      "title": "Country Security Officer - Siemens Pakistan",
-      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523069",
-      "location": "Karachi, Sindh, Pakistan",
-      "department": "Internal Services",
       "jobType": "",
       "postedAt": "",
       "state": "open"

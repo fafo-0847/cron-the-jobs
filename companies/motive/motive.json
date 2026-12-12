@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-11T00:39:49.239264+00:00",
+  "fetchedAt": "2026-12-12T00:50:34.709032+00:00",
   "state": "open",
   "jobs": [
     {
@@ -37,15 +37,6 @@
       "location": "Hybrid - Islamabad & Lahore",
       "department": "Customer Support (CSP)",
       "postedAt": "2026-12-03T15:04:28-05:00",
-      "state": "open"
-    },
-    {
-      "id": "9218ca43a5005a9d5fe67057412c47b3",
-      "title": "Technical Support Specialist",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/7950379002",
-      "location": "Pakistan - Islamabad; Pakistan - Lahore; Pakistan - Remote",
-      "department": "Customer Support (CSP)",
-      "postedAt": "2026-11-17T08:33:24-05:00",
       "state": "open"
     },
     {
@@ -139,15 +130,6 @@
       "state": "open"
     },
     {
-      "id": "c97ebe04aa6917fcfeaf5b6ccb02b5cb",
-      "title": "Lead Support Engineer",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8925055002",
-      "location": "Pakistan - Remote",
-      "department": "Customer Support (CSP)",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "0e985c5bcb63599805b54e2769cf8ce7",
       "title": "Technical Account Manager (Mid-Market and Commercial)",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8926636002",
@@ -205,9 +187,9 @@
       "id": "3270369913bf777bc7b4036d07cdf64f",
       "title": "Sr. Manager, SDR Enablement Business Partners",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8943190002",
-      "location": "Hybrid - Austin, Texas; United States - Austin, Texas",
+      "location": "Hybrid - Austin, Texas; Hybrid - Nashville, Tennessee; United States - Austin, Texas; United States - Nashville, Tennessee",
       "department": "Enablement",
-      "postedAt": "2026-11-16T13:23:43-05:00",
+      "postedAt": "2026-12-11T16:14:00-05:00",
       "state": "open"
     },
     {
@@ -226,6 +208,15 @@
       "location": "Hybrid - Toronto",
       "department": "Enterprise Systems",
       "postedAt": "2026-11-19T15:33:39-05:00",
+      "state": "open"
+    },
+    {
+      "id": "482a5e668570d6d531a6260f4ded7304",
+      "title": "Product Manager",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8976019002",
+      "location": "India - Remote",
+      "department": "Enterprise Systems",
+      "postedAt": "2026-12-11T13:06:13-05:00",
       "state": "open"
     },
     {
@@ -454,6 +445,15 @@
       "state": "open"
     },
     {
+      "id": "b2e722c40cb96c21d002c6e9e8716419",
+      "title": "Manufacture Quality Engineer",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8970646002",
+      "location": "Taiwan - Remote",
+      "department": "Hardware Engineering",
+      "postedAt": "2026-12-11T05:20:58-05:00",
+      "state": "open"
+    },
+    {
       "id": "e279f8bfa954eee197b149fdc643c49a",
       "title": "Senior Manager, People Operations",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8372647002",
@@ -487,6 +487,15 @@
       "location": "Canada - Remote",
       "department": "HR",
       "postedAt": "2026-11-23T10:00:50-05:00",
+      "state": "open"
+    },
+    {
+      "id": "2ee47a1257b5f78ec1ca52237ad86d60",
+      "title": "Associate People Business Partner",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8961828002",
+      "location": "Hybrid - Islamabad",
+      "department": "HR",
+      "postedAt": "2026-12-11T09:34:47-05:00",
       "state": "open"
     },
     {
@@ -625,15 +634,6 @@
       "state": "open"
     },
     {
-      "id": "e9c241f88e2e5e1b00a5984b2cf71352",
-      "title": "Senior Technical SEO Specialist",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8822731002",
-      "location": "United States - Remote",
-      "department": "Marketing",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "2dbef6c6ae60af2e552ce8439cf04e53",
       "title": "Sr. Marketing Manager",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8842468002",
@@ -742,12 +742,12 @@
       "state": "open"
     },
     {
-      "id": "d3f6a518653abe61b8501b4ab1437c0a",
-      "title": "Technical Program Analyst",
+      "id": "c84cfe4c95f5174996fa15628813f81f",
+      "title": "Technical Program Analyst (Salesforce)",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8978288002",
       "location": "Pakistan - Remote",
       "department": "Post Sale Operations",
-      "postedAt": "2026-12-10T04:46:04-05:00",
+      "postedAt": "2026-12-11T10:39:07-05:00",
       "state": "open"
     },
     {
@@ -864,7 +864,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8419784002",
       "location": "Canada - Remote",
       "department": "Sales Canada",
-      "postedAt": "2026-11-19T15:31:54-05:00",
+      "postedAt": "2026-12-11T12:48:33-05:00",
       "state": "open"
     },
     {
@@ -904,12 +904,30 @@
       "state": "open"
     },
     {
+      "id": "4963d8a1a8ae1163e0bfe05b75900bb4",
+      "title": "Enterprise Account Executive- Quebec",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8945709002",
+      "location": "Canada - Remote",
+      "department": "Sales Canada",
+      "postedAt": "2026-12-11T17:38:58-05:00",
+      "state": "open"
+    },
+    {
       "id": "562212286243ba4bb47f846926ffd36c",
       "title": "Enterprise Account Executive- Western Canada",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8945711002",
       "location": "Canada - Remote",
       "department": "Sales Canada",
       "postedAt": "2026-11-18T11:34:23-05:00",
+      "state": "open"
+    },
+    {
+      "id": "b355fa6c8d928e0d886a5522fead9ad9",
+      "title": "Gestionnaire de comptes d'entreprise - Québec",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8984107002",
+      "location": "Canada - Remote",
+      "department": "Sales Canada",
+      "postedAt": "2026-12-11T17:38:56-05:00",
       "state": "open"
     },
     {
@@ -1138,6 +1156,15 @@
       "state": "open"
     },
     {
+      "id": "0e9a048b47b11092657716a1f2b921a1",
+      "title": "Mid-Market Account Executive, Networks",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8912734002",
+      "location": "United States - Remote",
+      "department": "Sales Strategic",
+      "postedAt": "2026-12-11T12:01:13-05:00",
+      "state": "open"
+    },
+    {
       "id": "9c7629243a9b81ba3801850356c4ec9f",
       "title": "ENT Account Executive",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8922072002",
@@ -1170,7 +1197,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8923863002",
       "location": "Hybrid - Toronto",
       "department": "SDR Canada",
-      "postedAt": "2026-11-19T15:33:52-05:00",
+      "postedAt": "2026-12-11T12:31:33-05:00",
       "state": "open"
     },
     {
@@ -1273,15 +1300,6 @@
       "state": "open"
     },
     {
-      "id": "9929a7e8e957d0c5b95a21987131002f",
-      "title": "Director, Security Compliance and Trust",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8811798002",
-      "location": "United States - Remote",
-      "department": "Security",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "5af8a79ef7adea81c17f82165fd8d934",
       "title": "Security Engineer, Device/Hardware",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8915912002",
@@ -1336,12 +1354,12 @@
       "state": "open"
     },
     {
-      "id": "2f37c92582d8675a93b017b71fd83b8f",
-      "title": "Software Engineer - Android",
+      "id": "c6978ff3e80acc4c1c236742cb316fe8",
+      "title": "Senior Android Engineer , Devices",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8109192002",
       "location": "Hybrid - Bangalore",
       "department": "Software Engineering",
-      "postedAt": "2026-11-19T15:29:48-05:00",
+      "postedAt": "2026-12-11T07:57:56-05:00",
       "state": "open"
     },
     {

@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-11T00:40:55.134075+00:00",
+  "fetchedAt": "2026-12-12T00:51:34.111019+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "469d1e64ed7f457954bfa417785cd64e",
+      "title": "Associate Vice President & Solution Architect-Core Banking",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/829",
+      "location": "DCO Corp.Office- 1st  FLOOR",
+      "department": "",
+      "jobType": "Hybrid",
+      "postedAt": "2026-12-11",
+      "state": "open"
+    },
+    {
+      "id": "73ec3f03183c5c86bcfdeb0a658d0fc4",
+      "title": "Senior Data Engineer",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/847",
+      "location": "RAK HQ - 3rd Floor",
+      "department": "",
+      "jobType": "Hybrid",
+      "postedAt": "2026-12-11",
+      "state": "open"
+    },
     {
       "id": "41a24e3098014b6f3a863fed3c089d75",
       "title": "Operational Risk Analyst (UAE Nationals Only)",
@@ -10,16 +30,6 @@
       "location": "RAKBANK Corporate Office Dubai",
       "department": "",
       "jobType": "",
-      "postedAt": "2026-12-10",
-      "state": "open"
-    },
-    {
-      "id": "cdece8eaeb58539d06f504f1117b80fb",
-      "title": "Associate Vice President-Solution Architect-Wealth",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/994",
-      "location": "RAKBANK Corporate Office Dubai",
-      "department": "",
-      "jobType": "On-site",
       "postedAt": "2026-12-10",
       "state": "open"
     },

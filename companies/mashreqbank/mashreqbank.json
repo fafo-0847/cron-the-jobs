@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://hcld.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,locationId=300000000300311,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-11T00:39:06.927209+00:00",
+  "fetchedAt": "2026-12-12T00:49:57.765029+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "bf127602d0868fb310762e5d09cc832d",
+      "title": "Senior Manager - Regional Partnerships Channel.Neo Biz MBP.Retail Banking Group MBPKLTD",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7380",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Fulltime office (FTO)",
+      "postedAt": "2026-12-11",
+      "state": "open"
+    },
     {
       "id": "6a814f908271482752f0cac55644c507",
       "title": "Relationship Officer.MGN Pak - RBG -Mortgage.Retail Banking Group-PAKCOE",

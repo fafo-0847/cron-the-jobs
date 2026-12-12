@@ -1,18 +1,8 @@
 {
   "sourceUrl": "https://career.zaptatech.com",
-  "fetchedAt": "2026-12-11T00:43:48.232513+00:00",
+  "fetchedAt": "2026-12-12T00:54:18.023727+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "e0aee0d5fcc837c08d598aba75423a4b",
-      "title": "Associate Technical Recruiter",
-      "link": "https://career.zaptatech.com/job-detail/associate-technical-recruiter",
-      "location": "ZAPTA Technologies Private Limited- Lahore",
-      "department": "HR Executive",
-      "jobType": "",
-      "postedAt": "10/12/2026",
-      "state": "open"
-    },
     {
       "id": "8ae21806fe478b65d736be3e67fb7d37",
       "title": "DevOps Engineer",
@@ -51,16 +41,6 @@
       "department": "Business Development - Sync4Tech",
       "jobType": "",
       "postedAt": "08/12/2026",
-      "state": "open"
-    },
-    {
-      "id": "b662ed13863b2f3f3989731362705f49",
-      "title": "Videographer & Video Editor",
-      "link": "https://career.zaptatech.com/job-detail/videographer-video-editor",
-      "location": "ZAPTA Technologies Private Limited- Lahore",
-      "department": "Marketing",
-      "jobType": "",
-      "postedAt": "10/12/2026",
       "state": "open"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.overjet.com/careers",
-  "fetchedAt": "2026-12-11T00:40:39.309360+00:00",
+  "fetchedAt": "2026-12-12T00:51:21.890702+00:00",
   "state": "open",
   "jobs": [
     {
@@ -314,16 +314,6 @@
       "state": "open"
     },
     {
-      "id": "b059505cc0befe4ede21d8d95c363504",
-      "title": "Lead Product Manager, Agentic",
-      "link": "https://jobs.ashbyhq.com/Overjet/c450ae59-3b79-4eb7-a286-6b63ef69856b",
-      "location": "Pakistan",
-      "department": "R&D",
-      "jobType": "FullTime",
-      "postedAt": "2026-12-09T14:56:14.685+00:00",
-      "state": "open"
-    },
-    {
       "id": "c564907ea070ee2c062f0a879aa90a68",
       "title": "Account Executive, Agentic",
       "link": "https://jobs.ashbyhq.com/Overjet/adf93c05-c50e-4908-8810-9e733762ed01",
@@ -344,16 +334,6 @@
       "state": "open"
     },
     {
-      "id": "b975ad1ba7b44462d2ed534ea536df39",
-      "title": "Senior Software Engineer",
-      "link": "https://jobs.ashbyhq.com/Overjet/aae3bf21-4cf5-4d9d-aad3-e9e5f49ecbe5",
-      "location": "San Mateo, CA",
-      "department": "R&D",
-      "jobType": "FullTime",
-      "postedAt": "2026-12-09T15:08:31.562+00:00",
-      "state": "open"
-    },
-    {
       "id": "e61a5629934dc3c92d1b8684745c3b58",
       "title": "General Ledger Accounting Manager",
       "link": "https://jobs.ashbyhq.com/Overjet/531ac30d-dad6-4a2f-983d-9ed5cd45f7a1",
@@ -361,16 +341,6 @@
       "department": "G&A",
       "jobType": "FullTime",
       "postedAt": "2026-12-10T22:45:36.691+00:00",
-      "state": "open"
-    },
-    {
-      "id": "6e58df45ddfc04a9cb5a9ae4ad241557",
-      "title": "Software Engineer, Agentic Platform",
-      "link": "https://jobs.ashbyhq.com/Overjet/c7338054-184d-4357-8a96-33b5f9021fd2",
-      "location": "San Mateo, CA",
-      "department": "R&D",
-      "jobType": "FullTime",
-      "postedAt": "2026-09-17T02:21:49.238+00:00",
       "state": "open"
     },
     {
