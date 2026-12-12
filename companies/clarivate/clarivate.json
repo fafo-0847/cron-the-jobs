@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-12-12T00:47:53.816675+00:00",
+  "fetchedAt": "2026-12-12T23:22:25.220826+00:00",
   "state": "open",
   "jobs": [
     {
@@ -202,17 +202,6 @@
       "state": "open"
     },
     {
-      "id": "e2a576d8cfff3b80755115e4f1337a5a",
-      "title": "Technical Architect (ServiceNow)",
-      "link": "https://careers.clarivate.com/job/JREQ136335/Technical-Architect-ServiceNow",
-      "location": "Noida, Uttar Pradesh, India",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136335",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "67c00f61a2e47a23f0d1ecb5b85b2e12",
       "title": "Senior Development Operations Engineer - FINOPS",
       "link": "https://careers.clarivate.com/job/JREQ137121/Senior-Development-Operations-Engineer-FINOPS",
@@ -275,6 +264,39 @@
       "department": "Intellectual Property",
       "jobType": "Hybrid",
       "jobCode": "JREQ137111",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "2b3b1f22d092338d2c20d7ea4a7479cc",
+      "title": "Lead Infrastructure Engineer (DevOps)",
+      "link": "https://careers.clarivate.com/job/JREQ136267/Lead-Infrastructure-Engineer-DevOps",
+      "location": "Bengaluru (Bangalore) Urban, Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136267",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "b34ab064b3efd21a46a899ce1d94545d",
+      "title": "Senior Software Engineer (Java/JavaScript)",
+      "link": "https://careers.clarivate.com/job/JREQ137317/Senior-Software-Engineer-Java-JavaScript",
+      "location": "Belgrade, Serbia",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137317",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "cc73028699c9e68ca4651c02ebc1ad98",
+      "title": "Senior Development Operations Engineer, Vega",
+      "link": "https://careers.clarivate.com/job/JREQ137192/Senior-Development-Operations-Engineer-Vega",
+      "location": "Belgrade, Serbia",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137192",
       "postedAt": "",
       "state": "open"
     }

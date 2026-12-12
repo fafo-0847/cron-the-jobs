@@ -9,7 +9,7 @@
     ],
     "oldJobCount": 12,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:47:17.941393+00:00"
+    "failedAt": "2026-12-12T23:21:01.602720+00:00"
   },
   {
     "company": "barq",
@@ -21,21 +21,45 @@
     ],
     "oldJobCount": 3,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:47:26.267231+00:00"
+    "failedAt": "2026-12-12T23:21:11.095573+00:00"
+  },
+  {
+    "company": "burq",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "Failed to fetch burq jobs: Page.wait_for_selector: Timeout 30000ms exceeded.",
+    "details": [
+      "Failed to fetch burq jobs: Page.wait_for_selector: Timeout 30000ms exceeded."
+    ],
+    "oldJobCount": 8,
+    "newJobCount": 0,
+    "failedAt": "2026-12-12T23:21:51.558051+00:00"
   },
   {
     "company": "cinnova",
     "type": "zero_jobs",
-    "reason": "HTTP2 protocol error (often bot protection)",
-    "error": "Retrying https://careers.cinnova.pk/current-openings/ after transient failure (attempt 1/2): Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.cinnova.pk/current-openings/",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "Failed to fetch cinnova: Page.wait_for_selector: Timeout 20000ms exceeded.",
     "details": [
-      "Retrying https://careers.cinnova.pk/current-openings/ after transient failure (attempt 1/2): Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.cinnova.pk/current-openings/",
-      "Failed to fetch cinnova: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.cinnova.pk/current-openings/",
+      "Failed to fetch cinnova: Page.wait_for_selector: Timeout 20000ms exceeded.",
       "Suspicious zero-job scrape, keeping old snapshot. Old=11 New=0"
     ],
     "oldJobCount": 11,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:47:47.921534+00:00"
+    "failedAt": "2026-12-12T23:22:18.273953+00:00"
+  },
+  {
+    "company": "codeninja",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=3 New=0"
+    ],
+    "oldJobCount": 3,
+    "newJobCount": 0,
+    "failedAt": "2026-12-12T23:23:04.776358+00:00"
   },
   {
     "company": "hivebuy",
@@ -47,7 +71,7 @@
     ],
     "oldJobCount": 0,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:48:59.709785+00:00"
+    "failedAt": "2026-12-12T23:24:26.567594+00:00"
   },
   {
     "company": "i2c",
@@ -60,19 +84,19 @@
     ],
     "oldJobCount": 5,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:49:30.392495+00:00"
+    "failedAt": "2026-12-12T23:24:57.019674+00:00"
   },
   {
     "company": "infotech",
     "type": "zero_jobs",
-    "reason": "HTTP2 protocol error (often bot protection)",
-    "error": "infotech: fetchState failed: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://infotechgroup.com/jobs-at-infotech/",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "infotech: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
     "details": [
-      "infotech: fetchState failed: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://infotechgroup.com/jobs-at-infotech/"
+      "infotech: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
     ],
     "oldJobCount": 5,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:49:37.446712+00:00"
+    "failedAt": "2026-12-12T23:25:20.389959+00:00"
   },
   {
     "company": "ml1",
@@ -84,17 +108,7 @@
     ],
     "oldJobCount": 6,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:50:34.318484+00:00"
-  },
-  {
-    "company": "netsol",
-    "type": "zero_jobs",
-    "reason": "Scraper returned 0 jobs without logging an error (selectors or API shape likely changed)",
-    "error": "Scraper returned 0 jobs without logging an error (selectors or API shape likely changed)",
-    "details": [],
-    "oldJobCount": 1,
-    "newJobCount": 0,
-    "failedAt": "2026-12-12T00:50:35.673732+00:00"
+    "failedAt": "2026-12-12T23:26:30.103329+00:00"
   },
   {
     "company": "qbatch",
@@ -106,19 +120,19 @@
     ],
     "oldJobCount": 5,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:51:30.602837+00:00"
+    "failedAt": "2026-12-12T23:27:27.136940+00:00"
   },
   {
-    "company": "systems",
+    "company": "swius",
     "type": "zero_jobs",
-    "reason": "Suspicious zero-job scrape, keeping old snapshot. Old=10 New=0",
-    "error": "Suspicious zero-job scrape, keeping old snapshot. Old=10 New=0",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "swius: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
     "details": [
-      "Suspicious zero-job scrape, keeping old snapshot. Old=10 New=0"
+      "swius: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
     ],
-    "oldJobCount": 10,
+    "oldJobCount": 30,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:52:47.942420+00:00"
+    "failedAt": "2026-12-12T23:28:50.071279+00:00"
   },
   {
     "company": "thingtrax",
@@ -130,19 +144,20 @@
     ],
     "oldJobCount": 5,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:53:32.619324+00:00"
+    "failedAt": "2026-12-12T23:29:41.968780+00:00"
   },
   {
     "company": "tkxel",
     "type": "zero_jobs",
-    "reason": "HTTP 5xx server error",
-    "error": "Failed to fetch TKXEL jobs: HTTP 520 for https://careers.tkxel.com/jobs/ (page removed or site down)",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
     "details": [
-      "Failed to fetch TKXEL jobs: HTTP 520 for https://careers.tkxel.com/jobs/ (page removed or site down)"
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=35 New=0"
     ],
     "oldJobCount": 35,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:53:36.332243+00:00"
+    "failedAt": "2026-12-12T23:30:12.678655+00:00"
   },
   {
     "company": "tps",
@@ -154,7 +169,7 @@
     ],
     "oldJobCount": 17,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:53:37.605130+00:00"
+    "failedAt": "2026-12-12T23:30:14.177851+00:00"
   },
   {
     "company": "xgrid",
@@ -166,6 +181,6 @@
     ],
     "oldJobCount": 7,
     "newJobCount": 0,
-    "failedAt": "2026-12-12T00:54:07.709227+00:00"
+    "failedAt": "2026-12-12T23:30:44.691801+00:00"
   }
 ]

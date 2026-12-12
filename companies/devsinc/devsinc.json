@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-12T00:48:22.519356+00:00",
+  "fetchedAt": "2026-12-12T23:23:22.463730+00:00",
   "state": "open",
   "jobs": [
     {
@@ -78,19 +78,6 @@
       "postedAt": "2026-03-30",
       "state": "open",
       "experience": "Entry level",
-      "education": "Bachelor's Degree",
-      "isRemote": false
-    },
-    {
-      "id": "46871cbda56459c6b94abf1dbf17246d",
-      "title": "Data Scraper",
-      "link": "https://apply.workable.com/j/C1166B6A46",
-      "location": "Lahore, Pakistan",
-      "department": "Global B2B Sales and Business Development",
-      "jobType": "Full-time",
-      "postedAt": "2026-11-16",
-      "state": "open",
-      "experience": "Mid-Senior level",
       "education": "Bachelor's Degree",
       "isRemote": false
     },
