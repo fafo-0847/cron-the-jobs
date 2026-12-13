@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-12T23:26:30.302235+00:00",
+  "fetchedAt": "2026-12-13T23:09:48.822983+00:00",
   "state": "open",
   "jobs": [
     {
@@ -1390,12 +1390,12 @@
       "state": "open"
     },
     {
-      "id": "00dee0aa1e23e14f77365f018f9fc2eb",
-      "title": "Senior Technical Program Manager - Cloud Software",
+      "id": "5efe75294073bc9a3338ba27c1b85483",
+      "title": " Technical Program Manager - Cloud Software",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8651586002",
-      "location": "Hybrid - San Francisco, California; Hybrid - Seattle",
+      "location": "Canada - Hybrid",
       "department": "Software Engineering",
-      "postedAt": "2026-12-02T09:46:53-05:00",
+      "postedAt": "2026-12-13T02:03:27-05:00",
       "state": "open"
     },
     {

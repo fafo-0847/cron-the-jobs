@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-12T00:48:03.137989+00:00",
+  "fetchedAt": "2026-12-13T23:06:32.303576+00:00",
   "state": "open",
   "jobs": [
     {
@@ -10,27 +10,57 @@
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
       "jobType": "Contract",
+      "postedAt": "Posted 6 days ago",
+      "state": "open"
+    },
+    {
+      "id": "23e78fdac53bb8857d7522c70ddd0475",
+      "title": "Talent Acquisition Executive",
+      "link": "https://apply.workable.com/codeninjapk/j/6FD7BB8614/",
+      "location": "Lahore, Punjab, Pakistan",
+      "department": "Human Resources",
+      "jobType": "",
+      "postedAt": "Posted 6 days ago",
+      "state": "open"
+    },
+    {
+      "id": "7a4b5f182ad9d89a5bda6026b653b0de",
+      "title": "Delivery Manager - Business Systems and Applications Changes",
+      "link": "https://apply.workable.com/codeninjapk/j/8E3CFDA44A/",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
+      "jobType": "",
+      "postedAt": "Posted 6 days ago",
+      "state": "open"
+    },
+    {
+      "id": "ee95f49cfa83cd16a4248d841e92a1b5",
+      "title": "Senior ETL Developer - Informatica",
+      "link": "https://apply.workable.com/codeninjapk/j/F7D9E89A00/",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
+      "jobType": "Contract",
+      "postedAt": "Posted 8 days ago",
+      "state": "open"
+    },
+    {
+      "id": "516dabca963abadb6ed208958676c163",
+      "title": "Project Manager - Operational Resilience Projects",
+      "link": "https://apply.workable.com/codeninjapk/j/CF73850CE1/",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
+      "jobType": "",
       "postedAt": "Posted 11 days ago",
       "state": "open"
     },
     {
-      "id": "783ced398f015016acac8ec9a24fc527",
-      "title": "Account Executive, AI Infrastructure",
-      "link": "https://apply.workable.com/codeninjapk/j/827CE14434/",
-      "location": "Dallas, Texas, United States",
-      "department": "Sales",
-      "jobType": "Full time",
-      "postedAt": "Posted 1 month ago",
-      "state": "open"
-    },
-    {
-      "id": "213c74a95b18f38e440e30da5e8b087e",
-      "title": "Sales Development Representative, Enterprise AI",
-      "link": "https://apply.workable.com/codeninjapk/j/5788C0434F/",
-      "location": "Dallas, Texas, United States",
-      "department": "Sales",
-      "jobType": "Full time",
-      "postedAt": "Posted 1 month ago",
+      "id": "44d55855327acd835cbaf950ac039c5c",
+      "title": "Project Manager - IT Infrastructure Modernization Projects",
+      "link": "https://apply.workable.com/codeninjapk/j/072401CEA1/",
+      "location": "",
+      "department": "Professional Services",
+      "jobType": "",
+      "postedAt": "",
       "state": "open"
     }
   ]
