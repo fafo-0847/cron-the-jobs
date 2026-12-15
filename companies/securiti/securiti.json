@@ -1,8 +1,88 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-13T23:11:43.989959+00:00",
+  "fetchedAt": "2026-12-15T04:10:02.952191+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "d4ea02489c374e39939bab5a7689ac67",
+      "title": "Staff Software Engineer, Graph & Graph APIs",
+      "link": "https://careers.veeam.com/job/san-jose/staff-software-engineer-graph-and-graph-apis/22681/103778893456",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "d0f2e5dff78035e44197f80ca6b846b9",
+      "title": "Senior Software Engineer, Connector Framework",
+      "link": "https://careers.veeam.com/job/san-jose/senior-software-engineer-connector-framework/22681/103447781392",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "bc4fef653c49df07b57eb5540b238ff0",
+      "title": "Sr. Software Dev Engineer - App Security & Compliance",
+      "link": "https://careers.veeam.com/job/north-sydney/sr-software-dev-engineer-app-security-and-compliance/22681/104601203792",
+      "location": "North Sydney, New South Wales",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "49ab865a176f7b2e19e40152711ca65c",
+      "title": "Sr Software Dev Engineer - App Security & Compliance",
+      "link": "https://careers.veeam.com/job/brisbane/sr-software-dev-engineer-app-security-and-compliance/22681/104601203776",
+      "location": "Brisbane, Queensland",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "0a476c16e88a537c581e95d3924ca167",
+      "title": "Sr Software Dev Engineer - App Security & Compliance",
+      "link": "https://careers.veeam.com/job/melbourne/sr-software-dev-engineer-app-security-and-compliance/22681/104601203760",
+      "location": "Melbourne, Victoria",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "f32d98105659b4af1d0c2b0eae3a2e6e",
+      "title": "Senior Software Engineer, Performance Engineering",
+      "link": "https://careers.veeam.com/job/san-jose/senior-software-engineer-performance-engineering/22681/101910102960",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "cef928a0f0161bacac2fea0b09fbdce5",
+      "title": "Director, Quality Assurance",
+      "link": "https://careers.veeam.com/job/bengaluru/director-quality-assurance/22681/104601201392",
+      "location": "Bengaluru, Karnataka",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "47804867070d026da26b6f709b03e647",
+      "title": "Senior DevOps Engineer",
+      "link": "https://careers.veeam.com/job/north-sydney/senior-devops-engineer/22681/104373070480",
+      "location": "North Sydney, New South Wales",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "6200b0e676361228be0ae842ff95aef8",
       "title": "Senior Software Engineer, Test",
@@ -54,29 +134,9 @@
       "state": "open"
     },
     {
-      "id": "47804867070d026da26b6f709b03e647",
-      "title": "Senior DevOps Engineer",
-      "link": "https://careers.veeam.com/job/north-sydney/senior-devops-engineer/22681/104373070480",
-      "location": "North Sydney, New South Wales",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "8c144ba0fa3f303f7ef95c9bf5c27efc",
       "title": "Lead Technical Program Manager",
       "link": "https://careers.veeam.com/job/san-jose/lead-technical-program-manager/22681/104310465616",
-      "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "de00e2bee5c2e4564474fe18ada6f7af",
-      "title": "Senior Engineer, Connector Framework",
-      "link": "https://careers.veeam.com/job/san-jose/senior-engineer-connector-framework/22681/103447781392",
       "location": "San Jose, CA",
       "department": "Securiti AI",
       "jobType": "",
@@ -108,16 +168,6 @@
       "title": "Technical Writer",
       "link": "https://careers.veeam.com/job/islamabad/technical-writer/22681/94717080672",
       "location": "Islamabad, Islamabad",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "914038f7db99fed6effd7860516cdd5e",
-      "title": "Staff Engineer, Graph & Graph APIs",
-      "link": "https://careers.veeam.com/job/san-jose/staff-engineer-graph-and-graph-apis/22681/103778893456",
-      "location": "San Jose, CA",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",
@@ -368,16 +418,6 @@
       "title": "Product Marketing Director, DataAI Privacy",
       "link": "https://careers.veeam.com/job/seattle/product-marketing-director-dataai-privacy/22681/99393836160",
       "location": "Seattle, WA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "f32d98105659b4af1d0c2b0eae3a2e6e",
-      "title": "Senior Software Engineer, Performance Engineering",
-      "link": "https://careers.veeam.com/job/san-jose/senior-software-engineer-performance-engineering/22681/101910102960",
-      "location": "San Jose, CA",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",

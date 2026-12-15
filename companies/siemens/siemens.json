@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?42414=%5B812046%5D&42414_format=17570&listFilterMode=1&folderRecordsPerPage=6&",
-  "fetchedAt": "2026-12-13T23:11:58.619373+00:00",
+  "fetchedAt": "2026-12-15T04:10:18.139442+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "95e183bc9ef14ad46e2a0f0ddf412dcf",
+      "title": "Strategic Student Program Intern",
+      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532767",
+      "location": "Multiple Locations",
+      "department": "Internal Services",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "837825a4fc42d0710e95f58b301f3dec",
       "title": "Siemens PTI MEA Delivery Manager",
@@ -49,16 +59,6 @@
       "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529630",
       "location": "Karachi, Sindh, Pakistan",
       "department": "People & Organization",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "101e70abc111ef31493b9a5d779e6eb2",
-      "title": "Head of Sales Performance Management Solution Architecture",
-      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529539",
-      "location": "Multiple Locations",
-      "department": "Sales",
       "jobType": "",
       "postedAt": "",
       "state": "open"

@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://remotebase.com/jobs",
-  "fetchedAt": "2026-12-13T23:11:16.965389+00:00",
+  "fetchedAt": "2026-12-15T04:09:35.314085+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "7e65f00d07a15c26142e643ac60d079f",
+      "title": "Senior Mobile App Developer",
+      "link": "https://remotebase.com/jobs/504896FCC0",
+      "location": "Remote",
+      "department": "Engineering Department",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "2f5c0608f71fdd9eac701368b2bb4a19",
       "title": "Senior Data Governance & Analytics Lead",

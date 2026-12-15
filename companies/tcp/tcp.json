@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://tcpsoftware.com/careers/",
-  "fetchedAt": "2026-12-13T23:12:49.082599+00:00",
+  "fetchedAt": "2026-12-15T04:11:30.191913+00:00",
   "state": "open",
   "jobs": [
     {
@@ -179,6 +179,16 @@
       "link": "https://tcpsoftware.com/careers/?job=D613C37B67",
       "location": "Plano, Texas, United States",
       "department": "Sales",
+      "jobType": "On-site",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "b6b0bc15809e86d384239393ad8275d3",
+      "title": "Implementation Specialist I",
+      "link": "https://tcpsoftware.com/careers/?job=D14EB262EC",
+      "location": "San Angelo, Texas, United States",
+      "department": "Operations",
       "jobType": "On-site",
       "postedAt": "",
       "state": "open"

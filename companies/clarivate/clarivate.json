@@ -1,19 +1,8 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-12-13T23:06:23.682229+00:00",
+  "fetchedAt": "2026-12-15T04:02:50.620623+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "4faa7c61c207313260090871ead1cedc",
-      "title": "Senior Infrastructure Engineer (Storage, Backup)",
-      "link": "https://careers.clarivate.com/job/JREQ136726/Senior-Infrastructure-Engineer-Storage-Backup",
-      "location": "Karnātaka, India",
-      "department": "IT Services",
-      "jobType": "On-Site",
-      "jobCode": "JREQ136726",
-      "postedAt": "",
-      "state": "open"
-    },
     {
       "id": "a02a6590918b0ab89b4e5819f88ad70a",
       "title": "Senior DevOps Engineer",
@@ -268,17 +257,6 @@
       "state": "open"
     },
     {
-      "id": "b34ab064b3efd21a46a899ce1d94545d",
-      "title": "Senior Software Engineer (Java/JavaScript)",
-      "link": "https://careers.clarivate.com/job/JREQ137317/Senior-Software-Engineer-Java-JavaScript",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137317",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "a8a50f4675f14d4c1483cb707a3a37f7",
       "title": "Senior Director, Software Engineering-  Annuities",
       "link": "https://careers.clarivate.com/job/JREQ137111/Senior-Director-Software-Engineering-Annuities",
@@ -297,6 +275,17 @@
       "department": "IT Services",
       "jobType": "On-Site",
       "jobCode": "JREQ136885",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "e2a576d8cfff3b80755115e4f1337a5a",
+      "title": "Technical Architect (ServiceNow)",
+      "link": "https://careers.clarivate.com/job/JREQ136335/Technical-Architect-ServiceNow",
+      "location": "Noida, Uttar Pradesh, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136335",
       "postedAt": "",
       "state": "open"
     }

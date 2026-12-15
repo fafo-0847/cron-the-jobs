@@ -1,0 +1,285 @@
+[
+  {
+    "company": "asendia",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "asendia: fetchState failed: HTTP 404 for https://asendia.ai/jobs-board (page removed or site down)",
+    "details": [
+      "asendia: fetchState failed: HTTP 404 for https://asendia.ai/jobs-board (page removed or site down)"
+    ],
+    "oldJobCount": 12,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:00:39.926725+00:00"
+  },
+  {
+    "company": "avanza",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=8 New=0"
+    ],
+    "oldJobCount": 8,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:01:13.872634+00:00"
+  },
+  {
+    "company": "barq",
+    "type": "zero_jobs",
+    "reason": "barq: careers page loaded but no roles parsed (layout changed?)",
+    "error": "barq: careers page loaded but no roles parsed (layout changed?)",
+    "details": [
+      "barq: careers page loaded but no roles parsed (layout changed?)"
+    ],
+    "oldJobCount": 3,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:01:17.847123+00:00"
+  },
+  {
+    "company": "briskdev",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "briskdev: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
+    "details": [
+      "briskdev: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
+    ],
+    "oldJobCount": 4,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:01:45.919076+00:00"
+  },
+  {
+    "company": "burq",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "Failed to fetch burq jobs: Page.wait_for_selector: Timeout 30000ms exceeded.",
+    "details": [
+      "Failed to fetch burq jobs: Page.wait_for_selector: Timeout 30000ms exceeded."
+    ],
+    "oldJobCount": 8,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:02:16.642279+00:00"
+  },
+  {
+    "company": "cinnova",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "Failed to fetch cinnova: Page.wait_for_selector: Timeout 20000ms exceeded.",
+    "details": [
+      "Failed to fetch cinnova: Page.wait_for_selector: Timeout 20000ms exceeded.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=11 New=0"
+    ],
+    "oldJobCount": 11,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:02:43.015350+00:00"
+  },
+  {
+    "company": "codeninja",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=6 New=0"
+    ],
+    "oldJobCount": 6,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:03:29.529489+00:00"
+  },
+  {
+    "company": "curemd",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "Failed to fetch CureMD jobs: Page.goto: Timeout 60000ms exceeded.",
+    "details": [
+      "Failed to fetch CureMD jobs: Page.goto: Timeout 60000ms exceeded."
+    ],
+    "oldJobCount": 20,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:04:40.092250+00:00"
+  },
+  {
+    "company": "hivebuy",
+    "type": "error_no_jobs",
+    "reason": "hivebuy: fetchState failed: join.com page has no __NEXT_DATA__ (blocked or layout changed)",
+    "error": "hivebuy: fetchState failed: join.com page has no __NEXT_DATA__ (blocked or layout changed)",
+    "details": [
+      "hivebuy: fetchState failed: join.com page has no __NEXT_DATA__ (blocked or layout changed)"
+    ],
+    "oldJobCount": 0,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:05:18.767063+00:00"
+  },
+  {
+    "company": "i2c",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=5 New=0"
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:05:49.218084+00:00"
+  },
+  {
+    "company": "ibtidah",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "ibtidah: fetchState failed: Page.goto: Timeout 30000ms exceeded.",
+    "details": [
+      "ibtidah: fetchState failed: Page.goto: Timeout 30000ms exceeded."
+    ],
+    "oldJobCount": 2,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:06:19.556817+00:00"
+  },
+  {
+    "company": "infotech",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "infotech: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
+    "details": [
+      "infotech: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:06:40.674217+00:00"
+  },
+  {
+    "company": "ml1",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "ML1 careers page has no job board listing (Simple Job Board removed; old job URLs 404)",
+    "details": [
+      "ML1 careers page has no job board listing (Simple Job Board removed; old job URLs 404)"
+    ],
+    "oldJobCount": 6,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:07:43.484645+00:00"
+  },
+  {
+    "company": "outsourceleap",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "outsourceleap: .job-card h4 not found. Title: One moment, please.... Preview: <!DOCTYPE html><html lang=\"en\"><head>",
+    "details": [
+      "outsourceleap: .job-card h4 not found. Title: One moment, please.... Preview: <!DOCTYPE html><html lang=\"en\"><head>",
+      "outsourceleap: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
+    ],
+    "oldJobCount": 4,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:08:50.799722+00:00"
+  },
+  {
+    "company": "persivia",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "persivia: fetchState failed: persivia: job list (ul.job-list) not found (layout changed)",
+    "details": [
+      "persivia: fetchState failed: persivia: job list (ul.job-list) not found (layout changed)"
+    ],
+    "oldJobCount": 4,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:08:53.199348+00:00"
+  },
+  {
+    "company": "powersoft19",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "powersoft19: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
+    "details": [
+      "powersoft19: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
+    ],
+    "oldJobCount": 4,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:09:16.160576+00:00"
+  },
+  {
+    "company": "qbatch",
+    "type": "zero_jobs",
+    "reason": "Domain does not resolve (DNS)",
+    "error": "qbatch: fetchState failed: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.qbatch.com/jobs",
+    "details": [
+      "qbatch: fetchState failed: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.qbatch.com/jobs"
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:09:20.335638+00:00"
+  },
+  {
+    "company": "tajir",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=1 New=0"
+    ],
+    "oldJobCount": 1,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:11:18.719004+00:00"
+  },
+  {
+    "company": "thingtrax",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "thingtrax: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
+    "details": [
+      "thingtrax: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
+    ],
+    "oldJobCount": 5,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:12:12.238708+00:00"
+  },
+  {
+    "company": "tkxel",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=35 New=0"
+    ],
+    "oldJobCount": 35,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:12:42.979138+00:00"
+  },
+  {
+    "company": "tps",
+    "type": "zero_jobs",
+    "reason": "Failed to fetch TPS jobs: WebHR API error: ORG_NOT_FOUND (TPS careers widget on tpsworldwide.com/careers is also empty)",
+    "error": "Failed to fetch TPS jobs: WebHR API error: ORG_NOT_FOUND (TPS careers widget on tpsworldwide.com/careers is also empty)",
+    "details": [
+      "Failed to fetch TPS jobs: WebHR API error: ORG_NOT_FOUND (TPS careers widget on tpsworldwide.com/careers is also empty)"
+    ],
+    "oldJobCount": 17,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:12:44.372267+00:00"
+  },
+  {
+    "company": "xgrid",
+    "type": "zero_jobs",
+    "reason": "HTTP 404 Not Found (page or endpoint moved)",
+    "error": "Failed to fetch xgrid jobs: xgrid Freshteam account not found (Freshteam 'invalid domain' page); xgrid.co/open-positions shows no jobs",
+    "details": [
+      "Failed to fetch xgrid jobs: xgrid Freshteam account not found (Freshteam 'invalid domain' page); xgrid.co/open-positions shows no jobs"
+    ],
+    "oldJobCount": 7,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:13:15.189910+00:00"
+  },
+  {
+    "company": "zaptatech",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "Failed to fetch zaptech jobs: Page.wait_for_selector: Timeout 30000ms exceeded.",
+    "details": [
+      "Failed to fetch zaptech jobs: Page.wait_for_selector: Timeout 30000ms exceeded."
+    ],
+    "oldJobCount": 4,
+    "newJobCount": 0,
+    "failedAt": "2026-12-15T04:13:48.244508+00:00"
+  }
+]

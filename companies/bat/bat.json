@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.bat.com/en/search-jobs/Pakistan/1045/2/1168579/30/70/50/2",
-  "fetchedAt": "2026-12-13T23:05:43.367344+00:00",
+  "fetchedAt": "2026-12-15T04:01:23.896127+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "a65f008a9154e877696b0d3373b5df5b",
+      "title": "Maintenance Lead - Filter Rod",
+      "link": "https://careers.bat.com/en/job/akora/maintenance-lead-filter-rod/1045/47759786560",
+      "location": "Akora, Khyber Pakhtunkhwa",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "594f22beb9b813e84e1a83369d425232",
       "title": "Maintenance Lead",
@@ -54,16 +64,6 @@
       "state": "open"
     },
     {
-      "id": "c6f48941a62608dc7fbcb9fcf5329f96",
-      "title": "D&A Regional Manager - APMEA",
-      "link": "https://careers.bat.com/en/job/lahore/d-and-a-regional-manager-apmea/1045/47392976128",
-      "location": "Lahore, Punjab",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "12c3e351a0997f71aecfd546e9a73556",
       "title": "Key Account Executive - Lahore",
       "link": "https://careers.bat.com/en/job/lahore/key-account-executive-lahore/1045/47193124992",
@@ -78,16 +78,6 @@
       "title": "Territory Sales Manager - Rahim Yar Khan",
       "link": "https://careers.bat.com/en/job/rahim-yar-khan/territory-sales-manager-rahim-yar-khan/1045/47186616896",
       "location": "Rahim Yar Khan, Punjab",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "f864d6dfcb003230e631027bc02a770d",
-      "title": "Team Lead - Velo",
-      "link": "https://careers.bat.com/en/job/jhelum/team-lead-velo/1045/46865910720",
-      "location": "Jhelum, Punjab",
       "department": "",
       "jobType": "",
       "postedAt": "",

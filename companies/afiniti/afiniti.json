@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.afiniti.com/jobs/",
-  "fetchedAt": "2026-12-13T23:04:47.097116+00:00",
+  "fetchedAt": "2026-12-15T04:00:26.584059+00:00",
   "state": "open",
   "jobs": [
     {
@@ -31,16 +31,6 @@
       "department": "",
       "jobType": "",
       "postedAt": "11/23/2026",
-      "state": "open"
-    },
-    {
-      "id": "7d755d1604383ff505ab7da150162d21",
-      "title": "Director Product Management",
-      "link": "https://www.afiniti.com/job/?title=2418-director-product-management&gnk=job&gni=8a7883a8a184746e01a1894087642ea2",
-      "location": "Ireland",
-      "department": "",
-      "jobType": "",
-      "postedAt": "10/29/2026",
       "state": "open"
     }
   ]

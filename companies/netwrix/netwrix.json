@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://ats.rippling.com/en-GB/netwrix-corporation/jobs?page=0&jobBoardSlug=netwrix-corporation",
-  "fetchedAt": "2026-12-13T23:09:50.397170+00:00",
+  "fetchedAt": "2026-12-15T04:07:45.532354+00:00",
   "state": "open",
   "jobs": [
     {
@@ -174,16 +174,6 @@
       "state": "open"
     },
     {
-      "id": "54d7f16072a3d34394340f8bfbe977b3",
-      "title": "Account Manager II- Southwest (PST, MST or CST)",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/5da8eae7-b6d6-4fa1-8973-9018db559714",
-      "location": "Remote (United States)",
-      "department": "Sales",
-      "jobType": "REMOTE",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "c017f833156486e307f5477f36a9af6f",
       "title": "Enterprise Account Executive III - East (OH or PA)",
       "link": "https://ats.rippling.com/netwrix-corporation/jobs/dfbe9076-5024-4a9e-ad80-c36ecc7c0731",
@@ -224,9 +214,9 @@
       "state": "open"
     },
     {
-      "id": "e02baeedcddb0fb830248163a00a6d79",
+      "id": "9529bed14b85b78f97b07f8ea9c446e5",
       "title": "Renewals Manager",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/43eac654-7867-4140-8301-bfabdb4e21b9",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/94f44b14-236b-4e4e-b5ba-f140c2e190f0",
       "location": "Remote (United States)",
       "department": "Sales Renewals",
       "jobType": "REMOTE",
@@ -234,9 +224,9 @@
       "state": "open"
     },
     {
-      "id": "9529bed14b85b78f97b07f8ea9c446e5",
+      "id": "e02baeedcddb0fb830248163a00a6d79",
       "title": "Renewals Manager",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/94f44b14-236b-4e4e-b5ba-f140c2e190f0",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/43eac654-7867-4140-8301-bfabdb4e21b9",
       "location": "Remote (United States)",
       "department": "Sales Renewals",
       "jobType": "REMOTE",
@@ -264,9 +254,9 @@
       "state": "open"
     },
     {
-      "id": "67b858c183c977a1af0c75d1650160e6",
+      "id": "ac7cefa0ed129328092ce370b939755b",
       "title": "Technical Support Engineer",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/9c906e09-58f2-496f-9a69-d0eefcb80634",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/3f26e3ae-83bf-428a-a512-fc98e28c3dc7",
       "location": "Lahore, Pakistan",
       "department": "Technical Support",
       "jobType": "ON_SITE",
@@ -274,9 +264,9 @@
       "state": "open"
     },
     {
-      "id": "ac7cefa0ed129328092ce370b939755b",
+      "id": "67b858c183c977a1af0c75d1650160e6",
       "title": "Technical Support Engineer",
-      "link": "https://ats.rippling.com/netwrix-corporation/jobs/3f26e3ae-83bf-428a-a512-fc98e28c3dc7",
+      "link": "https://ats.rippling.com/netwrix-corporation/jobs/9c906e09-58f2-496f-9a69-d0eefcb80634",
       "location": "Lahore, Pakistan",
       "department": "Technical Support",
       "jobType": "ON_SITE",

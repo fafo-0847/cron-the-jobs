@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://hiring.purelogics.com/careers",
-  "fetchedAt": "2026-12-13T23:11:04.208523+00:00",
+  "fetchedAt": "2026-12-15T04:09:19.911455+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "c55f3bd05f75e66826a4f7038e258894",
+      "title": "Cold Calling Executive",
+      "link": "https://hiring.purelogics.com/careers/job/2295",
+      "location": "Lahore",
+      "department": "Business Development / LinkedIn",
+      "jobType": "Full Time, Onsite",
+      "postedAt": "2026-12-14T07:09:54.114288",
+      "state": "open"
+    },
     {
       "id": "3ff00765941a07126955e73af35e622b",
       "title": "AI Adoption & Business Transformation Lead",

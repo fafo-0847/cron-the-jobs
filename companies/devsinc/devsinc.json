@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-13T23:06:49.499087+00:00",
+  "fetchedAt": "2026-12-15T04:04:44.043359+00:00",
   "state": "open",
   "jobs": [
     {
@@ -50,6 +50,19 @@
       "department": "Cluster Head",
       "jobType": "Full-time",
       "postedAt": "2026-12-02",
+      "state": "open",
+      "experience": "Associate",
+      "education": "",
+      "isRemote": false
+    },
+    {
+      "id": "7b8f6b4f022396f9a8e49a491e2f33b1",
+      "title": "Associate Software Engineer - Open Stack",
+      "link": "https://apply.workable.com/j/99FA01AD28",
+      "location": "Lahore, Pakistan",
+      "department": "Muneeb Sheikh - Ahmed Wasim",
+      "jobType": "Full-time",
+      "postedAt": "2026-12-14",
       "state": "open",
       "experience": "Associate",
       "education": "",
@@ -183,19 +196,6 @@
       "state": "open",
       "experience": "",
       "education": "",
-      "isRemote": false
-    },
-    {
-      "id": "a17fbd2ebd9cd19229357011ea91b146",
-      "title": "Sales Manager - KSA",
-      "link": "https://apply.workable.com/j/BDC58A5F69",
-      "location": "Riyadh, Saudi Arabia",
-      "department": "Mena Region",
-      "jobType": "Full-time",
-      "postedAt": "2026-07-17",
-      "state": "open",
-      "experience": "Mid-Senior level",
-      "education": "Bachelor's Degree",
       "isRemote": false
     },
     {
@@ -348,7 +348,7 @@
       "location": "Lahore, Pakistan",
       "department": "Cluster Head",
       "jobType": "Full-time",
-      "postedAt": "2026-11-16",
+      "postedAt": "2026-12-14",
       "state": "open",
       "experience": "Mid-Senior level",
       "education": "",

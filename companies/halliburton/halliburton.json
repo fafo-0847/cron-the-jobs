@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.halliburton.com/category/engineering-science-technology-jobs/543/8646032/1",
-  "fetchedAt": "2026-12-13T23:07:21.669243+00:00",
+  "fetchedAt": "2026-12-15T04:05:16.086412+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "ea1c1e25bba2b238d923235027338715",
+      "title": "Associate Laboratory Technician - Chemistry",
+      "link": "https://careers.halliburton.com/job/roosevelt/associate-laboratory-technician-chemistry/543/104612833984",
+      "location": "Roosevelt, UT , United States",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "f9d26311440506a2bd926d5b28fac9c4",
       "title": "Brazil - RJ Tech Center - R&D Mechanical Engineer (Wireline & Perforating)",
@@ -1088,16 +1098,6 @@
       "title": "Application Security Engineer (senior - principal) Landmark",
       "link": "https://careers.halliburton.com/job/calgary/application-security-engineer-senior-principal-landmark/543/101572993760",
       "location": "Calgary, Alberta , Canada",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "f8c5dcaac498c1a1e0ad4c99680ed5f6",
-      "title": "Software Engineer, AI & Developer Experience (Principal - Advisor - Sr Advisor)",
-      "link": "https://careers.halliburton.com/job/houston/software-engineer-ai-and-developer-experience-principal-advisor-sr-advisor/543/101572993744",
-      "location": "Houston, TX , United States",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",
