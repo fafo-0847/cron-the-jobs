@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.finova.tech/#jobs",
-  "fetchedAt": "2026-12-15T04:04:56.442872+00:00",
+  "fetchedAt": "2026-12-16T03:10:05.803172+00:00",
   "state": "open",
   "jobs": [
     {
@@ -37,6 +37,16 @@
       "id": "e367170b98a101b68a88d5cdc90b401f",
       "title": "Principal Site Reliability Engineer",
       "link": "https://careers.finova.tech/jobs/8697496-principal-site-reliability-engineer",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "ff043b00264e9c98ac5338d16abae6a7",
+      "title": "Senior Client Engineer",
+      "link": "https://careers.finova.tech/jobs/8583145-senior-client-engineer",
       "location": "",
       "department": "",
       "jobType": "",

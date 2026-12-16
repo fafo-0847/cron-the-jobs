@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.overjet.com/careers",
-  "fetchedAt": "2026-12-15T04:08:50.922094+00:00",
+  "fetchedAt": "2026-12-16T03:13:36.261454+00:00",
   "state": "open",
   "jobs": [
     {
@@ -351,6 +351,16 @@
       "department": "R&D",
       "jobType": "FullTime",
       "postedAt": "2026-12-10T23:59:27.000+00:00",
+      "state": "open"
+    },
+    {
+      "id": "8163a4a98bba385cf91bc8214a0b967f",
+      "title": "Social Media Marketing Manager",
+      "link": "https://jobs.ashbyhq.com/Overjet/01edfa66-4036-4d46-8196-add6a9bd9667",
+      "location": "United States, Remote",
+      "department": "Sales & Marketing",
+      "jobType": "FullTime",
+      "postedAt": "2026-12-15T17:34:08.009+00:00",
       "state": "open"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-12-15T04:02:50.620623+00:00",
+  "fetchedAt": "2026-12-16T03:08:57.801528+00:00",
   "state": "open",
   "jobs": [
     {
@@ -44,17 +44,6 @@
       "department": "Academia & Government",
       "jobType": "Hybrid",
       "jobCode": "JREQ137186",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "808a3662939bba87bd8e14012a624920",
-      "title": "Lead Software Engineer",
-      "link": "https://careers.clarivate.com/job/JREQ137191/Lead-Software-Engineer",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137191",
       "postedAt": "",
       "state": "open"
     },
@@ -158,28 +147,6 @@
       "state": "open"
     },
     {
-      "id": "7b6e842f2f3bea8a12432d109b4bc303",
-      "title": "Lead Software Engineer (Salesforce)",
-      "link": "https://careers.clarivate.com/job/JREQ136809/Lead-Software-Engineer-Salesforce",
-      "location": "Karnātaka, India",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136809",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "dd1ee13cec86fa7b71bad4b8a8036339",
-      "title": "Technology Operations Analyst",
-      "link": "https://careers.clarivate.com/job/JREQ137125/Technology-Operations-Analyst",
-      "location": "Bengaluru (Bangalore) Urban, Karnātaka, India",
-      "department": "IT Services",
-      "jobType": "On-Site",
-      "jobCode": "JREQ137125",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "fa5d05bd5fbebf89d192ae724db062a9",
       "title": "Sr Software Engineer(Workday)",
       "link": "https://careers.clarivate.com/job/JREQ136020/Sr-Software-Engineer-Workday",
@@ -187,17 +154,6 @@
       "department": "IT Services",
       "jobType": "Hybrid",
       "jobCode": "JREQ136020",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "5ba4dcce911cb4724b44cf824c4671b7",
-      "title": "Lead Platform Administrator - Oracle Fusion/Oracle EBS",
-      "link": "https://careers.clarivate.com/job/JREQ136845/Lead-Platform-Administrator-Oracle-Fusion-Oracle-EBS",
-      "location": "Karnātaka, India",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136845",
       "postedAt": "",
       "state": "open"
     },
@@ -246,17 +202,6 @@
       "state": "open"
     },
     {
-      "id": "cc73028699c9e68ca4651c02ebc1ad98",
-      "title": "Senior Development Operations Engineer, Vega",
-      "link": "https://careers.clarivate.com/job/JREQ137192/Senior-Development-Operations-Engineer-Vega",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137192",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "a8a50f4675f14d4c1483cb707a3a37f7",
       "title": "Senior Director, Software Engineering-  Annuities",
       "link": "https://careers.clarivate.com/job/JREQ137111/Senior-Director-Software-Engineering-Annuities",
@@ -264,6 +209,17 @@
       "department": "Intellectual Property",
       "jobType": "Hybrid",
       "jobCode": "JREQ137111",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "c0a315e6e9ac0fdbd1e1fa6035f78944",
+      "title": "Senior Technical Writer",
+      "link": "https://careers.clarivate.com/job/JREQ137328/Senior-Technical-Writer",
+      "location": "Belgrade, Serbia",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137328",
       "postedAt": "",
       "state": "open"
     },

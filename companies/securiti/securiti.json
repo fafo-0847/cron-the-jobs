@@ -1,8 +1,118 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-15T04:10:02.952191+00:00",
+  "fetchedAt": "2026-12-16T03:14:50.327564+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "ddefb15499783be4cee4a8a7eff4f864",
+      "title": "Senior Cloud Security Engineer",
+      "link": "https://careers.veeam.com/job/north-sydney/senior-cloud-security-engineer/22681/104636338576",
+      "location": "North Sydney, New South Wales",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "a3704e841199373219491a2d5eadc2bf",
+      "title": "Senior Cloud Security Engineer",
+      "link": "https://careers.veeam.com/job/north-sydney/senior-cloud-security-engineer/22681/104630500368",
+      "location": "North Sydney, New South Wales",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "8219865d5ee0611c5fed053013cd4d69",
+      "title": "Senior Cloud Security Engineer",
+      "link": "https://careers.veeam.com/job/brisbane/senior-cloud-security-engineer/22681/104636338544",
+      "location": "Brisbane, Queensland",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "6daec62b9598705a7345d656243ad87c",
+      "title": "Senior Application Security Engineer",
+      "link": "https://careers.veeam.com/job/north-sydney/senior-application-security-engineer/22681/104601203792",
+      "location": "North Sydney, New South Wales",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "24f23f9fbfc9c70683d59f8dd6083e28",
+      "title": "Senior Application Security Engineer",
+      "link": "https://careers.veeam.com/job/brisbane/senior-application-security-engineer/22681/104601203776",
+      "location": "Brisbane, Queensland",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "b9a9898e82e99f6e13f5ca2c0f0c3551",
+      "title": "Senior Application Security Engineer",
+      "link": "https://careers.veeam.com/job/melbourne/senior-application-security-engineer/22681/104601203760",
+      "location": "Melbourne, Victoria",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "47804867070d026da26b6f709b03e647",
+      "title": "Senior DevOps Engineer",
+      "link": "https://careers.veeam.com/job/north-sydney/senior-devops-engineer/22681/104373070480",
+      "location": "North Sydney, New South Wales",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "ddba781e82e979a4bf70e0746a36eabf",
+      "title": "Senior Software Engineer, Test",
+      "link": "https://careers.veeam.com/job/bengaluru/senior-software-engineer-test/22681/104624367280",
+      "location": "Bengaluru, Karnataka",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "1ad4f6757c6be29b693a55a901536c60",
+      "title": "Senior Forward Deployed Engineer",
+      "link": "https://careers.veeam.com/job/melbourne/senior-forward-deployed-engineer/22681/103766144720",
+      "location": "Melbourne, Victoria",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "d357bf078ee44516724f0278bf25b63e",
+      "title": "Senior Forward Deployed Engineer",
+      "link": "https://careers.veeam.com/job/north-sydney/senior-forward-deployed-engineer/22681/100705500512",
+      "location": "North Sydney, New South Wales",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "e10ada4b024ce0fbedf320e450dc65ac",
+      "title": "Senior Forward Deployed Engineer",
+      "link": "https://careers.veeam.com/job/brisbane/senior-forward-deployed-engineer/22681/103766144656",
+      "location": "Brisbane, Queensland",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "d4ea02489c374e39939bab5a7689ac67",
       "title": "Staff Software Engineer, Graph & Graph APIs",
@@ -24,36 +134,6 @@
       "state": "open"
     },
     {
-      "id": "bc4fef653c49df07b57eb5540b238ff0",
-      "title": "Sr. Software Dev Engineer - App Security & Compliance",
-      "link": "https://careers.veeam.com/job/north-sydney/sr-software-dev-engineer-app-security-and-compliance/22681/104601203792",
-      "location": "North Sydney, New South Wales",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "49ab865a176f7b2e19e40152711ca65c",
-      "title": "Sr Software Dev Engineer - App Security & Compliance",
-      "link": "https://careers.veeam.com/job/brisbane/sr-software-dev-engineer-app-security-and-compliance/22681/104601203776",
-      "location": "Brisbane, Queensland",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "0a476c16e88a537c581e95d3924ca167",
-      "title": "Sr Software Dev Engineer - App Security & Compliance",
-      "link": "https://careers.veeam.com/job/melbourne/sr-software-dev-engineer-app-security-and-compliance/22681/104601203760",
-      "location": "Melbourne, Victoria",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "f32d98105659b4af1d0c2b0eae3a2e6e",
       "title": "Senior Software Engineer, Performance Engineering",
       "link": "https://careers.veeam.com/job/san-jose/senior-software-engineer-performance-engineering/22681/101910102960",
@@ -68,16 +148,6 @@
       "title": "Director, Quality Assurance",
       "link": "https://careers.veeam.com/job/bengaluru/director-quality-assurance/22681/104601201392",
       "location": "Bengaluru, Karnataka",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "47804867070d026da26b6f709b03e647",
-      "title": "Senior DevOps Engineer",
-      "link": "https://careers.veeam.com/job/north-sydney/senior-devops-engineer/22681/104373070480",
-      "location": "North Sydney, New South Wales",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",
@@ -224,36 +294,6 @@
       "state": "open"
     },
     {
-      "id": "1ad4f6757c6be29b693a55a901536c60",
-      "title": "Senior Forward Deployed Engineer",
-      "link": "https://careers.veeam.com/job/melbourne/senior-forward-deployed-engineer/22681/103766144720",
-      "location": "Melbourne, Victoria",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "e10ada4b024ce0fbedf320e450dc65ac",
-      "title": "Senior Forward Deployed Engineer",
-      "link": "https://careers.veeam.com/job/brisbane/senior-forward-deployed-engineer/22681/103766144656",
-      "location": "Brisbane, Queensland",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "d357bf078ee44516724f0278bf25b63e",
-      "title": "Senior Forward Deployed Engineer",
-      "link": "https://careers.veeam.com/job/north-sydney/senior-forward-deployed-engineer/22681/100705500512",
-      "location": "North Sydney, New South Wales",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "2a3b6e00add6bb8e61581efdf16b5bbc",
       "title": "Staff Software Engineer, Connectors (DPSM)",
       "link": "https://careers.veeam.com/job/san-jose/staff-software-engineer-connectors-dpsm/22681/103741620144",
@@ -318,16 +358,6 @@
       "title": "Principal Product Manager, Graph & Reporting",
       "link": "https://careers.veeam.com/job/san-jose/principal-product-manager-graph-and-reporting/22681/100188433312",
       "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "ff5ecbc208efcda2faf47732eb7078c3",
-      "title": "Assoc. SDET",
-      "link": "https://careers.veeam.com/job/islamabad/assoc-sdet/22681/103416587552",
-      "location": "Islamabad, Islamabad",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",

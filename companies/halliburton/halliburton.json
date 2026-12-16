@@ -1,8 +1,38 @@
 {
   "sourceUrl": "https://careers.halliburton.com/category/engineering-science-technology-jobs/543/8646032/1",
-  "fetchedAt": "2026-12-15T04:05:16.086412+00:00",
+  "fetchedAt": "2026-12-16T03:10:26.486463+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "f94d5c3171d45346e06dd94196d8826c",
+      "title": "Senior Reliability Engineer",
+      "link": "https://careers.halliburton.com/job/texas/senior-reliability-engineer/543/104643181456",
+      "location": "Texas, US , United States",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "5a30148a4e1db8d4e5480a16f7a2719d",
+      "title": "Associate Lab Technician - Senior Lab Technician - Chemistry",
+      "link": "https://careers.halliburton.com/job/montgomery/associate-lab-technician-senior-lab-technician-chemistry/543/101403451872",
+      "location": "Montgomery, PA , United States",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "f49cd3af3e9db8b0c2beb257fa906e6d",
+      "title": "Technical Professional - MPD",
+      "link": "https://careers.halliburton.com/job/khobar/technical-professional-mpd/543/104630871584",
+      "location": "31952, Al Khobar, Saudi Arabia , Saudi Arabia",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "ea1c1e25bba2b238d923235027338715",
       "title": "Associate Laboratory Technician - Chemistry",
@@ -304,16 +334,6 @@
       "state": "open"
     },
     {
-      "id": "7edf77711aa50abdb2b7899e2232bf68",
-      "title": "Brazil - RJ - Data Management Consultant - Landmark",
-      "link": "https://careers.halliburton.com/job/rio-de-janeiro/brazil-rj-data-management-consultant-landmark/543/103179519584",
-      "location": "Rio de Janeiro, Rio de Janeiro , Brazil",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "aa8eedb46ac87b6f810c12ea45454980",
       "title": "Field Prof-DD, II",
       "link": "https://careers.halliburton.com/job/cairo/field-prof-dd-ii/543/103766550640",
@@ -338,16 +358,6 @@
       "title": "Tech Prof-Baroid",
       "link": "https://careers.halliburton.com/job/hassi-messaoud/tech-prof-baroid/543/103643291744",
       "location": "Hassi Messaoud, Ouargla Province , Algeria",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "fb924008e9dad05005db59e8591ba27c",
-      "title": "Directional Drilling Engineer",
-      "link": "https://careers.halliburton.com/job/al-ahmadi/directional-drilling-engineer/543/103637081184",
-      "location": "Al Ahmadi, Al Aḩmadī , Kuwait",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",
@@ -459,16 +469,6 @@
       "link": "https://careers.halliburton.com/job/hassi-messaoud/tech-prof-cementing/543/100382062752",
       "location": "Hassi Messaoud, Ouargla Province , Algeria",
       "department": "Engineering/Science/Technology|Operations",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "7ab6a73a86bd2ad218d8309fcbf2ee35",
-      "title": "TU13-ESG-Technical Prof",
-      "link": "https://careers.halliburton.com/job/khobar/tu13-esg-technical-prof/543/103337198432",
-      "location": "31952, Al Khobar, Saudi Arabia , Saudi Arabia",
-      "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",
       "state": "open"

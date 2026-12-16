@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://next.invozone.com/jobs",
-  "fetchedAt": "2026-12-15T04:06:52.431917+00:00",
+  "fetchedAt": "2026-12-16T03:12:08.208643+00:00",
   "state": "open",
   "jobs": [
     {
@@ -11,6 +11,17 @@
       "department": "",
       "jobType": "",
       "postedAt": "",
+      "closingDate": "",
+      "state": "open"
+    },
+    {
+      "id": "282a65223db578f2fd64a8fbea84e161",
+      "title": "Technical CV Writer",
+      "link": "https://next.invozone.com/jobs",
+      "location": "",
+      "department": "BD Fast Sales - IZ",
+      "jobType": "",
+      "postedAt": "17 hours ago",
       "closingDate": "",
       "state": "open"
     },

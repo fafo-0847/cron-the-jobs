@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/careem/departments",
-  "fetchedAt": "2026-12-15T04:02:21.518137+00:00",
+  "fetchedAt": "2026-12-16T03:08:29.503095+00:00",
   "state": "open",
   "jobs": [
     {
@@ -55,15 +55,6 @@
       "location": "Karachi, Pakistan; Lahore, Pakistan",
       "department": "Satellite Engineering",
       "postedAt": "2026-11-11T00:19:36-05:00",
-      "state": "open"
-    },
-    {
-      "id": "6c34b0d7bb35a8f92a120987b3880b01",
-      "title": "Account Manager II - Shops",
-      "link": "https://boards.greenhouse.io/careem/jobs/8899591002?gh_jid=8899591002",
-      "location": "Dubai, United Arab Emirates",
-      "department": "Shops - UAE",
-      "postedAt": "2026-11-23T02:42:34-05:00",
       "state": "open"
     },
     {

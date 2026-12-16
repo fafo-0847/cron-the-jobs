@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://savvital.breezy.hr",
-  "fetchedAt": "2026-12-15T04:09:47.627876+00:00",
+  "fetchedAt": "2026-12-16T03:14:31.246331+00:00",
   "state": "open",
   "jobs": [
     {
@@ -23,28 +23,6 @@
       "jobType": "Full-Time",
       "remoteType": "Fully remote, no location restrictions",
       "postedAt": "2026-12-10T22:22:25.231Z",
-      "state": "open"
-    },
-    {
-      "id": "86369b5c316ee37afea10eac6351269b",
-      "title": "Business Development Executive",
-      "link": "https://savvital.breezy.hr/p/8b25c855b87f-business-development-executive",
-      "location": "Pakistan",
-      "department": "Pakistan",
-      "jobType": "Full-Time",
-      "remoteType": "",
-      "postedAt": "2026-10-21T20:18:51.718Z",
-      "state": "open"
-    },
-    {
-      "id": "4876aa801c5b667eddd05fa0d9cf5175",
-      "title": "Commercial Lines Associate",
-      "link": "https://savvital.breezy.hr/p/c2c4939e5e02-commercial-lines-associate",
-      "location": "Pakistan",
-      "department": "Pakistan",
-      "jobType": "Full-Time",
-      "remoteType": "Fully remote, no location restrictions",
-      "postedAt": "2026-12-02T22:43:32.074Z",
       "state": "open"
     },
     {
@@ -89,6 +67,17 @@
       "jobType": "Full-Time",
       "remoteType": "Fully remote, no location restrictions",
       "postedAt": "2026-12-07T15:21:43.769Z",
+      "state": "open"
+    },
+    {
+      "id": "d21ba16bbc319eecc98895341327feb8",
+      "title": "Performance Trainer",
+      "link": "https://savvital.breezy.hr/p/e91642f3adcf-performance-trainer",
+      "location": "Pakistan",
+      "department": "Pakistan",
+      "jobType": "Full-Time",
+      "remoteType": "",
+      "postedAt": "2026-12-15T11:31:17.036Z",
       "state": "open"
     },
     {

@@ -1,8 +1,52 @@
 {
   "sourceUrl": "https://uworx.webhr.co/hr/careers/",
-  "fetchedAt": "2026-12-15T04:12:56.257305+00:00",
+  "fetchedAt": "2026-12-16T03:17:46.943911+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "cf81121543f08d762c89add012cdd707",
+      "title": "Business Analyst",
+      "link": "https://uworx.webhr.co/hr/careers/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "closingDate": "",
+      "state": "open"
+    },
+    {
+      "id": "7ba003989ec6b81ae906b8ffae51f67f",
+      "title": "Senior Quality Assurance Engineer",
+      "link": "https://uworx.webhr.co/hr/careers/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "closingDate": "",
+      "state": "open"
+    },
+    {
+      "id": "a3dd7c048363f13394da3d6913e0e0f2",
+      "title": "Senior Software Engineer",
+      "link": "https://uworx.webhr.co/hr/careers/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "closingDate": "",
+      "state": "open"
+    },
+    {
+      "id": "9c71e5e14a3b721fbcc1409be60a4e8a",
+      "title": "Software Devleopment Engineer In Test",
+      "link": "https://uworx.webhr.co/hr/careers/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "closingDate": "",
+      "state": "open"
+    },
     {
       "id": "96319fa101211551168f411769a6b578",
       "title": "Trainee/Junior Scrum Master",

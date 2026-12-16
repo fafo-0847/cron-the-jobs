@@ -1,8 +1,19 @@
 {
   "sourceUrl": "https://www.togetherwork.com/jobs/togetherwork/",
-  "fetchedAt": "2026-12-15T04:12:44.070588+00:00",
+  "fetchedAt": "2026-12-16T03:17:31.344653+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "c0d972185659d42d0c5323f820404670",
+      "title": "Vice President, Architecture & AI Enablement",
+      "link": "https://www.togetherwork.com/jobs/togetherwork/vice-president-architecture-ai-enablement/",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "description": "PRINCIPAL ARCHITECT, AI & DEVELOPER PRODUCTIVITY Location: Austin, TX (Hybrid, 2-3 days/week onsite). Candidates must be authorized to work in the United States for the duration of employment without requiring current or future employer sponsorship of any kind. About Us TogetherWork is a $250M recurring revenue SaaS business with over 33 software applications serving 12+ […]",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "22a6d1aba95183beb2a43340817f400b",
       "title": "Customer Support Representative",

@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-15T04:09:26.024733+00:00",
+  "fetchedAt": "2026-12-16T03:14:09.170155+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "b618d65e2644a119179622503315ee58",
+      "title": "Associate Vice President - Senior SAS Viya & Decisioning Specialist",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1051",
+      "location": "United Arab Emirates",
+      "department": "",
+      "jobType": "",
+      "postedAt": "2026-12-15",
+      "state": "open"
+    },
     {
       "id": "e3ff1787092f37c9ad627380f31e8a2a",
       "title": "Associate Vice President - Experience Design",

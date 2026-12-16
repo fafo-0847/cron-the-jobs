@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://addo-ai.hirestream.io/api/v1/jobs/published-jobs/?timezone=Asia%2FKarachi&offset=0&limit=20&order=featured",
-  "fetchedAt": "2026-12-15T04:00:24.777752+00:00",
+  "fetchedAt": "2026-12-16T03:07:27.990339+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "6ecd2aaadd10ccff76432f41130e771b",
+      "title": "Data Scientist",
+      "link": "https://addo-ai.hirestream.io/jobs/8cd45b54-be6e-47c1-90c5-d8218339c45a",
+      "location": "Pakistan, Karachi",
+      "department": "Data Sciences",
+      "jobType": "On-site",
+      "postedAt": "2026-12-15T10:22:21.033191Z",
+      "state": "open"
+    },
     {
       "id": "537a7b2f225f5026dd95746e23284885",
       "title": "Senior Technical Project Manager (Karachi and Islamabad)",
@@ -31,16 +41,6 @@
       "department": "Tech. Sales",
       "jobType": "On-site",
       "postedAt": "2026-12-01T13:09:38.646153Z",
-      "state": "open"
-    },
-    {
-      "id": "6ecd2aaadd10ccff76432f41130e771b",
-      "title": "Data Scientist",
-      "link": "https://addo-ai.hirestream.io/jobs/8cd45b54-be6e-47c1-90c5-d8218339c45a",
-      "location": "Pakistan, Karachi",
-      "department": "Data Sciences",
-      "jobType": "On-site",
-      "postedAt": "2026-08-10T09:23:24.673322Z",
       "state": "open"
     },
     {
