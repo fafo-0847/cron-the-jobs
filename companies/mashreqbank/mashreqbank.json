@@ -1,8 +1,38 @@
 {
   "sourceUrl": "https://hcld.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,locationId=300000000300311,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-16T03:12:22.459006+00:00",
+  "fetchedAt": "2026-12-16T18:24:26.243843+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "3474f46c8908b8a02b5ddbb33dc2a485",
+      "title": "Senior Manager, Capital Management",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7132",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-16",
+      "state": "open"
+    },
+    {
+      "id": "29ce1f87edafb47de74e4cb621998332",
+      "title": "Lead Technology - Digital Monitoring, Infra Ops.MGN Pak - TECH - Command Center Monitoring.MIT-MGNPAK",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7456",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Fulltime office (FTO)",
+      "postedAt": "2026-12-16",
+      "state": "open"
+    },
+    {
+      "id": "72a946bc4a1be1dca10b9b49d7124d9f",
+      "title": "Team Leader - Payment Operations.MGN Pak - Cash Management.Operations Group-PAKCOE",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7563",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-16",
+      "state": "open"
+    },
     {
       "id": "221e879e0478a9639b3ce0896fe89d3a",
       "title": "Manager - Customer Lifecycle, Neo Biz- MBPK Ltd",

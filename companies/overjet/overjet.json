@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.overjet.com/careers",
-  "fetchedAt": "2026-12-16T03:13:36.261454+00:00",
+  "fetchedAt": "2026-12-16T18:25:20.163112+00:00",
   "state": "open",
   "jobs": [
     {
@@ -54,8 +54,8 @@
       "state": "open"
     },
     {
-      "id": "8a7a5d76f5e1588bf7353b299394320f",
-      "title": "Account Executive, Key Accounts",
+      "id": "1855a3c1d76ac17586545c96a9e88b17",
+      "title": "Account Executive, Mid Market Accounts",
       "link": "https://jobs.ashbyhq.com/Overjet/fc6d7226-0912-4ec1-9d4a-f7aa6a50c820",
       "location": "Salt Lake City, UT",
       "department": "Sales & Marketing",
@@ -361,6 +361,16 @@
       "department": "Sales & Marketing",
       "jobType": "FullTime",
       "postedAt": "2026-12-15T17:34:08.009+00:00",
+      "state": "open"
+    },
+    {
+      "id": "7b023de5599a33a7651ce9d532342b29",
+      "title": "Director of Enterprise Sales",
+      "link": "https://jobs.ashbyhq.com/Overjet/34526ca3-14b1-4c84-8f13-96f3c960b692",
+      "location": "United States, Remote",
+      "department": "Sales & Marketing",
+      "jobType": "FullTime",
+      "postedAt": "2026-12-16T15:44:46.900+00:00",
       "state": "open"
     }
   ]

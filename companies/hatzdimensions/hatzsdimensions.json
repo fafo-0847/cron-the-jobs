@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://www.hatzsdimensions.com/resources/career",
-  "fetchedAt": "2026-12-16T03:10:34.160356+00:00",
+  "fetchedAt": "2026-12-16T18:22:40.506128+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "20e461ead9ff229a6e4626a8e0c86207",
+      "title": "Forward Deployed Interns",
+      "link": "",
+      "location": "Lahore",
+      "department": "Engineering",
+      "jobType": "Full Time",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "cf9e003772e7555d28c5b9f28f5a358f",
       "title": "AI Engineer",

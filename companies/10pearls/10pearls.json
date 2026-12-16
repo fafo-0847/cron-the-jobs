@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs?apikey=jB0b57gnKdU9rqBWvqQpxzITAPrHUFaz",
-  "fetchedAt": "2026-12-16T03:07:21.714304+00:00",
+  "fetchedAt": "2026-12-16T18:19:11.763408+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "c902d49a5928b5185e230373424e3b54",
+      "title": "Principal Platform Consultant - Salesforce Security- Evening",
+      "link": "https://10pearls.resumatorsite.com/apply/ELH8CBifEL/job_20261216051325_ERDQ5CJFS0CVFWCI",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-16",
+      "state": "open"
+    },
     {
       "id": "ccbedeb1401ac5562165ee42b3e14b91",
       "title": "Senior Solution Architect",
@@ -991,16 +1001,6 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2025-10-03",
-      "state": "open"
-    },
-    {
-      "id": "908db7a2ae7f57f09548537debc12f07",
-      "title": "Senior Data Analyst",
-      "link": "https://10pearls.resumatorsite.com/apply/1iZ9dFj3TD/job_20250930072635_OO9ODZEMUC19FPZM",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-09-30",
       "state": "open"
     }
   ]

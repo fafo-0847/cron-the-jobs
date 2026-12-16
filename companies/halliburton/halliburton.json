@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://careers.halliburton.com/category/engineering-science-technology-jobs/543/8646032/1",
-  "fetchedAt": "2026-12-16T03:10:26.486463+00:00",
+  "fetchedAt": "2026-12-16T18:22:39.472311+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "9b9f8f6aa74c1a5c6097cf9e4c7a3ab0",
+      "title": "Senior Well Engineer",
+      "link": "https://careers.halliburton.com/job/khobar/senior-well-engineer/543/104679484848",
+      "location": "31952, Al Khobar, Saudi Arabia , Saudi Arabia",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "6d7ec3b470e4c17d3b0798568752b347",
+      "title": "Senior Product Manager - Unified Ensemble Modeling, Reservoir Center of Excellence (RCoE)",
+      "link": "https://careers.halliburton.com/job/oslo/senior-product-manager-unified-ensemble-modeling-reservoir-center-of-excellence-rcoe/543/104673231248",
+      "location": "Oslo, Oslo County , Norway",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "f94d5c3171d45346e06dd94196d8826c",
       "title": "Senior Reliability Engineer",
@@ -688,36 +708,6 @@
       "title": "US Houston: Advisor - Global Technical Services, Senior",
       "link": "https://careers.halliburton.com/job/houston/us-houston-advisor-global-technical-services-senior/543/101396995360",
       "location": "Houston, TX , United States",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "885edd554c238449f3fa01ff7c580a13",
-      "title": "Field Prof-/LWD, I",
-      "link": "https://careers.halliburton.com/job/tianjin/field-prof-lwd-i/543/100705896112",
-      "location": "Tianjin, Tianjin Municipality , China",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "024c759f73aba96c4aceb223c1ccbd8b",
-      "title": "Field Prof-/LWD, I",
-      "link": "https://careers.halliburton.com/job/tianjin/field-prof-lwd-i/543/100705896080",
-      "location": "Tianjin, Tianjin Municipality , China",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "721261fb6be7328ab3afa3915c1c792a",
-      "title": "Field Prof-/LWD, I",
-      "link": "https://careers.halliburton.com/job/tianjin/field-prof-lwd-i/543/100705896048",
-      "location": "Tianjin, Tianjin Municipality , China",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",

@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://hiring.purelogics.com/careers",
-  "fetchedAt": "2026-12-16T03:14:05.567273+00:00",
+  "fetchedAt": "2026-12-16T18:25:46.955140+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "e545741e4afd4066c1a112aa680693b9",
+      "title": "Sr. Account Executive (Sales)",
+      "link": "https://hiring.purelogics.com/careers/job/2297",
+      "location": "Lahore",
+      "department": "Account Executive",
+      "jobType": "Full Time, Onsite",
+      "postedAt": "2026-12-16T12:30:36.251788",
+      "state": "open"
+    },
+    {
+      "id": "7af64f600f3518f9839e9e26bdf87b22",
+      "title": "Business Development Executive (Upwork)",
+      "link": "https://hiring.purelogics.com/careers/job/2296",
+      "location": "Lahore",
+      "department": "Fast Sales",
+      "jobType": "Full Time, Onsite",
+      "postedAt": "2026-12-16T12:00:35.161233",
+      "state": "open"
+    },
     {
       "id": "c55f3bd05f75e66826a4f7038e258894",
       "title": "Cold Calling Executive",

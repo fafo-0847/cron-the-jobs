@@ -1,8 +1,20 @@
 {
   "sourceUrl": "https://telerelation.com/careers",
-  "fetchedAt": "2026-12-16T03:16:27.654906+00:00",
+  "fetchedAt": "2026-12-16T18:28:00.608365+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "be5eb12770d176625bfc24fd40dbde3d",
+      "title": "Civil Intern",
+      "link": "https://telerelation.com/careers?job=civil-intern-55",
+      "location": "NSTP/NUST - Islamabad",
+      "department": "CIVIL ENGINEERING",
+      "jobType": "Internship",
+      "postedAt": "",
+      "state": "open",
+      "experience": "0-1",
+      "workMode": "Onsite"
+    },
     {
       "id": "d435c549cd9715f77bbc5d1ea7063ffc",
       "title": "Sales & Marketing Analyst",

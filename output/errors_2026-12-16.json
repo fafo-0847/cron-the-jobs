@@ -9,7 +9,20 @@
     ],
     "oldJobCount": 12,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:07:44.241005+00:00"
+    "failedAt": "2026-12-16T18:19:30.270214+00:00"
+  },
+  {
+    "company": "avanza",
+    "type": "zero_jobs",
+    "reason": "Timed out waiting for job listings (page layout may have changed)",
+    "error": "No jobs found or timeout waiting for job listings.",
+    "details": [
+      "No jobs found or timeout waiting for job listings.",
+      "Suspicious zero-job scrape, keeping old snapshot. Old=8 New=0"
+    ],
+    "oldJobCount": 8,
+    "newJobCount": 0,
+    "failedAt": "2026-12-16T18:20:02.899984+00:00"
   },
   {
     "company": "barq",
@@ -21,19 +34,7 @@
     ],
     "oldJobCount": 3,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:07:52.533670+00:00"
-  },
-  {
-    "company": "briskdev",
-    "type": "zero_jobs",
-    "reason": "Timed out waiting for job listings (page layout may have changed)",
-    "error": "briskdev: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
-    "details": [
-      "briskdev: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
-    ],
-    "oldJobCount": 4,
-    "newJobCount": 0,
-    "failedAt": "2026-12-16T03:08:20.734181+00:00"
+    "failedAt": "2026-12-16T18:20:06.535366+00:00"
   },
   {
     "company": "cinnova",
@@ -46,31 +47,19 @@
     ],
     "oldJobCount": 11,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:08:50.903403+00:00"
+    "failedAt": "2026-12-16T18:20:44.336212+00:00"
   },
   {
-    "company": "codeninja",
+    "company": "curemd",
     "type": "zero_jobs",
     "reason": "Timed out waiting for job listings (page layout may have changed)",
-    "error": "Failed to fetch CodeNinja jobs: Locator.inner_text: Timeout 30000ms exceeded.",
+    "error": "Failed to fetch CureMD jobs: Page.goto: Timeout 60000ms exceeded.",
     "details": [
-      "Failed to fetch CodeNinja jobs: Locator.inner_text: Timeout 30000ms exceeded."
+      "Failed to fetch CureMD jobs: Page.goto: Timeout 60000ms exceeded."
     ],
-    "oldJobCount": 6,
+    "oldJobCount": 20,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:09:36.823189+00:00"
-  },
-  {
-    "company": "devsinc",
-    "type": "zero_jobs",
-    "reason": "Response was not valid JSON",
-    "error": "devsinc: fetchState failed: Expecting value: line 1 column 1 (char 0)",
-    "details": [
-      "devsinc: fetchState failed: Expecting value: line 1 column 1 (char 0)"
-    ],
-    "oldJobCount": 36,
-    "newJobCount": 0,
-    "failedAt": "2026-12-16T03:09:54.538166+00:00"
+    "failedAt": "2026-12-16T18:22:04.317722+00:00"
   },
   {
     "company": "hivebuy",
@@ -82,7 +71,7 @@
     ],
     "oldJobCount": 0,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:10:35.572836+00:00"
+    "failedAt": "2026-12-16T18:22:42.106539+00:00"
   },
   {
     "company": "i2c",
@@ -95,7 +84,7 @@
     ],
     "oldJobCount": 5,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:11:06.032439+00:00"
+    "failedAt": "2026-12-16T18:23:12.697330+00:00"
   },
   {
     "company": "ibtidah",
@@ -107,7 +96,7 @@
     ],
     "oldJobCount": 2,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:11:36.375984+00:00"
+    "failedAt": "2026-12-16T18:23:43.042372+00:00"
   },
   {
     "company": "infotech",
@@ -119,7 +108,7 @@
     ],
     "oldJobCount": 5,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:11:57.647795+00:00"
+    "failedAt": "2026-12-16T18:24:04.148915+00:00"
   },
   {
     "company": "ml1",
@@ -131,20 +120,7 @@
     ],
     "oldJobCount": 6,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:12:58.556558+00:00"
-  },
-  {
-    "company": "outsourceleap",
-    "type": "zero_jobs",
-    "reason": "HTTP 404 Not Found (page or endpoint moved)",
-    "error": "outsourceleap: .job-card h4 not found. Title: One moment, please.... Preview: <!DOCTYPE html><html lang=\"en\"><head>",
-    "details": [
-      "outsourceleap: .job-card h4 not found. Title: One moment, please.... Preview: <!DOCTYPE html><html lang=\"en\"><head>",
-      "outsourceleap: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
-    ],
-    "oldJobCount": 4,
-    "newJobCount": 0,
-    "failedAt": "2026-12-16T03:13:36.095571+00:00"
+    "failedAt": "2026-12-16T18:25:02.323245+00:00"
   },
   {
     "company": "persivia",
@@ -156,7 +132,19 @@
     ],
     "oldJobCount": 4,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:13:38.448285+00:00"
+    "failedAt": "2026-12-16T18:25:21.332236+00:00"
+  },
+  {
+    "company": "phaedra",
+    "type": "zero_jobs",
+    "reason": "HTTP 403 Forbidden (blocked)",
+    "error": "phaedrasolutions: fetchState failed: 403, message='Forbidden', url='https://www.phaedrasolutions.com/company/careers'",
+    "details": [
+      "phaedrasolutions: fetchState failed: 403, message='Forbidden', url='https://www.phaedrasolutions.com/company/careers'"
+    ],
+    "oldJobCount": 10,
+    "newJobCount": 0,
+    "failedAt": "2026-12-16T18:25:21.371185+00:00"
   },
   {
     "company": "powersoft19",
@@ -168,7 +156,7 @@
     ],
     "oldJobCount": 4,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:14:01.722894+00:00"
+    "failedAt": "2026-12-16T18:25:44.392234+00:00"
   },
   {
     "company": "qbatch",
@@ -180,19 +168,7 @@
     ],
     "oldJobCount": 5,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:14:05.953234+00:00"
-  },
-  {
-    "company": "swius",
-    "type": "zero_jobs",
-    "reason": "Timed out waiting for job listings (page layout may have changed)",
-    "error": "swius: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded.",
-    "details": [
-      "swius: fetchState failed: Page.wait_for_selector: Timeout 20000ms exceeded."
-    ],
-    "oldJobCount": 30,
-    "newJobCount": 0,
-    "failedAt": "2026-12-16T03:15:37.829365+00:00"
+    "failedAt": "2026-12-16T18:25:47.333512+00:00"
   },
   {
     "company": "tajir",
@@ -205,7 +181,7 @@
     ],
     "oldJobCount": 1,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:16:14.124756+00:00"
+    "failedAt": "2026-12-16T18:27:48.847569+00:00"
   },
   {
     "company": "thingtrax",
@@ -217,7 +193,7 @@
     ],
     "oldJobCount": 5,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:16:59.528744+00:00"
+    "failedAt": "2026-12-16T18:28:30.290397+00:00"
   },
   {
     "company": "tkxel",
@@ -230,7 +206,7 @@
     ],
     "oldJobCount": 35,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:17:30.266041+00:00"
+    "failedAt": "2026-12-16T18:29:00.912890+00:00"
   },
   {
     "company": "tps",
@@ -242,19 +218,7 @@
     ],
     "oldJobCount": 17,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:17:31.771461+00:00"
-  },
-  {
-    "company": "volga",
-    "type": "zero_jobs",
-    "reason": "Response was not valid JSON",
-    "error": "volga: fetchState failed: Expecting value: line 1 column 1 (char 0)",
-    "details": [
-      "volga: fetchState failed: Expecting value: line 1 column 1 (char 0)"
-    ],
-    "oldJobCount": 286,
-    "newJobCount": 0,
-    "failedAt": "2026-12-16T03:17:56.485017+00:00"
+    "failedAt": "2026-12-16T18:29:01.920492+00:00"
   },
   {
     "company": "xgrid",
@@ -266,7 +230,7 @@
     ],
     "oldJobCount": 7,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:18:05.753418+00:00"
+    "failedAt": "2026-12-16T18:29:29.533502+00:00"
   },
   {
     "company": "zaptatech",
@@ -278,6 +242,6 @@
     ],
     "oldJobCount": 4,
     "newJobCount": 0,
-    "failedAt": "2026-12-16T03:18:39.002288+00:00"
+    "failedAt": "2026-12-16T18:30:04.390819+00:00"
   }
 ]

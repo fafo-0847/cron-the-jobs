@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://arbisoft.hirestream.io/api/v1/jobs/published-jobs/?timezone=Asia%2FKarachi&offset=0&limit=20&order=featured",
-  "fetchedAt": "2026-12-16T03:07:37.624241+00:00",
+  "fetchedAt": "2026-12-16T18:19:25.110453+00:00",
   "state": "open",
   "jobs": [
     {
@@ -9,7 +9,7 @@
       "link": "https://arbisoft.hirestream.io/jobs/2a99a09e-fd25-4da7-b4d6-16603b7f0884",
       "location": "Westwood Office, Lahore",
       "department": "Product Management",
-      "postedAt": "2026-12-02T07:29:22.078754Z",
+      "postedAt": "2026-12-16T10:57:28.809096Z",
       "state": "open"
     },
     {

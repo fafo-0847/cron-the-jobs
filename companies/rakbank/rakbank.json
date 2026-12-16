@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-16T03:14:09.170155+00:00",
+  "fetchedAt": "2026-12-16T18:25:50.058132+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "36a7d04fb0667f7ccf3d49e176adb1d0",
+      "title": "Vice President & Partnership Lead, Fintech",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1018",
+      "location": "DCO Corp.Office- 9th  FLOOR",
+      "department": "",
+      "jobType": "Hybrid",
+      "postedAt": "2026-12-16",
+      "state": "open"
+    },
+    {
+      "id": "507836a59b330ace077ec255b5c1432f",
+      "title": "Principal Data Scientist",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1062",
+      "location": "RAKBANK Corporate Office Dubai",
+      "department": "",
+      "jobType": "Hybrid",
+      "postedAt": "2026-12-16",
+      "state": "open"
+    },
     {
       "id": "b618d65e2644a119179622503315ee58",
       "title": "Associate Vice President - Senior SAS Viya & Decisioning Specialist",

@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://www.solitontechnologies.com/backend/api/getJobs",
-  "fetchedAt": "2026-12-16T03:15:07.503151+00:00",
+  "fetchedAt": "2026-12-16T18:26:58.609548+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "ecf38c3dc5926318d13655da1c4754e9",
+      "title": "Data Scientist - Data Quality & Healthcare Analytics",
+      "link": "https://www.solitontechnologies.com/careers/147",
+      "location": "On-Site",
+      "department": "",
+      "jobType": "1",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "98a26eb020cbca091f3a400d6b233ead",
       "title": "Junior Software Engineer",

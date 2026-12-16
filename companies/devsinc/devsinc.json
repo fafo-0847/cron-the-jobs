@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-15T04:04:44.043359+00:00",
+  "fetchedAt": "2026-12-16T18:22:07.808903+00:00",
   "state": "open",
   "jobs": [
     {
@@ -50,19 +50,6 @@
       "department": "Cluster Head",
       "jobType": "Full-time",
       "postedAt": "2026-12-02",
-      "state": "open",
-      "experience": "Associate",
-      "education": "",
-      "isRemote": false
-    },
-    {
-      "id": "7b8f6b4f022396f9a8e49a491e2f33b1",
-      "title": "Associate Software Engineer - Open Stack",
-      "link": "https://apply.workable.com/j/99FA01AD28",
-      "location": "Lahore, Pakistan",
-      "department": "Muneeb Sheikh - Ahmed Wasim",
-      "jobType": "Full-time",
-      "postedAt": "2026-12-14",
       "state": "open",
       "experience": "Associate",
       "education": "",

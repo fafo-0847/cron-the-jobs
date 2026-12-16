@@ -1,39 +1,17 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/moniepoint/jobs?content=true",
-  "fetchedAt": "2026-12-16T03:12:58.651046+00:00",
+  "fetchedAt": "2026-12-16T18:25:02.381899+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "baec81e1b771dc7b4435ca92e0365dfe",
-      "title": "Admin Control Officer",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5078171101",
-      "location": "South South, Nigeria",
-      "department": "People Operations",
-      "jobType": "",
-      "requisitionId": "1652",
-      "postedAt": "2026-12-15T14:39:22-05:00",
-      "state": "open"
-    },
-    {
-      "id": "386ca77f1a82a390a80612e6458b637a",
-      "title": "Admin Control Officer",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5078168101",
-      "location": "North West, Nigeria",
-      "department": "People Operations",
-      "jobType": "",
-      "requisitionId": "1652",
-      "postedAt": "2026-12-15T14:39:12-05:00",
-      "state": "open"
-    },
-    {
-      "id": "ee6819c6ecee643f9b311c20cb23f6a1",
-      "title": "Admin Control Officer",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5078170101",
+      "id": "e137b3c1def772b6ffdc458dd6b416f1",
+      "title": "Administration Control Officer",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5078167101",
       "location": "Lagos, Nigeria",
-      "department": "People Operations",
+      "department": "Real Estate & Administration",
       "jobType": "",
       "requisitionId": "1652",
-      "postedAt": "2026-12-15T14:39:06-05:00",
+      "postedAt": "2026-12-16T06:25:42-05:00",
       "state": "open"
     },
     {
@@ -59,36 +37,14 @@
       "state": "open"
     },
     {
-      "id": "3cc627e6a28ba24c7dd6931e2ef59049",
-      "title": "Administrative Officer (Ikotun, Lagos)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5057992101",
-      "location": "Lagos, Nigeria",
+      "id": "dea19a40f81d0f62a7499fa57bd78cd3",
+      "title": "Administrative Officer (Port harcourt)",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5080764101",
+      "location": "Rivers, Nigeria",
       "department": "Administrative Support",
       "jobType": "",
       "requisitionId": "1574",
-      "postedAt": "2026-12-03T06:12:12-05:00",
-      "state": "open"
-    },
-    {
-      "id": "c831f596f188ab5ced819b3587b296a5",
-      "title": "Analytics Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
-      "location": "Remote, Spain",
-      "department": "Marketing & Sales",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-07-30T09:06:28-04:00",
-      "state": "open"
-    },
-    {
-      "id": "7bb3eade24a18f6a29aa825536c5b775",
-      "title": "Analytics Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936062101",
-      "location": "London, United Kingdom",
-      "department": "Marketing & Sales",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-07-23T04:55:33-04:00",
+      "postedAt": "2026-12-16T06:24:15-05:00",
       "state": "open"
     },
     {
@@ -103,6 +59,17 @@
       "state": "open"
     },
     {
+      "id": "7bb3eade24a18f6a29aa825536c5b775",
+      "title": "Analytics Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936062101",
+      "location": "London, United Kingdom",
+      "department": "Marketing & Sales",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-07-23T04:55:33-04:00",
+      "state": "open"
+    },
+    {
       "id": "9f70d25f3fb5afce1072a5d17b64a546",
       "title": "Analytics Manager",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4976360101",
@@ -111,6 +78,17 @@
       "jobType": "",
       "requisitionId": null,
       "postedAt": "2026-09-15T04:43:27-04:00",
+      "state": "open"
+    },
+    {
+      "id": "c831f596f188ab5ced819b3587b296a5",
+      "title": "Analytics Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
+      "location": "Remote, Spain",
+      "department": "Marketing & Sales",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-07-30T09:06:28-04:00",
       "state": "open"
     },
     {
@@ -199,6 +177,17 @@
       "jobType": "",
       "requisitionId": "639",
       "postedAt": "2023-05-15T09:37:35-04:00",
+      "state": "open"
+    },
+    {
+      "id": "fadcddccb4ee4110c0066ae5d06037ed",
+      "title": "Business Relationship Manager (Edo)",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4087514101",
+      "location": "Edo, Nigeria",
+      "department": "Enterprise Sales",
+      "jobType": "",
+      "requisitionId": "414",
+      "postedAt": "2022-10-10T09:02:05-04:00",
       "state": "open"
     },
     {
@@ -323,17 +312,6 @@
       "state": "open"
     },
     {
-      "id": "09022d06686c6468555a188e0d694bd6",
-      "title": "Hardware Engineer",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4883663101",
-      "location": "Lagos, Nigeria",
-      "department": "Advanced Technical Operations",
-      "jobType": "",
-      "requisitionId": "768",
-      "postedAt": "2026-06-04T08:28:51-04:00",
-      "state": "open"
-    },
-    {
       "id": "55d34ca8616cb18d6abad8bfd2eddf4c",
       "title": "Head, IT Audit",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5011025101",
@@ -455,6 +433,17 @@
       "state": "open"
     },
     {
+      "id": "30dc1ea794dba19ebf173916ce259101",
+      "title": "Performance Marketing Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4244613101",
+      "location": "Remote, Spain",
+      "department": "Digital Marketing",
+      "jobType": "",
+      "requisitionId": "820",
+      "postedAt": "2023-11-09T07:20:28-05:00",
+      "state": "open"
+    },
+    {
       "id": "62bb51c14e869cff235b3a5c175065d1",
       "title": "Performance Marketing Manager",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5028342101",
@@ -477,17 +466,6 @@
       "state": "open"
     },
     {
-      "id": "30dc1ea794dba19ebf173916ce259101",
-      "title": "Performance Marketing Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4244613101",
-      "location": "Remote, Spain",
-      "department": "Digital Marketing",
-      "jobType": "",
-      "requisitionId": "820",
-      "postedAt": "2023-11-09T07:20:28-05:00",
-      "state": "open"
-    },
-    {
       "id": "dd13fdd8117e7bc8b88a76c57e8515a4",
       "title": "POS Repair Technician (Lagos)",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4634345101",
@@ -507,6 +485,17 @@
       "jobType": "",
       "requisitionId": "158",
       "postedAt": "2021-11-26T02:32:36-05:00",
+      "state": "open"
+    },
+    {
+      "id": "191478db9e8ecc83aabe9c42cda08853",
+      "title": "Product Auditor",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5081130101",
+      "location": "Remote, Nigeria",
+      "department": "",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-12-16T11:11:18-05:00",
       "state": "open"
     },
     {
@@ -631,6 +620,17 @@
       "state": "open"
     },
     {
+      "id": "046e30e17f8cc66c7e37c5adfcd9f4df",
+      "title": "Senior Business Analyst",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4944062101",
+      "location": "Remote, Spain",
+      "department": "",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-08-04T03:31:18-04:00",
+      "state": "open"
+    },
+    {
       "id": "7f3586b9386836e8a935a6997c2d2899",
       "title": "Senior Business Analyst",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936515101",
@@ -650,17 +650,6 @@
       "jobType": "",
       "requisitionId": null,
       "postedAt": "2026-06-30T06:57:02-04:00",
-      "state": "open"
-    },
-    {
-      "id": "046e30e17f8cc66c7e37c5adfcd9f4df",
-      "title": "Senior Business Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4944062101",
-      "location": "Remote, Spain",
-      "department": "",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-08-04T03:31:18-04:00",
       "state": "open"
     },
     {
@@ -686,17 +675,6 @@
       "state": "open"
     },
     {
-      "id": "d7fe521715e00886707b98b7103626f4",
-      "title": "Senior Data Analyst - Fraud",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
-      "location": "Remote, Poland",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1529",
-      "postedAt": "2026-08-03T06:09:45-04:00",
-      "state": "open"
-    },
-    {
       "id": "863495a1e1bfae9365bd98b86ce567a2",
       "title": "Senior Data Analyst - Fraud",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943297101",
@@ -716,6 +694,17 @@
       "jobType": "",
       "requisitionId": "1529",
       "postedAt": "2026-06-30T11:25:00-04:00",
+      "state": "open"
+    },
+    {
+      "id": "d7fe521715e00886707b98b7103626f4",
+      "title": "Senior Data Analyst - Fraud",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
+      "location": "Remote, Poland",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1529",
+      "postedAt": "2026-08-03T06:09:45-04:00",
       "state": "open"
     },
     {
@@ -782,17 +771,6 @@
       "jobType": "",
       "requisitionId": null,
       "postedAt": "2026-11-17T03:45:09-05:00",
-      "state": "open"
-    },
-    {
-      "id": "5d5c989fd9866bc4ef2f04c2fff52713",
-      "title": "Team Lead, System Administrator",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4780532101",
-      "location": "Lagos, Nigeria",
-      "department": "DevOps & Infrastructure",
-      "jobType": "",
-      "requisitionId": "1358",
-      "postedAt": "2026-07-29T12:02:56-04:00",
       "state": "open"
     },
     {

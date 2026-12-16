@@ -1,8 +1,38 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-16T03:14:50.327564+00:00",
+  "fetchedAt": "2026-12-16T18:26:41.944166+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "dfb7d5ebf8887551051f1b10a4e6b86d",
+      "title": "Senior Software Engineer, Test",
+      "link": "https://careers.veeam.com/job/islamabad/senior-software-engineer-test/22681/97457987984",
+      "location": "Islamabad, Islamabad",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "a93cebedf56fad1153cec039400cd48f",
+      "title": "Senior Forward Deployed Engineer",
+      "link": "https://careers.veeam.com/job/san-jose/senior-forward-deployed-engineer/22681/100820734912",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "334c444eadae306b724c6ebdbedc5bbb",
+      "title": "Forward Deployed Engineer",
+      "link": "https://careers.veeam.com/job/san-jose/forward-deployed-engineer/22681/100820733376",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "ddefb15499783be4cee4a8a7eff4f864",
       "title": "Senior Cloud Security Engineer",
@@ -284,16 +314,6 @@
       "state": "open"
     },
     {
-      "id": "a93cebedf56fad1153cec039400cd48f",
-      "title": "Senior Forward Deployed Engineer",
-      "link": "https://careers.veeam.com/job/san-jose/senior-forward-deployed-engineer/22681/100820734912",
-      "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "2a3b6e00add6bb8e61581efdf16b5bbc",
       "title": "Staff Software Engineer, Connectors (DPSM)",
       "link": "https://careers.veeam.com/job/san-jose/staff-software-engineer-connectors-dpsm/22681/103741620144",
@@ -344,30 +364,10 @@
       "state": "open"
     },
     {
-      "id": "8d6fc913ce2a06bb9efb49bf2de9bdc5",
-      "title": "Software Engineer III - Backend",
-      "link": "https://careers.veeam.com/job/hyderabad/software-engineer-iii-backend/22681/97774191152",
-      "location": "Hyderabad, Telangana",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "f2f4ff9cc9659e20774c1ff25f687cfa",
       "title": "Principal Product Manager, Graph & Reporting",
       "link": "https://careers.veeam.com/job/san-jose/principal-product-manager-graph-and-reporting/22681/100188433312",
       "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "19503e4b3a07136cd8bfbd5ee4c19842",
-      "title": "Assoc. SDET",
-      "link": "https://careers.veeam.com/job/karachi/assoc-sdet/22681/103412697280",
-      "location": "Karachi, Sindh",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",
@@ -458,16 +458,6 @@
       "title": "Product Marketing Director, DataAI Privacy",
       "link": "https://careers.veeam.com/job/san-jose/product-marketing-director-dataai-privacy/22681/99393836144",
       "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "dfb7d5ebf8887551051f1b10a4e6b86d",
-      "title": "Senior Software Engineer, Test",
-      "link": "https://careers.veeam.com/job/islamabad/senior-software-engineer-test/22681/97457987984",
-      "location": "Islamabad, Islamabad",
       "department": "Securiti AI",
       "jobType": "",
       "postedAt": "",
@@ -577,16 +567,6 @@
       "id": "f51bca435ee12a0c002fa7d8ef5b8d5f",
       "title": "Policy Engineering Intern- Summer 2027",
       "link": "https://careers.veeam.com/job/san-jose/policy-engineering-intern-summer-2027/22681/100489032992",
-      "location": "San Jose, CA",
-      "department": "Securiti AI",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "334c444eadae306b724c6ebdbedc5bbb",
-      "title": "Forward Deployed Engineer",
-      "link": "https://careers.veeam.com/job/san-jose/forward-deployed-engineer/22681/100820733376",
       "location": "San Jose, CA",
       "department": "Securiti AI",
       "jobType": "",

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-16T03:12:58.761430+00:00",
+  "fetchedAt": "2026-12-16T18:25:02.474328+00:00",
   "state": "open",
   "jobs": [
     {
@@ -31,12 +31,12 @@
       "state": "open"
     },
     {
-      "id": "a55e06d67760ad8ccad0bf6d751f4481",
-      "title": "Technical Support Engineer",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/6903824002",
-      "location": "Hybrid - Islamabad & Lahore",
+      "id": "9218ca43a5005a9d5fe67057412c47b3",
+      "title": "Technical Support Specialist",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/7950379002",
+      "location": "Pakistan - Islamabad; Pakistan - Lahore; Pakistan - Remote",
       "department": "Customer Support (CSP)",
-      "postedAt": "2026-12-03T15:04:28-05:00",
+      "postedAt": "2026-12-16T04:19:13-05:00",
       "state": "open"
     },
     {
@@ -162,7 +162,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8980059002",
       "location": "United States - Remote",
       "department": "Data",
-      "postedAt": "2026-12-15T16:15:47-05:00",
+      "postedAt": "2026-12-16T12:43:18-05:00",
       "state": "open"
     },
     {
@@ -202,12 +202,12 @@
       "state": "open"
     },
     {
-      "id": "63af8b335872891e64fa7ef620cfaa3f",
-      "title": "Sr Manager, Content & Academy",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8943192002",
-      "location": "United States - Remote",
+      "id": "71b4f759fe0c63534e94ac80f89e8b0e",
+      "title": "Customer Education Consultant",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8985374002",
+      "location": "Pakistan - Remote",
       "department": "Enablement",
-      "postedAt": "2026-12-07T17:19:35-05:00",
+      "postedAt": "2026-12-16T12:56:59-05:00",
       "state": "open"
     },
     {
@@ -225,7 +225,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8976019002",
       "location": "India - Remote",
       "department": "Enterprise Systems",
-      "postedAt": "2026-12-14T23:50:40-05:00",
+      "postedAt": "2026-12-16T03:07:36-05:00",
       "state": "open"
     },
     {
@@ -235,15 +235,6 @@
       "location": "United States - Remote",
       "department": "Field Operations",
       "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "18572910f0621c83cb9c59817bf2a615",
-      "title": "Lead Financial Analyst",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8367915002",
-      "location": "Pakistan - Remote; Remote - Islamabad",
-      "department": "Finance",
-      "postedAt": "2026-12-08T07:55:00-05:00",
       "state": "open"
     },
     {
@@ -288,7 +279,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8928319002",
       "location": "Pakistan - Remote",
       "department": "Financial Products G&A",
-      "postedAt": "2026-11-20T13:34:19-05:00",
+      "postedAt": "2026-12-16T05:31:17-05:00",
       "state": "open"
     },
     {
@@ -388,15 +379,6 @@
       "location": "United States - Remote",
       "department": "Hardware Engineering",
       "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "b3f35dbd952622862c0b4d4d940743bf",
-      "title": "Manager, Technical Program Management",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8895563002",
-      "location": "Hybrid - San Francisco, California",
-      "department": "Hardware Engineering",
-      "postedAt": "2026-11-21T00:49:01-05:00",
       "state": "open"
     },
     {
@@ -634,15 +616,6 @@
       "state": "open"
     },
     {
-      "id": "4b56e2a65afe9d39aa00147c3ef076ed",
-      "title": "Creative Director",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8900088002",
-      "location": "United States - San Francisco, California",
-      "department": "Marketing",
-      "postedAt": "2026-12-14T08:51:00-05:00",
-      "state": "open"
-    },
-    {
       "id": "d52f938cd3b64da6f245b59914998c8f",
       "title": "Customer Marketing Specialist (Austin TX - hybrid)",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8909273002",
@@ -756,7 +729,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8978288002",
       "location": "Pakistan - Remote",
       "department": "Post Sale Operations",
-      "postedAt": "2026-12-15T04:16:13-05:00",
+      "postedAt": "2026-12-16T10:16:10-05:00",
       "state": "open"
     },
     {
@@ -1540,15 +1513,6 @@
       "location": "United States - San Francisco, California",
       "department": "Software Engineering",
       "postedAt": "2026-12-04T14:46:37-05:00",
-      "state": "open"
-    },
-    {
-      "id": "f6496f072a84822e448b3eb8fcf29cac",
-      "title": "Material Program Manager",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8893975002",
-      "location": "Taiwan - Taipei",
-      "department": "Supply Chain",
-      "postedAt": "2026-11-19T15:33:39-05:00",
       "state": "open"
     },
     {

@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.bat.com/en/search-jobs/Pakistan/1045/2/1168579/30/70/50/2",
-  "fetchedAt": "2026-12-16T03:07:58.875978+00:00",
+  "fetchedAt": "2026-12-16T18:20:11.928103+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "4e41562ceedcbf4c7287301711026b5f",
+      "title": "Maintenance Officer",
+      "link": "https://careers.bat.com/en/job/akora/maintenance-officer/1045/47816297536",
+      "location": "Akora, Khyber Pakhtunkhwa",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "a65f008a9154e877696b0d3373b5df5b",
       "title": "Maintenance Lead - Filter Rod",
