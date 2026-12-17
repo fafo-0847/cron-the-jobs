@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://strategic-systems-international.breezy.hr",
-  "fetchedAt": "2026-12-16T18:27:03.209388+00:00",
+  "fetchedAt": "2026-12-17T14:44:14.530148+00:00",
   "state": "open",
   "jobs": [
     {
@@ -14,70 +14,10 @@
       "state": "open"
     },
     {
-      "id": "0db46290fa13d05ee58ba1df3b8193b6",
-      "title": "Business Central Technical Developer",
-      "link": "https://strategic-systems-international.breezy.hr/p/195a5ffe0ad8-business-central-technical-developer",
-      "location": "Lahore, PK",
-      "department": "",
-      "jobType": "Temporary",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "a261335626f3ae3285106a469e49d042",
       "title": "Business/Data Analyst",
       "link": "https://strategic-systems-international.breezy.hr/p/588736b4c73e-business-data-analyst",
-      "location": "Lahore, PK",
-      "department": "",
-      "jobType": "Full-Time",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "e77b3e3d491f8aeb69df081ea52e867d",
-      "title": "MS Dynamics 365 Consultant",
-      "link": "https://strategic-systems-international.breezy.hr/p/8c6962c135cd-ms-dynamics-365-consultant",
-      "location": "Lahore, PK",
-      "department": "",
-      "jobType": "Contract",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "f96b5be011eeb16af3c830a06de5a612",
-      "title": "Senior AI Data Engineer",
-      "link": "https://strategic-systems-international.breezy.hr/p/e29ccf6b30b1-senior-ai-data-engineer",
-      "location": "Lahore, PK",
-      "department": "",
-      "jobType": "Full-Time",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "83445ddd3171b5c381892f3a1c620257",
-      "title": "Senior AI-ML Data Scientist",
-      "link": "https://strategic-systems-international.breezy.hr/p/ce9811a62061-senior-ai-ml-data-scientist",
-      "location": "Lahore, PK",
-      "department": "",
-      "jobType": "Full-Time",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "94c6023dbc68c19bc665e56cd15cd10e",
-      "title": "Senior Software Engineer (Java)",
-      "link": "https://strategic-systems-international.breezy.hr/p/5a19f9ebcb52-senior-software-engineer-java",
-      "location": "Lahore, PK",
-      "department": "",
-      "jobType": "Full-Time",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "e57c11c9833fae00a3c6efb75f6e100c",
-      "title": "Senior Software Engineer / .NET Developer",
-      "link": "https://strategic-systems-international.breezy.hr/p/448de34e13c3-senior-software-engineer-net-developer",
-      "location": "Lahore, PK",
+      "location": "Lahore, Punjab",
       "department": "",
       "jobType": "Full-Time",
       "postedAt": "",
@@ -97,6 +37,26 @@
       "id": "13b267f6e58b9eb2ab7ed10ffa05d654",
       "title": "Microsoft Purview Compliance & Records Specialist (Contract)",
       "link": "https://strategic-systems-international.breezy.hr/p/d0c2c562fb81-microsoft-purview-compliance-records-specialist-contract",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "Full-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "f96b5be011eeb16af3c830a06de5a612",
+      "title": "Senior AI Data Engineer",
+      "link": "https://strategic-systems-international.breezy.hr/p/e29ccf6b30b1-senior-ai-data-engineer",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "Full-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "83445ddd3171b5c381892f3a1c620257",
+      "title": "Senior AI-ML Data Scientist",
+      "link": "https://strategic-systems-international.breezy.hr/p/ce9811a62061-senior-ai-ml-data-scientist",
       "location": "Lahore, Punjab",
       "department": "",
       "jobType": "Full-Time",
@@ -134,6 +94,26 @@
       "state": "open"
     },
     {
+      "id": "94c6023dbc68c19bc665e56cd15cd10e",
+      "title": "Senior Software Engineer (Java)",
+      "link": "https://strategic-systems-international.breezy.hr/p/5a19f9ebcb52-senior-software-engineer-java",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "Full-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "e57c11c9833fae00a3c6efb75f6e100c",
+      "title": "Senior Software Engineer / .NET Developer",
+      "link": "https://strategic-systems-international.breezy.hr/p/448de34e13c3-senior-software-engineer-net-developer",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "Full-Time",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "db839e94948a8843cc47efe6ddf01484",
       "title": "SharePoint & Integration Developer",
       "link": "https://strategic-systems-international.breezy.hr/p/25c020514b0e-sharepoint-integration-developer",
@@ -150,6 +130,26 @@
       "location": "Multiple Locations",
       "department": "",
       "jobType": "Contract",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "0db46290fa13d05ee58ba1df3b8193b6",
+      "title": "Business Central Technical Developer",
+      "link": "https://strategic-systems-international.breezy.hr/p/195a5ffe0ad8-business-central-technical-developer",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Temporary",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "e77b3e3d491f8aeb69df081ea52e867d",
+      "title": "MS Dynamics 365 Consultant",
+      "link": "https://strategic-systems-international.breezy.hr/p/8c6962c135cd-ms-dynamics-365-consultant",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Temporary",
       "postedAt": "",
       "state": "open"
     },

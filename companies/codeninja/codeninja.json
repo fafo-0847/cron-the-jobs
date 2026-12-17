@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-16T18:20:56.976695+00:00",
+  "fetchedAt": "2026-12-17T14:37:09.417863+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "249ac57cc9dd909e28d876f665f95db2",
-      "title": "UI/UX Designer",
-      "link": "https://apply.workable.com/codeninjapk/j/C36F4A2BFC/",
+      "id": "dcd68bf2b9daaca4dd305b615addcf79",
+      "title": "Senior Backend Engineer",
+      "link": "https://apply.workable.com/codeninjapk/j/D84DEEFAA7/",
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
       "jobType": "",
@@ -14,13 +14,23 @@
       "state": "open"
     },
     {
-      "id": "54d47d18f5b46806a89832e5d4a9710a",
-      "title": "Senior SQA Engineer (Manual)",
-      "link": "https://apply.workable.com/codeninjapk/j/D5B8CBE674/",
-      "location": "",
+      "id": "249ac57cc9dd909e28d876f665f95db2",
+      "title": "UI/UX Designer",
+      "link": "https://apply.workable.com/codeninjapk/j/C36F4A2BFC/",
+      "location": "Dallas, Texas, United States",
       "department": "Professional Services",
-      "jobType": "",
-      "postedAt": "",
+      "jobType": "Full time",
+      "postedAt": "Posted 1 month ago",
+      "state": "open"
+    },
+    {
+      "id": "213c74a95b18f38e440e30da5e8b087e",
+      "title": "Sales Development Representative, Enterprise AI",
+      "link": "https://apply.workable.com/codeninjapk/j/5788C0434F/",
+      "location": "Dallas, Texas, United States",
+      "department": "Sales",
+      "jobType": "Full time",
+      "postedAt": "Posted 1 month ago",
       "state": "open"
     }
   ]

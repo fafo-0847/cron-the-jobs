@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-16T18:22:07.808903+00:00",
+  "fetchedAt": "2026-12-17T14:38:50.094253+00:00",
   "state": "open",
   "jobs": [
     {
@@ -26,19 +26,6 @@
       "postedAt": "2026-11-26",
       "state": "open",
       "experience": "Mid-Senior level",
-      "education": "",
-      "isRemote": false
-    },
-    {
-      "id": "a9241f693438b790e19cc98124774197",
-      "title": "Associate Software Engineer - AI/ML",
-      "link": "https://apply.workable.com/j/FB6819D66A",
-      "location": "Lahore, Pakistan",
-      "department": "Cluster Head",
-      "jobType": "Full-time",
-      "postedAt": "2026-10-22",
-      "state": "open",
-      "experience": "Associate",
       "education": "",
       "isRemote": false
     },
@@ -82,6 +69,19 @@
       "isRemote": false
     },
     {
+      "id": "dd4358bf541a4fba667b8faf56a3b7fc",
+      "title": "Data Governance Consultant",
+      "link": "https://apply.workable.com/j/AE5375417D",
+      "location": "Riyadh, Saudi Arabia",
+      "department": "",
+      "jobType": "Full-time",
+      "postedAt": "2026-12-17",
+      "state": "open",
+      "experience": "",
+      "education": "",
+      "isRemote": false
+    },
+    {
       "id": "bf540833154632b59b3a8c8181cb5efc",
       "title": "Devsinc Future Sync - 3rd Cohort",
       "link": "https://apply.workable.com/j/F0655E22F8",
@@ -104,19 +104,6 @@
       "postedAt": "2026-09-11",
       "state": "open",
       "experience": "Associate",
-      "education": "",
-      "isRemote": false
-    },
-    {
-      "id": "ac23f7dc0fbaf7b920ec0b3b14aebc36",
-      "title": "Graphic Designer",
-      "link": "https://apply.workable.com/j/49162FD150",
-      "location": "Lahore, Pakistan",
-      "department": "Global Marketing and Business Development",
-      "jobType": "",
-      "postedAt": "2026-12-11",
-      "state": "open",
-      "experience": "",
       "education": "",
       "isRemote": false
     },

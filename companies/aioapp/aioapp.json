@@ -1,19 +1,8 @@
 {
   "sourceUrl": "https://www.aioapp.com/careers/islamabad",
-  "fetchedAt": "2026-12-16T18:19:20.652082+00:00",
+  "fetchedAt": "2026-12-17T14:35:12.276636+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "bd7d570e780d9689512522ea57b02241",
-      "title": "Creative Associate",
-      "link": "https://aio-app-inc.breezy.hr/p/68e25eb6226f-creative-associate",
-      "location": "Islamabad, PK",
-      "department": "",
-      "jobType": "Full-Time",
-      "jobLevel": "Onsite",
-      "postedAt": "",
-      "state": "open"
-    },
     {
       "id": "a1a60d8d0699c1cb6d62a8df7815f0ea",
       "title": "Graphic Design Associate",
@@ -63,6 +52,17 @@
       "title": "RevOps Specialist",
       "link": "https://aio-app-inc.breezy.hr/p/4e72ac882c8a-revops-specialist",
       "location": "Islamabad, Islamabad Capital Territory",
+      "department": "",
+      "jobType": "Full-Time",
+      "jobLevel": "Onsite",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "d023578c55477dc0494e351e3b30e229",
+      "title": "Senior Full Stack Engineer",
+      "link": "https://aio-app-inc.breezy.hr/p/c407b8fb284f-senior-full-stack-engineer",
+      "location": "Islamabad, PK",
       "department": "",
       "jobType": "Full-Time",
       "jobLevel": "Onsite",

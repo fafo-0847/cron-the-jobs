@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs?apikey=jB0b57gnKdU9rqBWvqQpxzITAPrHUFaz",
-  "fetchedAt": "2026-12-16T18:19:11.763408+00:00",
+  "fetchedAt": "2026-12-17T14:35:02.362731+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "abf225410c4433c7326a07a2d1577dec",
+      "title": "Marketing Lead",
+      "link": "https://10pearls.resumatorsite.com/apply/nrhtakc2z0/job_20261217130605_P3VQ0KCIBYK4S90Y",
+      "location": "London, United Kingdom",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-17",
+      "state": "open"
+    },
+    {
+      "id": "80f9a4cbefbde65acb300f57f5325efb",
+      "title": "Client Partner - UK Accounts",
+      "link": "https://10pearls.resumatorsite.com/apply/FcDEGl5WMC/job_20261217113713_CFQGBIAOVROESJUB",
+      "location": "London, United Kingdom",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-17",
+      "state": "open"
+    },
     {
       "id": "c902d49a5928b5185e230373424e3b54",
       "title": "Principal Platform Consultant - Salesforce Security- Evening",
@@ -981,26 +1001,6 @@
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2025-10-27",
-      "state": "open"
-    },
-    {
-      "id": "6a0d386d67b812beb19f2c610d678a8a",
-      "title": "Senior Software Consultant - React - Evening Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/4P2Zwpav1a/job_20251027134158_LU90EFWM6Z8JKPYM",
-      "location": "Lahore, Karachi, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-10-27",
-      "state": "open"
-    },
-    {
-      "id": "b2e8fdae6461fedbf14da77e56a68114",
-      "title": "Senior/Staff Software Engineer (Elixir + React)",
-      "link": "https://10pearls.resumatorsite.com/apply/qRsAImIOMN/job_20251003124318_77VZEPYSH1KMXSXC",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2025-10-03",
       "state": "open"
     }
   ]

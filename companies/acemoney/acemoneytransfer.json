@@ -1,13 +1,23 @@
 {
   "sourceUrl": "https://acemoneytransfer.applytojob.com/apply",
-  "fetchedAt": "2026-12-16T18:19:16.273868+00:00",
+  "fetchedAt": "2026-12-17T14:35:06.951189+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "81ec9bb80313c24450147d042cc7f5b0",
+      "id": "b3ebd0c6bfb61658c65d0dd150bfcd02",
+      "title": "Assistant Manager Treasury",
+      "link": "https://acemoneytransfer.applytojob.com/apply/K0EA9pkr8a/Assistant-Manager-Treasury",
+      "location": "Kharian / Lahore, Punjab, Pakistan",
+      "department": "Treasury",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "3b851cb3393a66416ddb53412874d84e",
       "title": "GRC Officer",
-      "link": "https://acemoneytransfer.applytojob.com/apply/LLg9MC5gU7/GRC-Officer",
-      "location": "Kharian, Punjab, Pakistan",
+      "link": "https://acemoneytransfer.applytojob.com/apply/PYzef71OpU/GRC-Officer",
+      "location": "Lahore, Punjab, Pakistan",
       "department": "ASC",
       "jobType": "",
       "postedAt": "",
@@ -117,7 +127,7 @@
       "id": "e3bf6dba9429bfe61843fdbbe861d42e",
       "title": "Senior Procurement Executive",
       "link": "https://acemoneytransfer.applytojob.com/apply/4WGs86JhXF/Senior-Procurement-Executive",
-      "location": "Jhelum, Punjab, Pakistan, Pakistan",
+      "location": "Kharian, Punjab, Pakistan, Pakistan",
       "department": "Administration",
       "jobType": "",
       "postedAt": "",

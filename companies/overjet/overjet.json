@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.overjet.com/careers",
-  "fetchedAt": "2026-12-16T18:25:20.163112+00:00",
+  "fetchedAt": "2026-12-17T14:42:46.492351+00:00",
   "state": "open",
   "jobs": [
     {
@@ -51,6 +51,16 @@
       "department": "Sales & Marketing",
       "jobType": "FullTime",
       "postedAt": "2026-05-15T17:06:50.428+00:00",
+      "state": "open"
+    },
+    {
+      "id": "7b023de5599a33a7651ce9d532342b29",
+      "title": "Director of Enterprise Sales",
+      "link": "https://jobs.ashbyhq.com/Overjet/34526ca3-14b1-4c84-8f13-96f3c960b692",
+      "location": "United States, Remote",
+      "department": "Sales & Marketing",
+      "jobType": "FullTime",
+      "postedAt": "2026-12-16T15:44:46.900+00:00",
       "state": "open"
     },
     {
@@ -361,16 +371,6 @@
       "department": "Sales & Marketing",
       "jobType": "FullTime",
       "postedAt": "2026-12-15T17:34:08.009+00:00",
-      "state": "open"
-    },
-    {
-      "id": "7b023de5599a33a7651ce9d532342b29",
-      "title": "Director of Enterprise Sales",
-      "link": "https://jobs.ashbyhq.com/Overjet/34526ca3-14b1-4c84-8f13-96f3c960b692",
-      "location": "United States, Remote",
-      "department": "Sales & Marketing",
-      "jobType": "FullTime",
-      "postedAt": "2026-12-16T15:44:46.900+00:00",
       "state": "open"
     }
   ]

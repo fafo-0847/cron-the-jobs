@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?42414=%5B812046%5D&42414_format=17570&listFilterMode=1&folderRecordsPerPage=6&",
-  "fetchedAt": "2026-12-16T18:26:58.190300+00:00",
+  "fetchedAt": "2026-12-17T14:44:08.447342+00:00",
   "state": "open",
   "jobs": [
     {
@@ -34,16 +34,6 @@
       "state": "open"
     },
     {
-      "id": "30de46cc178fbebb3c62f35b1868070e",
-      "title": "Werkstudent*in - Renewal Sales Planner (m/w/d)",
-      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530632",
-      "location": "Multiple Locations",
-      "department": "Internal Services",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "289e46bfbbaa3a07a280e8cb46ccba50",
       "title": "Lead Incentive Compensation Analyst",
       "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525431",
@@ -59,6 +49,16 @@
       "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529630",
       "location": "Karachi, Sindh, Pakistan",
       "department": "People & Organization",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "101e70abc111ef31493b9a5d779e6eb2",
+      "title": "Head of Sales Performance Management Solution Architecture",
+      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529539",
+      "location": "Multiple Locations",
+      "department": "Sales",
       "jobType": "",
       "postedAt": "",
       "state": "open"

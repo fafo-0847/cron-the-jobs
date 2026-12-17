@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-12-16T18:20:49.595906+00:00",
+  "fetchedAt": "2026-12-17T14:37:02.090078+00:00",
   "state": "open",
   "jobs": [
     {
@@ -224,17 +224,6 @@
       "state": "open"
     },
     {
-      "id": "c0a315e6e9ac0fdbd1e1fa6035f78944",
-      "title": "Senior Technical Writer",
-      "link": "https://careers.clarivate.com/job/JREQ137328/Senior-Technical-Writer",
-      "location": "Belgrade, Serbia",
-      "department": "Academia & Government",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ137328",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "7ee4dede420cd96f78b2febfbd6da9b6",
       "title": "Senior Team Lead, Infrastructure Engineering (Storage, Backup)",
       "link": "https://careers.clarivate.com/job/JREQ136885/Senior-Team-Lead-Infrastructure-Engineering-Storage-Backup",
@@ -253,6 +242,39 @@
       "department": "IT Services",
       "jobType": "Hybrid",
       "jobCode": "JREQ136335",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "7b6e842f2f3bea8a12432d109b4bc303",
+      "title": "Lead Software Engineer (Salesforce)",
+      "link": "https://careers.clarivate.com/job/JREQ136809/Lead-Software-Engineer-Salesforce",
+      "location": "Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136809",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "a75a5587b0578d40cce0ecf31394a7e7",
+      "title": "Senior Infrastructure Engineer (M365)",
+      "link": "https://careers.clarivate.com/job/JREQ137336/Senior-Infrastructure-Engineer-M365",
+      "location": "Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137336",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "c0a315e6e9ac0fdbd1e1fa6035f78944",
+      "title": "Senior Technical Writer",
+      "link": "https://careers.clarivate.com/job/JREQ137328/Senior-Technical-Writer",
+      "location": "Belgrade, Serbia",
+      "department": "Academia & Government",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137328",
       "postedAt": "",
       "state": "open"
     },

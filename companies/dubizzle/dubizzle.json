@@ -1,18 +1,8 @@
 {
   "sourceUrl": "https://jobs.dubizzlelabs.com",
-  "fetchedAt": "2026-12-16T18:22:10.296876+00:00",
+  "fetchedAt": "2026-12-17T14:38:52.581699+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "700b5a4cd14a8e4491356c8e7f06da75",
-      "title": "Admin Officer",
-      "link": "https://dubizzlelabs.breezy.hr/p/fc3f4909d09601-admin-officer",
-      "location": "Lahore, PK",
-      "department": "Admin",
-      "jobType": "Full-Time",
-      "postedAt": "2026-11-20T11:08:05.231Z",
-      "state": "open"
-    },
     {
       "id": "5a60964d8e9f0071e7c2f0c5c1253fb7",
       "title": "Android Developer",
