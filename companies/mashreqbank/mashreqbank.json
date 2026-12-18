@@ -1,8 +1,48 @@
 {
   "sourceUrl": "https://hcld.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,locationId=300000000300311,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-17T14:41:34.099587+00:00",
+  "fetchedAt": "2026-12-18T14:25:09.242709+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "52f01ef387eb31a3f82095ccd24d316e",
+      "title": "Manager - AML Compliance - Transaction Monitoring",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6889",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-18",
+      "state": "open"
+    },
+    {
+      "id": "21cf6937d8e1ee1f635c052ab4b1feb0",
+      "title": "Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group-PAKCOE",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7041",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Remote work (RW)",
+      "postedAt": "2026-12-18",
+      "state": "open"
+    },
+    {
+      "id": "2773b0faaaec356261051be12bedc0a9",
+      "title": "Lead Technology - Digital Monitoring, Infra Ops.MGN Pak - TECH - Command Center Monitoring.MIT-MGNPAK",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7463",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Fulltime office (FTO)",
+      "postedAt": "2026-12-18",
+      "state": "open"
+    },
+    {
+      "id": "b3e830ced7a93bf6e196cf15b63a6a9b",
+      "title": "Assistant Vice President, Manager \u2013 NEO Direct Banking Channel (DBC)",
+      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7511",
+      "location": "Pakistan",
+      "department": "",
+      "jobType": "Fulltime office (FTO)",
+      "postedAt": "2026-12-18",
+      "state": "open"
+    },
     {
       "id": "3474f46c8908b8a02b5ddbb33dc2a485",
       "title": "Senior Manager, Capital Management",
@@ -641,16 +681,6 @@
       "department": "",
       "jobType": "Hybrid",
       "postedAt": "2026-02-12",
-      "state": "open"
-    },
-    {
-      "id": "934d0340ee44b192b79138e7dda3bfd7",
-      "title": "Sr. Dev Engineer (Backend).Digital Banking Products.Retail Banking Group-MBPKLTD",
-      "link": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4156",
-      "location": "Pakistan",
-      "department": "",
-      "jobType": "Fulltime office (FTO)",
-      "postedAt": "2025-12-18",
       "state": "open"
     },
     {

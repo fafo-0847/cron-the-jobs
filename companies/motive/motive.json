@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-17T14:42:10.548364+00:00",
+  "fetchedAt": "2026-12-18T14:25:46.481393+00:00",
   "state": "open",
   "jobs": [
     {
@@ -166,6 +166,24 @@
       "state": "open"
     },
     {
+      "id": "2a05bc9a1f098d4d683e01379f6bd584",
+      "title": "Senior Manager, Support Delivery",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8974721002",
+      "location": "Mexico City - Hybrid",
+      "department": "Customer Support (CSP)",
+      "postedAt": "2026-12-17T18:07:04-05:00",
+      "state": "open"
+    },
+    {
+      "id": "d61c8bade31a0be79b510f29c4821642",
+      "title": "Associate Manager, Support Delivery",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8974723002",
+      "location": "Mexico - Remote",
+      "department": "Customer Support (CSP)",
+      "postedAt": "2026-12-17T18:18:40-05:00",
+      "state": "open"
+    },
+    {
       "id": "bf38f4ce19d1ab380ca5f02d5bbd41d6",
       "title": "Senior Data Engineer",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8980059002",
@@ -229,6 +247,15 @@
       "state": "open"
     },
     {
+      "id": "33c0343f6a4d98897254af4fa88d719f",
+      "title": "Salesforce Developer",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8973848002",
+      "location": "India - Remote",
+      "department": "Enterprise Systems",
+      "postedAt": "2026-12-18T00:23:42-05:00",
+      "state": "open"
+    },
+    {
       "id": "febafa797d3571818a186509ee6dec2e",
       "title": "Product Manager - Enterprise Systems (Quote to Cash)",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8976019002",
@@ -243,15 +270,6 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8693228002",
       "location": "United States - Remote",
       "department": "Field Operations",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
-      "id": "24a588f447cce08a4995552b33d0cef1",
-      "title": "Manager/Senior Manager FP&A- GTM",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8922857002",
-      "location": "United States - Remote",
-      "department": "Finance",
       "postedAt": "2026-11-16T13:23:43-05:00",
       "state": "open"
     },
@@ -271,15 +289,6 @@
       "location": "India - Bangalore",
       "department": "Financial Products Eng",
       "postedAt": "2026-12-08T00:58:51-05:00",
-      "state": "open"
-    },
-    {
-      "id": "47245812f885ba5a9380d1ce83639341",
-      "title": "Risk Analyst I",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8917785002",
-      "location": "Pakistan - Remote",
-      "department": "Financial Products G&A",
-      "postedAt": "2026-12-02T08:01:55-05:00",
       "state": "open"
     },
     {
@@ -787,6 +796,15 @@
       "state": "open"
     },
     {
+      "id": "03e20e39cfb69c3a0ce0430143493c39",
+      "title": "Sr Product Manager - Connected Devices",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8953002002",
+      "location": "United States - Remote",
+      "department": "Product",
+      "postedAt": "2026-12-17T11:30:15-05:00",
+      "state": "open"
+    },
+    {
       "id": "72a009f3375bf55910c792df53002845",
       "title": "Group Product Manager",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8961779002",
@@ -985,12 +1003,30 @@
       "state": "open"
     },
     {
+      "id": "ed867b66d84c1c15d31d3ff4f03c9abb",
+      "title": "Sales Engineer Manager",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8986061002",
+      "location": "Mexico - Remote",
+      "department": "Sales Engineer Mexico",
+      "postedAt": "2026-12-17T18:00:52-05:00",
+      "state": "open"
+    },
+    {
       "id": "d57d706ff405b74a8c40c42fe54a13d8",
       "title": "Director, Customer Engineering",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8936524002",
       "location": "United States - Remote",
       "department": "Sales Engineer Shared Service",
       "postedAt": "2026-11-16T13:23:43-05:00",
+      "state": "open"
+    },
+    {
+      "id": "a03656d018f6614537bc6432b7e181c8",
+      "title": "Senior Product Specialist, Motive Card",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8978910002",
+      "location": "United States - Remote",
+      "department": "Sales Engineer Shared Service",
+      "postedAt": "2026-12-17T13:01:12-05:00",
       "state": "open"
     },
     {
@@ -1170,7 +1206,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8767271002",
       "location": "Hybrid - Toronto",
       "department": "SDR Canada",
-      "postedAt": "2026-12-10T12:27:45-05:00",
+      "postedAt": "2026-12-17T16:40:35-05:00",
       "state": "open"
     },
     {
@@ -1306,6 +1342,15 @@
       "location": "Hybrid - Austin, Texas; Hybrid - Nashville, Tennessee; Hybrid - San Francisco, California; Hybrid - Seattle",
       "department": "Security",
       "postedAt": "2026-12-15T16:30:51-05:00",
+      "state": "open"
+    },
+    {
+      "id": "a1b341c157b2aa557d655d5bae5ddd09",
+      "title": "Security Engineer (Product Security)",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8975955002",
+      "location": "India - Remote",
+      "department": "Security",
+      "postedAt": "2026-12-18T03:00:44-05:00",
       "state": "open"
     },
     {
@@ -1449,7 +1494,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8905066002",
       "location": "Bangalore, India",
       "department": "Software Engineering",
-      "postedAt": "2026-11-25T20:43:46-05:00",
+      "postedAt": "2026-12-17T16:01:12-05:00",
       "state": "open"
     },
     {
@@ -1521,7 +1566,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8974343002",
       "location": "Hybrid - San Francisco, California; United States - San Francisco, California",
       "department": "Supply Chain",
-      "postedAt": "2026-12-16T17:11:05-05:00",
+      "postedAt": "2026-12-17T12:51:03-05:00",
       "state": "open"
     },
     {

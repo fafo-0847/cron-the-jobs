@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/moniepoint/jobs?content=true",
-  "fetchedAt": "2026-12-17T14:42:10.503588+00:00",
+  "fetchedAt": "2026-12-18T14:25:45.838832+00:00",
   "state": "open",
   "jobs": [
     {
@@ -59,17 +59,6 @@
       "state": "open"
     },
     {
-      "id": "c831f596f188ab5ced819b3587b296a5",
-      "title": "Analytics Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
-      "location": "Remote, Spain",
-      "department": "Marketing & Sales",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-07-30T09:06:28-04:00",
-      "state": "open"
-    },
-    {
       "id": "9f70d25f3fb5afce1072a5d17b64a546",
       "title": "Analytics Manager",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4976360101",
@@ -78,6 +67,17 @@
       "jobType": "",
       "requisitionId": null,
       "postedAt": "2026-09-15T04:43:27-04:00",
+      "state": "open"
+    },
+    {
+      "id": "c831f596f188ab5ced819b3587b296a5",
+      "title": "Analytics Manager",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
+      "location": "Remote, Spain",
+      "department": "Marketing & Sales",
+      "jobType": "",
+      "requisitionId": null,
+      "postedAt": "2026-07-30T09:06:28-04:00",
       "state": "open"
     },
     {
@@ -103,28 +103,6 @@
       "state": "open"
     },
     {
-      "id": "e4768c370d8c9c245e443a2ca939929e",
-      "title": "Branch Experience Manager - Ado -Ekiti",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054881101",
-      "location": "Remote, Nigeria",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1644",
-      "postedAt": "2026-11-30T08:29:00-05:00",
-      "state": "open"
-    },
-    {
-      "id": "b3c5d74728491163d488854d71d503cd",
-      "title": "Branch Experience Manager - Enugu",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054876101",
-      "location": "Remote, Nigeria",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1643",
-      "postedAt": "2026-11-30T08:29:18-05:00",
-      "state": "open"
-    },
-    {
       "id": "7fda2e419a3c9f7ec9817514f60fc2d9",
       "title": "Branch Experience Manager - Ibadan",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054854101",
@@ -133,39 +111,6 @@
       "jobType": "",
       "requisitionId": "1641",
       "postedAt": "2026-11-30T08:31:23-05:00",
-      "state": "open"
-    },
-    {
-      "id": "80122b1727d53ef2d9a95c81e562da37",
-      "title": "Branch Experience Manager - Kaduna",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5048542101",
-      "location": "Kaduna, Nigeria",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1634",
-      "postedAt": "2026-11-26T07:35:13-05:00",
-      "state": "open"
-    },
-    {
-      "id": "2d90841d7a88bc0870a71fadd373e1f4",
-      "title": "Branch Experience Manager - Kano",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054835101",
-      "location": "Remote, Nigeria",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1639",
-      "postedAt": "2026-11-30T08:28:35-05:00",
-      "state": "open"
-    },
-    {
-      "id": "23ecefcd125ddf19255fab06aa18c106",
-      "title": "Branch Experience Manager - PortHarcourt",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5048343101",
-      "location": "Remote, Nigeria",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-11-25T09:12:54-05:00",
       "state": "open"
     },
     {
@@ -276,28 +221,6 @@
       "jobType": "",
       "requisitionId": "1556",
       "postedAt": "2026-08-06T08:06:13-04:00",
-      "state": "open"
-    },
-    {
-      "id": "28a36dfd9c0174ef1c6c3664a9c401d7",
-      "title": "Financial Planning Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4355709101",
-      "location": "Remote, Nigeria",
-      "department": "Finance & Accounting (NG)",
-      "jobType": "",
-      "requisitionId": "925",
-      "postedAt": "2024-06-21T04:50:09-04:00",
-      "state": "open"
-    },
-    {
-      "id": "833c6b53b473e269b99494dcdd61dc2d",
-      "title": "Financial Planning Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4923321101",
-      "location": "Nairobi, Kenya",
-      "department": "Finance & Accounting (NG)",
-      "jobType": "",
-      "requisitionId": "925",
-      "postedAt": "2026-07-09T04:24:02-04:00",
       "state": "open"
     },
     {
@@ -455,28 +378,6 @@
       "state": "open"
     },
     {
-      "id": "191478db9e8ecc83aabe9c42cda08853",
-      "title": "Product Auditor",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5081130101",
-      "location": "Remote, Nigeria",
-      "department": "",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-12-16T11:11:18-05:00",
-      "state": "open"
-    },
-    {
-      "id": "ac532679edeec231beaf3c5c3e6d3efb",
-      "title": "Regional Repair Operations Manager - LRC 1",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5035617101",
-      "location": "Lagos, Nigeria",
-      "department": "Repairs and Insurance",
-      "jobType": "",
-      "requisitionId": "1627",
-      "postedAt": "2026-11-24T02:47:21-05:00",
-      "state": "open"
-    },
-    {
       "id": "7ab57701387378669a4921618651dbaf",
       "title": "Regional Security Officer (North East)",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4942964101",
@@ -521,17 +422,6 @@
       "state": "open"
     },
     {
-      "id": "c53c76827f5c5695b79d613dbaf788a6",
-      "title": "Resident Internal Control Officer - Abuja",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054892101",
-      "location": "Rivers, Nigeria",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1645",
-      "postedAt": "2026-11-30T08:30:19-05:00",
-      "state": "open"
-    },
-    {
       "id": "94dcae806ac8fd5672d60822c59907f7",
       "title": "Resident Internal Control Officer - Enugu",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054900101",
@@ -551,17 +441,6 @@
       "jobType": "",
       "requisitionId": "1648",
       "postedAt": "2026-11-30T08:30:39-05:00",
-      "state": "open"
-    },
-    {
-      "id": "69e999aa22e8ed92d3d8bcbad51131d7",
-      "title": "Resident Internal Control Officer - Kano",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054896101",
-      "location": "Rivers, Nigeria",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1646",
-      "postedAt": "2026-11-30T08:29:59-05:00",
       "state": "open"
     },
     {
@@ -587,17 +466,6 @@
       "state": "open"
     },
     {
-      "id": "a7b6692027a942af8ae35bcc0afe0285",
-      "title": "Senior Business Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912941101",
-      "location": "Remote, Portugal",
-      "department": "",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-06-30T06:57:02-04:00",
-      "state": "open"
-    },
-    {
       "id": "7f3586b9386836e8a935a6997c2d2899",
       "title": "Senior Business Analyst",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4936515101",
@@ -609,14 +477,14 @@
       "state": "open"
     },
     {
-      "id": "046e30e17f8cc66c7e37c5adfcd9f4df",
+      "id": "a7b6692027a942af8ae35bcc0afe0285",
       "title": "Senior Business Analyst",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4944062101",
-      "location": "Remote, Spain",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912941101",
+      "location": "Remote, Portugal",
       "department": "",
       "jobType": "",
       "requisitionId": null,
-      "postedAt": "2026-08-04T03:31:18-04:00",
+      "postedAt": "2026-06-30T06:57:02-04:00",
       "state": "open"
     },
     {
@@ -631,25 +499,14 @@
       "state": "open"
     },
     {
-      "id": "d7fe521715e00886707b98b7103626f4",
-      "title": "Senior Data Analyst - Fraud",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
-      "location": "Remote, Poland",
-      "department": "Banking Operations",
+      "id": "046e30e17f8cc66c7e37c5adfcd9f4df",
+      "title": "Senior Business Analyst",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4944062101",
+      "location": "Remote, Spain",
+      "department": "",
       "jobType": "",
-      "requisitionId": "1529",
-      "postedAt": "2026-08-03T06:09:45-04:00",
-      "state": "open"
-    },
-    {
-      "id": "eafec3c4b3b28c757d11aad82f9d6b22",
-      "title": "Senior Data Analyst - Fraud",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912002101",
-      "location": "Remote, Portugal",
-      "department": "Banking Operations",
-      "jobType": "",
-      "requisitionId": "1529",
-      "postedAt": "2026-06-30T11:25:00-04:00",
+      "requisitionId": null,
+      "postedAt": "2026-08-04T03:31:18-04:00",
       "state": "open"
     },
     {
@@ -664,6 +521,17 @@
       "state": "open"
     },
     {
+      "id": "d7fe521715e00886707b98b7103626f4",
+      "title": "Senior Data Analyst - Fraud",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
+      "location": "Remote, Poland",
+      "department": "Banking Operations",
+      "jobType": "",
+      "requisitionId": "1529",
+      "postedAt": "2026-08-03T06:09:45-04:00",
+      "state": "open"
+    },
+    {
       "id": "e882a18a84a327dc8a7cee2e04434ccc",
       "title": "Senior Data Analyst - Fraud",
       "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101",
@@ -675,14 +543,14 @@
       "state": "open"
     },
     {
-      "id": "c643dd5fcf2bcd41c31c3500d516caba",
-      "title": "Senior Principal, Talent Marketing",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4980860101",
-      "location": "Remote, Poland",
-      "department": "Talent Acquisition",
+      "id": "eafec3c4b3b28c757d11aad82f9d6b22",
+      "title": "Senior Data Analyst - Fraud",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4912002101",
+      "location": "Remote, Portugal",
+      "department": "Banking Operations",
       "jobType": "",
-      "requisitionId": "1588",
-      "postedAt": "2026-09-21T07:37:37-04:00",
+      "requisitionId": "1529",
+      "postedAt": "2026-06-30T11:25:00-04:00",
       "state": "open"
     },
     {
@@ -697,58 +565,14 @@
       "state": "open"
     },
     {
-      "id": "a5173d8503d44e54cfc2a36c71e10960",
-      "title": "State Inventory Officer (Lagos)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5040606101",
-      "location": "Lagos, Nigeria",
-      "department": "Distribution Network Sales",
+      "id": "c643dd5fcf2bcd41c31c3500d516caba",
+      "title": "Senior Principal, Talent Marketing",
+      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4980860101",
+      "location": "Remote, Poland",
+      "department": "Talent Acquisition",
       "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-11-17T13:07:33-05:00",
-      "state": "open"
-    },
-    {
-      "id": "34115d655219901086269be8fa65fdb9",
-      "title": "State Inventory Officer (Rivers)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4957397101",
-      "location": "Rivers, Nigeria",
-      "department": "Distribution Network Sales",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-10-06T10:21:21-04:00",
-      "state": "open"
-    },
-    {
-      "id": "5735d99475ef80433015da8dbd842d49",
-      "title": "State Inventory Officer (Sokoto)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5039834101",
-      "location": "Sokoto, Nigeria",
-      "department": "Distribution Network Sales",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-11-17T03:45:14-05:00",
-      "state": "open"
-    },
-    {
-      "id": "e62f01361cf4d029ff7654c88aa3c304",
-      "title": "State Inventory Officer (Zamfara)",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5039838101",
-      "location": "Zamfara, Nigeria",
-      "department": "Distribution Network Sales",
-      "jobType": "",
-      "requisitionId": null,
-      "postedAt": "2026-11-17T03:45:09-05:00",
-      "state": "open"
-    },
-    {
-      "id": "9ba7b103856a6266debf1e4ca636be6c",
-      "title": "Warehouse & Inventory Manager",
-      "link": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5026855101",
-      "location": "Rivers, Nigeria; South South, Nigeria",
-      "department": "POS Channel (NG)",
-      "jobType": "",
-      "requisitionId": "1624",
-      "postedAt": "2026-11-04T12:34:56-05:00",
+      "requisitionId": "1588",
+      "postedAt": "2026-09-21T07:37:37-04:00",
       "state": "open"
     },
     {

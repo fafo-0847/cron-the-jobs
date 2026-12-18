@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://telerelation.com/careers",
-  "fetchedAt": "2026-12-17T14:45:12.734790+00:00",
+  "fetchedAt": "2026-12-18T14:28:35.677135+00:00",
   "state": "open",
   "jobs": [
     {
@@ -49,6 +49,18 @@
       "postedAt": "",
       "state": "open",
       "experience": "0-1",
+      "workMode": "Onsite"
+    },
+    {
+      "id": "b1f1559aba4dc4efa466fb2dce096e75",
+      "title": "HVAC Deputy Design Engineer",
+      "link": "https://telerelation.com/careers?job=mechanical-designer-mechanical-draftsman-44",
+      "location": "Islamabad",
+      "department": "MECHANICAL ENGINEERING",
+      "jobType": "Full Time",
+      "postedAt": "",
+      "state": "open",
+      "experience": "5+",
       "workMode": "Onsite"
     },
     {

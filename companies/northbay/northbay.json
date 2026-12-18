@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs/status/open?apikey=9xmcuwVUT7G1mbVPmcL25yZ74FLkAqq8",
-  "fetchedAt": "2026-12-17T14:42:19.061998+00:00",
+  "fetchedAt": "2026-12-18T14:25:54.876344+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "34bd7ce83985f33d8fc809496690be6e",
+      "title": "Technical Project Manager – Generative AI (Arabic Speaker)",
+      "link": "https://northbay.resumatorsite.com/apply/5qmkS4NqRc/job_20261218104502_SSSBCUYGB95FHSHC",
+      "location": "Abu Dhabi, UAE, United Arab Emirates",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-18",
+      "state": "open"
+    },
     {
       "id": "4e79ef4a01f74fafde37cf8bd93add09",
       "title": "GenAI Engineer - Arabic Speaking",
@@ -94,29 +104,9 @@
       "state": "open"
     },
     {
-      "id": "2ee7c87ff285910f21b9e875d59bf5e6",
-      "title": "Technical Project Manager – Generative AI",
-      "link": "https://northbay.resumatorsite.com/apply/8xUji0DHxJ/job_20261016120128_VUATXI0D8AQZZTMV",
-      "location": "Abu Dhabi, United Arab Emirates",
-      "department": "Project Management",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-16",
-      "state": "open"
-    },
-    {
-      "id": "2be641fc2a0be533022ab929cac24409",
-      "title": "Developer – Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/fsQ9gI21B9/job_20261016072151_STJ70LD9TFYPNCIB",
-      "location": "India",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-16",
-      "state": "open"
-    },
-    {
-      "id": "5503301a3ac80e8f443687b9c4fcd0d2",
-      "title": "Functional Lead - Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/S8ZWKMvs3R/job_20261016072410_5BE3IXKRUWCVHZPZ",
+      "id": "b24378d9f3d702825c2296a638f1c975",
+      "title": "Technical Lead – Microsoft Dynamics 365",
+      "link": "https://northbay.resumatorsite.com/apply/SCcyr0UV6p/job_20261016072859_PUQO8WCE9ZTVNSTV",
       "location": "India",
       "department": "",
       "jobType": "Full Time",
@@ -134,9 +124,19 @@
       "state": "open"
     },
     {
-      "id": "b24378d9f3d702825c2296a638f1c975",
-      "title": "Technical Lead – Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/SCcyr0UV6p/job_20261016072859_PUQO8WCE9ZTVNSTV",
+      "id": "5503301a3ac80e8f443687b9c4fcd0d2",
+      "title": "Functional Lead - Microsoft Dynamics 365",
+      "link": "https://northbay.resumatorsite.com/apply/S8ZWKMvs3R/job_20261016072410_5BE3IXKRUWCVHZPZ",
+      "location": "India",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-10-16",
+      "state": "open"
+    },
+    {
+      "id": "2be641fc2a0be533022ab929cac24409",
+      "title": "Developer – Microsoft Dynamics 365",
+      "link": "https://northbay.resumatorsite.com/apply/fsQ9gI21B9/job_20261016072151_STJ70LD9TFYPNCIB",
       "location": "India",
       "department": "",
       "jobType": "Full Time",

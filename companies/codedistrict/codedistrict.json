@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://codedistrict.com/careers",
-  "fetchedAt": "2026-12-17T14:37:07.449126+00:00",
+  "fetchedAt": "2026-12-18T14:21:48.011659+00:00",
   "state": "open",
   "jobs": [
     {
@@ -17,6 +17,16 @@
       "id": "2ea089eb74f329c1251ea53f386d8c2b",
       "title": "Data Scraper",
       "link": "https://codedistrict.com/job-details/?3138235",
+      "location": "Lahore, Pakistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "a0ce2cb6d1e9d4e018785a62569d5a0c",
+      "title": "Technical Team Lead - MERN",
+      "link": "https://codedistrict.com/job-details/?1408258",
       "location": "Lahore, Pakistan",
       "department": "",
       "jobType": "",

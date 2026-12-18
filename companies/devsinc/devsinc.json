@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-17T14:38:50.094253+00:00",
+  "fetchedAt": "2026-12-18T14:23:32.747085+00:00",
   "state": "open",
   "jobs": [
     {
@@ -73,7 +73,7 @@
       "title": "Data Governance Consultant",
       "link": "https://apply.workable.com/j/AE5375417D",
       "location": "Riyadh, Saudi Arabia",
-      "department": "",
+      "department": "Mena Region",
       "jobType": "Full-time",
       "postedAt": "2026-12-17",
       "state": "open",
@@ -169,6 +169,19 @@
       "postedAt": "2026-08-16",
       "state": "open",
       "experience": "",
+      "education": "",
+      "isRemote": false
+    },
+    {
+      "id": "832207de6f498c819fdb3416be5723e2",
+      "title": "Sales Development Representative (SDR)",
+      "link": "https://apply.workable.com/j/934D0026AF",
+      "location": "Lahore, Pakistan",
+      "department": "UnumPay - Product",
+      "jobType": "Full-time",
+      "postedAt": "2026-12-18",
+      "state": "open",
+      "experience": "Associate",
       "education": "",
       "isRemote": false
     },

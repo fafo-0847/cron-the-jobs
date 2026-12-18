@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.bat.com/en/search-jobs/Pakistan/1045/2/1168579/30/70/50/2",
-  "fetchedAt": "2026-12-17T14:36:05.949486+00:00",
+  "fetchedAt": "2026-12-18T14:21:18.288831+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "ccb44b59bb914ebab2b5b32c10c3fa39",
+      "title": "IWS Training Officer",
+      "link": "https://careers.bat.com/en/job/akora/iws-training-officer/1045/47871563520",
+      "location": "Akora, Khyber Pakhtunkhwa",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "4e41562ceedcbf4c7287301711026b5f",
       "title": "Maintenance Officer",
@@ -68,16 +78,6 @@
       "title": "Civil Incharge",
       "link": "https://careers.bat.com/en/job/jhelum/civil-incharge/1045/47474432896",
       "location": "Jhelum, Punjab",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "12c3e351a0997f71aecfd546e9a73556",
-      "title": "Key Account Executive - Lahore",
-      "link": "https://careers.bat.com/en/job/lahore/key-account-executive-lahore/1045/47193124992",
-      "location": "Lahore, Punjab",
       "department": "",
       "jobType": "",
       "postedAt": "",

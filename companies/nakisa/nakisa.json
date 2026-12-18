@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nakisa/jobs?content=true",
-  "fetchedAt": "2026-12-17T14:42:10.595399+00:00",
+  "fetchedAt": "2026-12-18T14:25:46.558157+00:00",
   "state": "open",
   "jobs": [
     {
@@ -37,6 +37,17 @@
       "state": "open"
     },
     {
+      "id": "e391efd35342d43002bfd08f13b29ce0",
+      "title": "Regional Director, Enterprise Sales, Eastern US",
+      "link": "https://nakisa.com/career-opportunities/?gh_jid=5059465101",
+      "location": "Montréal, Quebec, Canada",
+      "department": "Account Executives",
+      "jobType": "",
+      "requisitionId": "135",
+      "postedAt": "2026-12-17T16:30:05-05:00",
+      "state": "open"
+    },
+    {
       "id": "8d722eac9db3e26f99d50fac4e272682",
       "title": "Revenue Operations Coordinator",
       "link": "https://nakisa.com/career-opportunities/?gh_jid=5041753101",
@@ -67,6 +78,17 @@
       "jobType": "",
       "requisitionId": "126",
       "postedAt": "2026-10-01T09:58:56-04:00",
+      "state": "open"
+    },
+    {
+      "id": "eba2ef5418bd9208319c88084fe5bc3e",
+      "title": "Senior Contract Specialist",
+      "link": "https://nakisa.com/career-opportunities/?gh_jid=5073856101",
+      "location": "Montréal, Quebec, Canada",
+      "department": "Legal",
+      "jobType": "",
+      "requisitionId": "137",
+      "postedAt": "2026-12-17T16:22:00-05:00",
       "state": "open"
     },
     {
