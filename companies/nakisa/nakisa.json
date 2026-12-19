@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nakisa/jobs?content=true",
-  "fetchedAt": "2026-12-18T14:25:46.558157+00:00",
+  "fetchedAt": "2026-12-19T13:34:59.777947+00:00",
   "state": "open",
   "jobs": [
     {
@@ -56,17 +56,6 @@
       "jobType": "",
       "requisitionId": "134",
       "postedAt": "2026-12-09T10:17:37-05:00",
-      "state": "open"
-    },
-    {
-      "id": "cf79e202a81e6f3bdbc318acdd6b28f5",
-      "title": "SaaS Implementation Project Manager",
-      "link": "https://nakisa.com/career-opportunities/?gh_jid=4877772101",
-      "location": "Montreal, Quebec, Canada",
-      "department": "Professional Services",
-      "jobType": "",
-      "requisitionId": "110",
-      "postedAt": "2026-06-11T15:14:26-04:00",
       "state": "open"
     },
     {

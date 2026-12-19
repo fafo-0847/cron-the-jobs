@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-17T14:37:09.417863+00:00",
+  "fetchedAt": "2026-12-19T13:32:19.667745+00:00",
   "state": "open",
   "jobs": [
     {
@@ -10,17 +10,17 @@
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
       "jobType": "",
-      "postedAt": "Posted today",
+      "postedAt": "Posted 3 days ago",
       "state": "open"
     },
     {
       "id": "249ac57cc9dd909e28d876f665f95db2",
       "title": "UI/UX Designer",
       "link": "https://apply.workable.com/codeninjapk/j/C36F4A2BFC/",
-      "location": "Dallas, Texas, United States",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
-      "jobType": "Full time",
-      "postedAt": "Posted 1 month ago",
+      "jobType": "",
+      "postedAt": "Posted 2 months ago",
       "state": "open"
     },
     {
@@ -30,7 +30,7 @@
       "location": "Dallas, Texas, United States",
       "department": "Sales",
       "jobType": "Full time",
-      "postedAt": "Posted 1 month ago",
+      "postedAt": "Posted 2 months ago",
       "state": "open"
     }
   ]

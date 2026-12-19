@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.folio3.com/careers",
-  "fetchedAt": "2026-12-18T14:23:46.167142+00:00",
+  "fetchedAt": "2026-12-19T13:32:54.923732+00:00",
   "state": "open",
   "jobs": [
     {
@@ -28,16 +28,6 @@
       "title": "Software Product Engineer",
       "link": "https://www.folio3.com/careers/software-product-engineer",
       "location": "Pakistan",
-      "department": "NetSuite",
-      "jobType": "Regular",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "7a0dcb34f132b84c38d57631a508e205",
-      "title": "Functional Consultant",
-      "link": "https://www.folio3.com/careers/functional-consultant",
-      "location": "USA",
       "department": "NetSuite",
       "jobType": "Regular",
       "postedAt": "",

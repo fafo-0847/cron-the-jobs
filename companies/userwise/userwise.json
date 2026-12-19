@@ -1,28 +1,8 @@
 {
   "sourceUrl": "https://userwise.io/career/",
-  "fetchedAt": "2026-12-18T14:29:20.200548+00:00",
+  "fetchedAt": "2026-12-19T13:38:23.593784+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "bec469fea072919bfcfa5f609dc29472",
-      "title": "Art Director - Mobile Casual F2P Games",
-      "link": "https://userwise-services.workable.com/jobs/6039870",
-      "location": "Remote \u2013 Serbia, Poland, Romania, Brazil, Turkey, Armenia",
-      "department": "Art",
-      "jobType": "remote",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "49b1e809c8ae2bf6aabab89cd95eb2be",
-      "title": "Lead UI/UX Designer - Mobile Casual F2P Games",
-      "link": "https://userwise-services.workable.com/jobs/6083994",
-      "location": "Remote \u2013 Serbia, Romania, Turkey, Poland, Spain, Portugal",
-      "department": "Art",
-      "jobType": "remote",
-      "postedAt": "",
-      "state": "open"
-    },
     {
       "id": "b6697ec310c76e6771be86a6c1e4e255",
       "title": "Live-Ops Game Designer - Mobile F2P",

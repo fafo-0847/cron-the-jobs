@@ -1,18 +1,8 @@
 {
   "sourceUrl": "https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?42414=%5B812046%5D&42414_format=17570&listFilterMode=1&folderRecordsPerPage=6&",
-  "fetchedAt": "2026-12-18T14:27:29.338272+00:00",
+  "fetchedAt": "2026-12-19T13:36:27.961992+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "fde48abcb5f822ef430eac8ef3cf6c61",
-      "title": "Head of Solution Partners (f/m/d) - Zone EMEA",
-      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533020",
-      "location": "Multiple Locations",
-      "department": "Sales",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
     {
       "id": "837825a4fc42d0710e95f58b301f3dec",
       "title": "Siemens PTI MEA Delivery Manager",
@@ -57,6 +47,16 @@
       "id": "101e70abc111ef31493b9a5d779e6eb2",
       "title": "Head of Sales Performance Management Solution Architecture",
       "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529539",
+      "location": "Multiple Locations",
+      "department": "Sales",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "5e150505e3281131f8ac4c4c8a01951c",
+      "title": "Sales Account Orchestrator-Japan",
+      "link": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/493275",
       "location": "Multiple Locations",
       "department": "Sales",
       "jobType": "",

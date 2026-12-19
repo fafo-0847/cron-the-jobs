@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://savvital.breezy.hr",
-  "fetchedAt": "2026-12-18T14:26:58.222388+00:00",
+  "fetchedAt": "2026-12-19T13:35:55.952676+00:00",
   "state": "open",
   "jobs": [
     {
@@ -23,6 +23,17 @@
       "jobType": "Full-Time",
       "remoteType": "Fully remote, no location restrictions",
       "postedAt": "2026-12-16T16:11:06.580Z",
+      "state": "open"
+    },
+    {
+      "id": "86369b5c316ee37afea10eac6351269b",
+      "title": "Business Development Executive",
+      "link": "https://savvital.breezy.hr/p/8b25c855b87f-business-development-executive",
+      "location": "Pakistan",
+      "department": "Pakistan",
+      "jobType": "Full-Time",
+      "remoteType": "",
+      "postedAt": "2026-12-19T06:09:49.449Z",
       "state": "open"
     },
     {
@@ -88,7 +99,18 @@
       "department": "Pakistan",
       "jobType": "Full-Time",
       "remoteType": "Hybrid (Some remote, some in person)",
-      "postedAt": "2026-12-16T14:44:11.301Z",
+      "postedAt": "2026-12-18T22:45:26.608Z",
+      "state": "open"
+    },
+    {
+      "id": "e387c3f902892fbbf760c09b37245e81",
+      "title": "Senior Accounting Associate",
+      "link": "https://savvital.breezy.hr/p/4c9232961171-senior-accounting-associate",
+      "location": "Pakistan",
+      "department": "Pakistan",
+      "jobType": "Full-Time",
+      "remoteType": "Fully remote, no location restrictions",
+      "postedAt": "2026-12-18T14:34:40.337Z",
       "state": "open"
     }
   ]

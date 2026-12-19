@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-18T14:27:13.592147+00:00",
+  "fetchedAt": "2026-12-19T13:36:12.546582+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "ab2d26a182ddc4fa55308cac819046a2",
+      "title": "Senior Platform Engineer",
+      "link": "https://careers.veeam.com/job/san-jose/senior-platform-engineer/22681/104775061616",
+      "location": "San Jose, CA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "dfb7d5ebf8887551051f1b10a4e6b86d",
       "title": "Senior Software Engineer, Test",
