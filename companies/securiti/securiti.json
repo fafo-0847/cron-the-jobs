@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-19T13:36:12.546582+00:00",
+  "fetchedAt": "2026-12-20T13:51:46.068513+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "92ec8915a0dd440ccc2490550355f30a",
+      "title": "Software Engineer III - Backend",
+      "link": "https://careers.veeam.com/job/hyderabad/software-engineer-iii-backend/22681/104831228752",
+      "location": "Hyderabad, Telangana",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "ab2d26a182ddc4fa55308cac819046a2",
       "title": "Senior Platform Engineer",
