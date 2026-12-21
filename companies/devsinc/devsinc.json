@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-20T13:46:58.860649+00:00",
+  "fetchedAt": "2026-12-21T17:10:39.310943+00:00",
   "state": "open",
   "jobs": [
     {
@@ -66,6 +66,19 @@
       "state": "open",
       "experience": "Entry level",
       "education": "Bachelor's Degree",
+      "isRemote": false
+    },
+    {
+      "id": "b7ab8d7d05fab9582e0937c3dfbb7bdc",
+      "title": "Brand Partnerships & Growth Executive",
+      "link": "https://apply.workable.com/j/4804BA2A86",
+      "location": "Lahore, Pakistan",
+      "department": "Voosha - Product",
+      "jobType": "",
+      "postedAt": "2026-12-21",
+      "state": "open",
+      "experience": "",
+      "education": "",
       "isRemote": false
     },
     {
@@ -417,19 +430,6 @@
       "state": "open",
       "experience": "Mid-Senior level",
       "education": "",
-      "isRemote": false
-    },
-    {
-      "id": "e6440e376af5faa42a72df551d0d7ead",
-      "title": "Software Engineer- ROR",
-      "link": "https://apply.workable.com/j/C81F475706",
-      "location": "Lahore, Pakistan",
-      "department": "Cluster Head",
-      "jobType": "Full-time",
-      "postedAt": "2026-10-01",
-      "state": "open",
-      "experience": "Entry level",
-      "education": "Bachelor's Degree",
       "isRemote": false
     },
     {

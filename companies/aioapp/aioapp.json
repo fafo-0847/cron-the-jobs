@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.aioapp.com/careers/islamabad",
-  "fetchedAt": "2026-12-20T13:42:43.033763+00:00",
+  "fetchedAt": "2026-12-21T17:08:55.370906+00:00",
   "state": "open",
   "jobs": [
     {
@@ -19,6 +19,17 @@
       "title": "Network Support Engineer",
       "link": "https://aio-app-inc.breezy.hr/p/a9f229f2d19c-network-support-engineer",
       "location": "Islamabad, PK",
+      "department": "",
+      "jobType": "Full-Time",
+      "jobLevel": "Onsite",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "53f9ff072aa1e4ac6fd8450bc8c65955",
+      "title": "Onboarding Associate",
+      "link": "https://aio-app-inc.breezy.hr/p/343d9153644b-onboarding-associate",
+      "location": "Islamabad, Islamabad Capital Territory",
       "department": "",
       "jobType": "Full-Time",
       "jobLevel": "Onsite",
@@ -51,17 +62,6 @@
       "id": "d023578c55477dc0494e351e3b30e229",
       "title": "Senior Full Stack Engineer",
       "link": "https://aio-app-inc.breezy.hr/p/c407b8fb284f-senior-full-stack-engineer",
-      "location": "Islamabad, PK",
-      "department": "",
-      "jobType": "Full-Time",
-      "jobLevel": "Onsite",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "83622081164ad430b3cf39ba9d619a38",
-      "title": "Senior Graphic Design Specialist",
-      "link": "https://aio-app-inc.breezy.hr/p/2b963d34a6af-senior-graphic-design-specialist",
       "location": "Islamabad, PK",
       "department": "",
       "jobType": "Full-Time",

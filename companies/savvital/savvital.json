@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://savvital.breezy.hr",
-  "fetchedAt": "2026-12-20T13:51:22.853329+00:00",
+  "fetchedAt": "2026-12-21T17:13:43.557061+00:00",
   "state": "open",
   "jobs": [
     {
@@ -89,6 +89,28 @@
       "jobType": "Full-Time",
       "remoteType": "",
       "postedAt": "2026-12-15T11:31:17.036Z",
+      "state": "open"
+    },
+    {
+      "id": "1ecc5b7bba273eedc296b5ca6fb68a43",
+      "title": "Quality of Earnings Analyst",
+      "link": "https://savvital.breezy.hr/p/89be44509f52-quality-of-earnings-analyst",
+      "location": "Pakistan",
+      "department": "Pakistan",
+      "jobType": "Full-Time",
+      "remoteType": "Hybrid (Some remote, some in person)",
+      "postedAt": "2026-12-21T16:58:02.758Z",
+      "state": "open"
+    },
+    {
+      "id": "90135fd30843eb5a4e5ae02ae13b0deb",
+      "title": "Recruitment Executive",
+      "link": "https://savvital.breezy.hr/p/b94be1687176-recruitment-executive",
+      "location": "Pakistan",
+      "department": "Pakistan",
+      "jobType": "Full-Time",
+      "remoteType": "Hybrid (Some remote, some in person)",
+      "postedAt": "2026-12-21T14:26:58.850Z",
       "state": "open"
     },
     {

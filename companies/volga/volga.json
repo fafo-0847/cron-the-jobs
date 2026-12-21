@@ -1,34 +1,8 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/volga-partners",
-  "fetchedAt": "2026-12-20T13:54:42.281710+00:00",
+  "fetchedAt": "2026-12-21T17:16:14.521506+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "4ed2b1068612278e22455a04a724c598",
-      "title": "AI & Backend Engineer - Production AI & LLM Systems | Pakistan",
-      "link": "https://apply.workable.com/j/E8A9FC868C",
-      "location": "Islamabad, Pakistan",
-      "department": "Solibra Technologies",
-      "jobType": "Full-time",
-      "postedAt": "2026-08-19",
-      "state": "open",
-      "experience": "Mid-Senior level",
-      "education": "Bachelor's Degree",
-      "isRemote": false
-    },
-    {
-      "id": "a6d468395f14d239fdad93515dfe0caf",
-      "title": "AI Engineer | Pakistan",
-      "link": "https://apply.workable.com/j/2129823FCF",
-      "location": "Islamabad, Pakistan",
-      "department": "Solibra Technologies",
-      "jobType": "Full-time",
-      "postedAt": "2026-09-25",
-      "state": "open",
-      "experience": "Mid-Senior level",
-      "education": "Bachelor's Degree",
-      "isRemote": false
-    },
     {
       "id": "90f2efe0324df2aed492e3ee3b4490fa",
       "title": "AI Evaluator - Musicians, Singers & Music Students (0-3 Yrs) | Asia",

@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://www.afiniti.com/jobs/",
-  "fetchedAt": "2026-12-20T13:42:41.392682+00:00",
+  "fetchedAt": "2026-12-21T17:08:53.097220+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "f3b6ec2273a9859e5def03cb791d1aee",
+      "title": "Senior Counsel, Commercial Contracts",
+      "link": "https://www.afiniti.com/job/?title=2423-senior-counsel-commercial-contracts&gnk=job&gni=8a7887a1a2397e2501a298613ade1c16",
+      "location": "Ireland",
+      "department": "",
+      "jobType": "",
+      "postedAt": "12/21/2026",
+      "state": "open"
+    },
     {
       "id": "09541f34c9b387a9e838b673577f5f1c",
       "title": "System Reliability Engineer",

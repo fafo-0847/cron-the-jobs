@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.bat.com/en/search-jobs/Pakistan/1045/2/1168579/30/70/50/2",
-  "fetchedAt": "2026-12-20T13:43:38.606200+00:00",
+  "fetchedAt": "2026-12-21T17:09:24.653410+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "237f026064d02659f17960c1703fc1cd",
+      "title": "Territory Sales Manager - Gwadar",
+      "link": "https://careers.bat.com/en/job/quetta/territory-sales-manager-gwadar/1045/47953999936",
+      "location": "Quetta, Balochistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "ccb44b59bb914ebab2b5b32c10c3fa39",
       "title": "IWS Training Officer",
@@ -94,10 +104,100 @@
       "state": "open"
     },
     {
-      "id": "cb4b3251460cf6b0c7737322ad47092c",
-      "title": "Senior Commercial Officer - Karachi",
-      "link": "https://careers.bat.com/en/job/karachi/senior-commercial-officer-karachi/1045/46200608192",
+      "id": "237f026064d02659f17960c1703fc1cd",
+      "title": "Territory Sales Manager - Gwadar",
+      "link": "https://careers.bat.com/en/job/quetta/territory-sales-manager-gwadar/1045/47953999936",
+      "location": "Quetta, Balochistan",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "ccb44b59bb914ebab2b5b32c10c3fa39",
+      "title": "IWS Training Officer",
+      "link": "https://careers.bat.com/en/job/akora/iws-training-officer/1045/47871563520",
+      "location": "Akora, Khyber Pakhtunkhwa",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "4e41562ceedcbf4c7287301711026b5f",
+      "title": "Maintenance Officer",
+      "link": "https://careers.bat.com/en/job/akora/maintenance-officer/1045/47816297536",
+      "location": "Akora, Khyber Pakhtunkhwa",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "a65f008a9154e877696b0d3373b5df5b",
+      "title": "Maintenance Lead - Filter Rod",
+      "link": "https://careers.bat.com/en/job/akora/maintenance-lead-filter-rod/1045/47759786560",
+      "location": "Akora, Khyber Pakhtunkhwa",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "594f22beb9b813e84e1a83369d425232",
+      "title": "Maintenance Lead",
+      "link": "https://careers.bat.com/en/job/jhelum/maintenance-lead/1045/47672320832",
+      "location": "Jhelum, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "bd629b4ccca81a9c2cea610a0fa8ec78",
+      "title": "Key Accounts Executive - Karachi North",
+      "link": "https://careers.bat.com/en/job/karachi/key-accounts-executive-karachi-north/1045/47615186432",
       "location": "Karachi, Sindh",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "f4631d76bba3771605d726e22650c704",
+      "title": "Expression of Interest-NPI Associate Manager",
+      "link": "https://careers.bat.com/en/job/lahore/expression-of-interest-npi-associate-manager/1045/47591343424",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "1c87141d874542af294130a859143990",
+      "title": "Expression of Interest-NPI Deployment Manager",
+      "link": "https://careers.bat.com/en/job/lahore/expression-of-interest-npi-deployment-manager/1045/47591343232",
+      "location": "Lahore, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "1950aa2d8a90a9e04115d58669cffec5",
+      "title": "Civil Incharge",
+      "link": "https://careers.bat.com/en/job/jhelum/civil-incharge/1045/47474432896",
+      "location": "Jhelum, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "c6ac392e05a53fa598c2d64112bf94d4",
+      "title": "Territory Sales Manager - Rahim Yar Khan",
+      "link": "https://careers.bat.com/en/job/rahim-yar-khan/territory-sales-manager-rahim-yar-khan/1045/47186616896",
+      "location": "Rahim Yar Khan, Punjab",
       "department": "",
       "jobType": "",
       "postedAt": "",

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs/status/open?apikey=9xmcuwVUT7G1mbVPmcL25yZ74FLkAqq8",
-  "fetchedAt": "2026-12-20T13:50:01.490574+00:00",
+  "fetchedAt": "2026-12-21T17:12:55.790193+00:00",
   "state": "open",
   "jobs": [
     {
@@ -104,46 +104,6 @@
       "state": "open"
     },
     {
-      "id": "b24378d9f3d702825c2296a638f1c975",
-      "title": "Technical Lead – Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/SCcyr0UV6p/job_20261016072859_PUQO8WCE9ZTVNSTV",
-      "location": "India",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-16",
-      "state": "open"
-    },
-    {
-      "id": "2be6eb528aeef9f3c86ebfa4740b9834",
-      "title": "Solution Architect – Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/1gl8L0Y3QR/job_20261016072756_DVAA4UK50EVC9NAI",
-      "location": "India",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-16",
-      "state": "open"
-    },
-    {
-      "id": "5503301a3ac80e8f443687b9c4fcd0d2",
-      "title": "Functional Lead - Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/S8ZWKMvs3R/job_20261016072410_5BE3IXKRUWCVHZPZ",
-      "location": "India",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-16",
-      "state": "open"
-    },
-    {
-      "id": "2be641fc2a0be533022ab929cac24409",
-      "title": "Developer – Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/fsQ9gI21B9/job_20261016072151_STJ70LD9TFYPNCIB",
-      "location": "India",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-16",
-      "state": "open"
-    },
-    {
       "id": "8608a0e6fecb334c5f4c63a70cc9976c",
       "title": "Senior Devops Engineer",
       "link": "https://northbay.resumatorsite.com/apply/EVhuAcsPww/job_20261015135856_LQPG1ZAWH69BT9WB",
@@ -154,50 +114,10 @@
       "state": "open"
     },
     {
-      "id": "4896b70fae45f2e3a5c22d92a7078899",
-      "title": "Vmware Administrator",
-      "link": "https://northbay.resumatorsite.com/apply/x4WHgJ1FzE/job_20261005232306_2CBC6YYJKXK2DUU7",
-      "location": "Karachi, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-05",
-      "state": "open"
-    },
-    {
-      "id": "a859b30225ccb34438ea40156a44014e",
-      "title": "Solution Architect – Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/dOLrQqJRIB/job_20261005202826_BYYOFHVXAPBQC5IP",
-      "location": "Abu Dhabi, United Arab Emirates",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-05",
-      "state": "open"
-    },
-    {
-      "id": "4cd4437a57caa2c6e281fe8c5ff14511",
-      "title": "Functional Lead - Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/smF4mJTea7/job_20261005203951_4TV8RLGORHABGYX6",
-      "location": "Abu Dhabi, United Arab Emirates",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-05",
-      "state": "open"
-    },
-    {
-      "id": "558815d6d0ab57fa78a3508081fb0b3b",
-      "title": "Technical Lead – Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/ZZ1GFIDyWF/job_20261005204934_CFXUKE3SPBUWMI5M",
-      "location": "Abu Dhabi, United Arab Emirates",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-10-05",
-      "state": "open"
-    },
-    {
-      "id": "79e9426ed30a263c1376dd72ced2161d",
-      "title": "Developer – Microsoft Dynamics 365",
-      "link": "https://northbay.resumatorsite.com/apply/scWkWOC13E/job_20261005205814_8UU1HIUQNJ5PPDZX",
-      "location": "Abu Dhabi, United Arab Emirates",
+      "id": "f7ed1f5225ad377f2c2463f937224a0b",
+      "title": "Linux Systems Administrator",
+      "link": "https://northbay.resumatorsite.com/apply/LomUwlz3GC/job_20261005232041_LE3K2KHHJWB5P702",
+      "location": "Lahore, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-10-05",
@@ -224,20 +144,20 @@
       "state": "open"
     },
     {
-      "id": "f7ed1f5225ad377f2c2463f937224a0b",
+      "id": "477c3eeb501637204bc678947cd6dcf7",
       "title": "Linux Systems Administrator",
-      "link": "https://northbay.resumatorsite.com/apply/LomUwlz3GC/job_20261005232041_LE3K2KHHJWB5P702",
-      "location": "Lahore, Pakistan",
+      "link": "https://northbay.resumatorsite.com/apply/PFB91mFzw6/job_20261005232215_S62K8XPSS7WFSMBI",
+      "location": "Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-10-05",
       "state": "open"
     },
     {
-      "id": "477c3eeb501637204bc678947cd6dcf7",
-      "title": "Linux Systems Administrator",
-      "link": "https://northbay.resumatorsite.com/apply/PFB91mFzw6/job_20261005232215_S62K8XPSS7WFSMBI",
-      "location": "Islamabad, Pakistan",
+      "id": "4896b70fae45f2e3a5c22d92a7078899",
+      "title": "Vmware Administrator",
+      "link": "https://northbay.resumatorsite.com/apply/x4WHgJ1FzE/job_20261005232306_2CBC6YYJKXK2DUU7",
+      "location": "Karachi, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-10-05",
@@ -324,16 +244,6 @@
       "state": "open"
     },
     {
-      "id": "477c09f7730e69b874da5f39a97657f6",
-      "title": "SecOps Security Engineer (L3) – Check Point, Palo Alto & Fortinet firewalls",
-      "link": "https://northbay.resumatorsite.com/apply/9jFN0p7wpn/job_20260925120437_ST9IAYQF8HZKDK7W",
-      "location": "Lahore, Pakistan",
-      "department": "Infrastructure",
-      "jobType": "Full Time",
-      "postedAt": "2026-09-25",
-      "state": "open"
-    },
-    {
       "id": "33ae31f6e9c3dea969840616a3462495",
       "title": "SecOps Security Engineer (L3) – Check Point, Palo Alto & Fortinet firewalls",
       "link": "https://northbay.resumatorsite.com/apply/vdwhD1IUNb/job_20260925121103_JFUAUUZINT3ZFERW",
@@ -354,6 +264,26 @@
       "state": "open"
     },
     {
+      "id": "477c09f7730e69b874da5f39a97657f6",
+      "title": "SecOps Security Engineer (L3) – Check Point, Palo Alto & Fortinet firewalls",
+      "link": "https://northbay.resumatorsite.com/apply/9jFN0p7wpn/job_20260925120437_ST9IAYQF8HZKDK7W",
+      "location": "Lahore, Pakistan",
+      "department": "Infrastructure",
+      "jobType": "Full Time",
+      "postedAt": "2026-09-25",
+      "state": "open"
+    },
+    {
+      "id": "3d9ff0fc96890b2feb5e43b187b28676",
+      "title": "Lead Full-Stack Engineer – AI Product Development",
+      "link": "https://northbay.resumatorsite.com/apply/zxcsJIWO1k/job_20260922145844_XL7J6A73O6HDMDLP",
+      "location": "Lahore, Pakistan",
+      "department": "Development Team",
+      "jobType": "Full Time",
+      "postedAt": "2026-09-22",
+      "state": "open"
+    },
+    {
       "id": "202c269dc09a0f75728a89d7deb0eca7",
       "title": "Lead Full-Stack Engineer – AI Product Development",
       "link": "https://northbay.resumatorsite.com/apply/e3XIOjob77/job_20260922150622_6YU2UTPMEU3SZBTY",
@@ -368,16 +298,6 @@
       "title": "Lead Full-Stack Engineer – AI Product Development",
       "link": "https://northbay.resumatorsite.com/apply/birWc6hAtS/job_20260922150557_BDHROWB3N4CWZFRU",
       "location": "Karachi, Pakistan",
-      "department": "Development Team",
-      "jobType": "Full Time",
-      "postedAt": "2026-09-22",
-      "state": "open"
-    },
-    {
-      "id": "3d9ff0fc96890b2feb5e43b187b28676",
-      "title": "Lead Full-Stack Engineer – AI Product Development",
-      "link": "https://northbay.resumatorsite.com/apply/zxcsJIWO1k/job_20260922145844_XL7J6A73O6HDMDLP",
-      "location": "Lahore, Pakistan",
       "department": "Development Team",
       "jobType": "Full Time",
       "postedAt": "2026-09-22",
@@ -404,16 +324,6 @@
       "state": "open"
     },
     {
-      "id": "c8e970a9dd425d6fa0e2d85b481475a4",
-      "title": "NLP Engineer",
-      "link": "https://northbay.resumatorsite.com/apply/rLgSvELRLe/job_20260915132320_RP173TFCOSCZHP3U",
-      "location": "Abu Dhabi, United Arab Emirates",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-09-15",
-      "state": "open"
-    },
-    {
       "id": "cfe682cb18b5c51ba3e3883c9faa5018",
       "title": "Senior Full Stack Engineer",
       "link": "https://northbay.resumatorsite.com/apply/c0RKPxYOrR/job_20260915131613_ELXQ0NCB546ELVPX",
@@ -434,20 +344,20 @@
       "state": "open"
     },
     {
-      "id": "e46167221f74e0d98f233d302cfca5ec",
+      "id": "7d5c69a6e3ebf054535a536b9243e939",
       "title": "Senior Full Stack Engineer",
-      "link": "https://northbay.resumatorsite.com/apply/ZSvYg2vmrb/job_20260914084734_3BRZAJCKE7OWVRGM",
-      "location": "Lahore, Pakistan",
+      "link": "https://northbay.resumatorsite.com/apply/4hagc4c2PR/job_20260914085335_M0CPMBQP9URORLPT",
+      "location": "Karachi, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-09-14",
       "state": "open"
     },
     {
-      "id": "7d5c69a6e3ebf054535a536b9243e939",
+      "id": "e46167221f74e0d98f233d302cfca5ec",
       "title": "Senior Full Stack Engineer",
-      "link": "https://northbay.resumatorsite.com/apply/4hagc4c2PR/job_20260914085335_M0CPMBQP9URORLPT",
-      "location": "Karachi, Pakistan",
+      "link": "https://northbay.resumatorsite.com/apply/ZSvYg2vmrb/job_20260914084734_3BRZAJCKE7OWVRGM",
+      "location": "Lahore, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-09-14",
@@ -524,20 +434,20 @@
       "state": "open"
     },
     {
-      "id": "065245fc5add4ef1312a696e66078ca8",
-      "title": "QA Automation Engineer – GenAI",
-      "link": "https://northbay.resumatorsite.com/apply/QXusI0XwBc/job_20260702123407_I4ADQ8UWILEDEIYQ",
-      "location": "Abu Dhabi, United Arab Emirates",
+      "id": "aaae18978e788697e6f4450451cb4cf7",
+      "title": "QA Automation Engineer - GenAI",
+      "link": "https://northbay.resumatorsite.com/apply/nyKVjw6bkk/job_20260702122725_PPW0GDBJ906PWNLU",
+      "location": "Abu Dhabi, United States",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-07-02",
       "state": "open"
     },
     {
-      "id": "aaae18978e788697e6f4450451cb4cf7",
-      "title": "QA Automation Engineer - GenAI",
-      "link": "https://northbay.resumatorsite.com/apply/nyKVjw6bkk/job_20260702122725_PPW0GDBJ906PWNLU",
-      "location": "Abu Dhabi, United States",
+      "id": "065245fc5add4ef1312a696e66078ca8",
+      "title": "QA Automation Engineer – GenAI",
+      "link": "https://northbay.resumatorsite.com/apply/QXusI0XwBc/job_20260702123407_I4ADQ8UWILEDEIYQ",
+      "location": "Abu Dhabi, United Arab Emirates",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-07-02",
@@ -584,6 +494,16 @@
       "state": "open"
     },
     {
+      "id": "0ead1ae8db278cc14a1cdfe6fc7eec61",
+      "title": "Front-End Web Developer (React + Azure)",
+      "link": "https://northbay.resumatorsite.com/apply/8cdmZjtSlh/job_20260409103304_WCCYMJS03UUOROX3",
+      "location": "Karachi, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-04-09",
+      "state": "open"
+    },
+    {
       "id": "64183324fbd7ec05aa1a2f569a0067a1",
       "title": "Front-End Web Developer (React + Azure)",
       "link": "https://northbay.resumatorsite.com/apply/rhPVwOpfHv/job_20260409102959_XWI8CWBHOE7Q5LVC",
@@ -598,16 +518,6 @@
       "title": "Front-End Web Developer (React + Azure)",
       "link": "https://northbay.resumatorsite.com/apply/r0nkSCt3lx/job_20260409102336_TELICWL2NJXLB8AO",
       "location": "Lahore, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-04-09",
-      "state": "open"
-    },
-    {
-      "id": "0ead1ae8db278cc14a1cdfe6fc7eec61",
-      "title": "Front-End Web Developer (React + Azure)",
-      "link": "https://northbay.resumatorsite.com/apply/8cdmZjtSlh/job_20260409103304_WCCYMJS03UUOROX3",
-      "location": "Karachi, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-04-09",

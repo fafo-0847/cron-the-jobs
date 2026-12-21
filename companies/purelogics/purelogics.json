@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://hiring.purelogics.com/careers",
-  "fetchedAt": "2026-12-20T13:50:57.438391+00:00",
+  "fetchedAt": "2026-12-21T17:13:12.078970+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "5aafd526a10d01377906d34a60d29dda",
+      "title": "Forward Deployed Engineer",
+      "link": "https://hiring.purelogics.com/careers/job/2299",
+      "location": "Lahore",
+      "department": "Development",
+      "jobType": "Full Time, Onsite",
+      "postedAt": "2026-12-21T12:48:06.051186",
+      "state": "open"
+    },
     {
       "id": "e545741e4afd4066c1a112aa680693b9",
       "title": "Sr. Account Executive (Sales)",
@@ -104,16 +114,6 @@
       "state": "open"
     },
     {
-      "id": "f4e5ab31d6042172773e45a03559c9f1",
-      "title": "Government Contracts / Proposal Lead",
-      "link": "https://hiring.purelogics.com/careers/job/2277",
-      "location": "Lahore",
-      "department": "RFP",
-      "jobType": "Full Time, Onsite",
-      "postedAt": "2026-11-05T10:12:38.044063",
-      "state": "open"
-    },
-    {
       "id": "892cc820867afb59fc0ea58215c57684",
       "title": "Sales Development Representative (SDR)",
       "link": "https://hiring.purelogics.com/careers/job/2275",
@@ -121,16 +121,6 @@
       "department": "Sales Development Representatives",
       "jobType": "Full Time, Onsite",
       "postedAt": "2026-11-05T10:12:28.286410",
-      "state": "open"
-    },
-    {
-      "id": "077bad0c3cd173688a65bba3a1e318b0",
-      "title": "International Recruitment Growth Specialist (BD Focused)",
-      "link": "https://hiring.purelogics.com/careers/job/2274",
-      "location": "Lahore",
-      "department": "Recruitment",
-      "jobType": "Full Time, Onsite",
-      "postedAt": "2026-11-05T09:41:40.284004",
       "state": "open"
     },
     {
@@ -151,16 +141,6 @@
       "department": "Marketing / Social Media",
       "jobType": "Full Time, Onsite",
       "postedAt": "2026-10-20T10:47:25.518238",
-      "state": "open"
-    },
-    {
-      "id": "d5ebf50da107a009c398d27b2aaa5421",
-      "title": "Product Analytics Lead",
-      "link": "https://hiring.purelogics.com/careers/job/2259",
-      "location": "Lahore",
-      "department": "Product Management",
-      "jobType": "Full Time, Onsite",
-      "postedAt": "2026-10-15T09:08:36.461085",
       "state": "open"
     }
   ]

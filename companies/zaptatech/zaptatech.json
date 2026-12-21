@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://career.zaptatech.com",
-  "fetchedAt": "2026-12-19T13:38:56.800437+00:00",
+  "fetchedAt": "2026-12-21T17:16:31.706578+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "2b9bf71d006fa5969582ec62ab7223d0",
+      "title": "Marketing Executive",
+      "link": "https://career.zaptatech.com/job-detail/marketing-executive",
+      "location": "ZAPTA Technologies Private Limited- Lahore",
+      "department": "Content Editor",
+      "jobType": "",
+      "postedAt": "21/12/2026",
+      "state": "open"
+    },
     {
       "id": "3a48755383aafcf365e4b8e543b84c47",
       "title": "Cold Caller",
@@ -20,7 +30,7 @@
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "HR Executive",
       "jobType": "",
-      "postedAt": "16/12/2026",
+      "postedAt": "21/12/2026",
       "state": "open"
     },
     {
@@ -60,7 +70,7 @@
       "location": "ZAPTA Technologies Private Limited- Lahore",
       "department": "Marketing",
       "jobType": "",
-      "postedAt": "18/12/2026",
+      "postedAt": "21/12/2026",
       "state": "open"
     }
   ]

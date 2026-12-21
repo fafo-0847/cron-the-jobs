@@ -1,18 +1,8 @@
 {
   "sourceUrl": "https://retailo.zohorecruit.com/jobs/Careers",
-  "fetchedAt": "2026-12-20T13:51:13.971707+00:00",
+  "fetchedAt": "2026-12-21T17:13:30.394240+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "fa32acd02e22ceae2f8c77697268f62a",
-      "title": "Full Stack Developer",
-      "link": "https://retailo.zohorecruit.com/jobs/Careers/605534000021401123/Full-Stack-Developer?source=CareerSite",
-      "location": "Islamabad, Punjab, Pakistan",
-      "department": "",
-      "jobType": "Full time",
-      "postedAt": "04/24/2025",
-      "state": "open"
-    },
     {
       "id": "336e8a42c01462f43aa204575f2c5d5e",
       "title": "Junior Accountant",
@@ -21,6 +11,16 @@
       "department": "",
       "jobType": "Full time",
       "postedAt": "07/07/2025",
+      "state": "open"
+    },
+    {
+      "id": "fa32acd02e22ceae2f8c77697268f62a",
+      "title": "Full Stack Developer",
+      "link": "https://retailo.zohorecruit.com/jobs/Careers/605534000021401123/Full-Stack-Developer?source=CareerSite",
+      "location": "Islamabad, Punjab, Pakistan",
+      "department": "",
+      "jobType": "Full time",
+      "postedAt": "04/24/2025",
       "state": "open"
     },
     {

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-20T13:49:50.615288+00:00",
+  "fetchedAt": "2026-12-21T17:12:46.622163+00:00",
   "state": "open",
   "jobs": [
     {
@@ -90,7 +90,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8859572002",
       "location": "Remote - Islamabad & Lahore",
       "department": "Customer Support (CSP)",
-      "postedAt": "2026-12-17T02:18:42-05:00",
+      "postedAt": "2026-12-21T03:03:30-05:00",
       "state": "open"
     },
     {
@@ -418,6 +418,15 @@
       "state": "open"
     },
     {
+      "id": "b2e722c40cb96c21d002c6e9e8716419",
+      "title": "Manufacture Quality Engineer",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8970646002",
+      "location": "Taiwan - Remote",
+      "department": "Hardware Engineering",
+      "postedAt": "2026-12-20T23:27:23-05:00",
+      "state": "open"
+    },
+    {
       "id": "e279f8bfa954eee197b149fdc643c49a",
       "title": "Senior Manager, People Operations",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8372647002",
@@ -712,15 +721,6 @@
       "location": "Mexico City - Hybrid",
       "department": "MM Emerging Sales",
       "postedAt": "2026-11-19T15:32:39-05:00",
-      "state": "open"
-    },
-    {
-      "id": "81d6f650d9d77daf0fa0210f3d63864a",
-      "title": "Technical Program Analyst II",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8978288002",
-      "location": "Pakistan - Remote",
-      "department": "Post Sale Operations",
-      "postedAt": "2026-12-16T10:16:10-05:00",
       "state": "open"
     },
     {

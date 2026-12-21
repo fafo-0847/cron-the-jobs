@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://next.invozone.com/jobs",
-  "fetchedAt": "2026-12-20T13:48:37.232439+00:00",
+  "fetchedAt": "2026-12-21T17:11:58.621237+00:00",
   "state": "open",
   "jobs": [
     {
@@ -15,13 +15,24 @@
       "state": "open"
     },
     {
+      "id": "9394919dc2e397d1b2e0633a70a87312",
+      "title": "Payment Solutions Architect",
+      "link": "https://next.invozone.com/jobs",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "postedAt": "4 hours ago",
+      "closingDate": "",
+      "state": "open"
+    },
+    {
       "id": "282a65223db578f2fd64a8fbea84e161",
       "title": "Technical CV Writer",
       "link": "https://next.invozone.com/jobs",
       "location": "",
       "department": "BD Fast Sales - IZ",
       "jobType": "",
-      "postedAt": "5 days ago",
+      "postedAt": "1 week ago",
       "closingDate": "",
       "state": "open"
     },
@@ -37,8 +48,8 @@
       "state": "open"
     },
     {
-      "id": "769d3e37d6f27522fc3ef89a1d3396a6",
-      "title": "Community Engagement Manager",
+      "id": "48557f26007fab756ba78354c51c2f19",
+      "title": "Reddit Expert/Community Manager",
       "link": "https://next.invozone.com/jobs",
       "location": "Lahore",
       "department": "Marketing - IZ",
