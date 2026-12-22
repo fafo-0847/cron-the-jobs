@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://careers.clarivate.com/c/technology-jobs",
-  "fetchedAt": "2026-12-21T17:09:44.905698+00:00",
+  "fetchedAt": "2026-12-22T15:17:29.691476+00:00",
   "state": "open",
   "jobs": [
     {
@@ -114,6 +114,17 @@
       "state": "open"
     },
     {
+      "id": "04665f964ad3affda4f0bcefe160eb04",
+      "title": "Principal Enterprise Architect",
+      "link": "https://careers.clarivate.com/job/JREQ136830/Principal-Enterprise-Architect",
+      "location": "",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136830",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "75197a2ab3c006f3491343f102fe4d92",
       "title": "Lead Release Manager",
       "link": "https://careers.clarivate.com/job/JREQ136831/Lead-Release-Manager",
@@ -125,13 +136,35 @@
       "state": "open"
     },
     {
-      "id": "04665f964ad3affda4f0bcefe160eb04",
-      "title": "Principal Enterprise Architect",
-      "link": "https://careers.clarivate.com/job/JREQ136830/Principal-Enterprise-Architect",
+      "id": "a8a50f4675f14d4c1483cb707a3a37f7",
+      "title": "Senior Director, Software Engineering-  Annuities",
+      "link": "https://careers.clarivate.com/job/JREQ137111/Senior-Director-Software-Engineering-Annuities",
       "location": "",
+      "department": "Intellectual Property",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ137111",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "356be21c782b40b5d6b85b9485112f04",
+      "title": "Senior Cloud Operations Engineer",
+      "link": "https://careers.clarivate.com/job/JREQ136638/Senior-Cloud-Operations-Engineer",
+      "location": "Barcelona, Spain",
       "department": "IT Services",
       "jobType": "Hybrid",
-      "jobCode": "JREQ136830",
+      "jobCode": "JREQ136638",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "81fb065206a044daee981863224d8737",
+      "title": "Lead Software Engineer(Workday)",
+      "link": "https://careers.clarivate.com/job/JREQ136020/Lead-Software-Engineer-Workday",
+      "location": "Karnātaka, India",
+      "department": "IT Services",
+      "jobType": "Hybrid",
+      "jobCode": "JREQ136020",
       "postedAt": "",
       "state": "open"
     },
@@ -180,17 +213,6 @@
       "state": "open"
     },
     {
-      "id": "e2a576d8cfff3b80755115e4f1337a5a",
-      "title": "Technical Architect (ServiceNow)",
-      "link": "https://careers.clarivate.com/job/JREQ136335/Technical-Architect-ServiceNow",
-      "location": "Noida, Uttar Pradesh, India",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136335",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "7b6e842f2f3bea8a12432d109b4bc303",
       "title": "Lead Software Engineer (Salesforce)",
       "link": "https://careers.clarivate.com/job/JREQ136809/Lead-Software-Engineer-Salesforce",
@@ -231,17 +253,6 @@
       "department": "Academia & Government",
       "jobType": "Hybrid",
       "jobCode": "JREQ137202",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "81fb065206a044daee981863224d8737",
-      "title": "Lead Software Engineer(Workday)",
-      "link": "https://careers.clarivate.com/job/JREQ136020/Lead-Software-Engineer-Workday",
-      "location": "Karnātaka, India",
-      "department": "IT Services",
-      "jobType": "Hybrid",
-      "jobCode": "JREQ136020",
       "postedAt": "",
       "state": "open"
     }

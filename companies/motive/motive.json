@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-21T17:12:46.622163+00:00",
+  "fetchedAt": "2026-12-22T15:20:53.687414+00:00",
   "state": "open",
   "jobs": [
     {
@@ -184,6 +184,15 @@
       "state": "open"
     },
     {
+      "id": "0e84fa53f2f81a4af2a5bc00bf93a946",
+      "title": "Workforce Associate Analyst",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8988352002",
+      "location": "Hybrid - Islamabad & Lahore",
+      "department": "Customer Support (CSP)",
+      "postedAt": "2026-12-22T06:37:04-05:00",
+      "state": "open"
+    },
+    {
       "id": "df7694b59089d69d21eb2be42f47ecc5",
       "title": "Role Readiness Specialist (Onboarding)",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8615936002",
@@ -289,6 +298,15 @@
       "location": "Hybrid - San Francisco, California",
       "department": "Financial Products Product",
       "postedAt": "2026-11-16T13:23:43-05:00",
+      "state": "open"
+    },
+    {
+      "id": "df8c9456a9284cb28ec27786966b06ed",
+      "title": "Financial Product Specialist II (ENT)",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8939035002",
+      "location": "Pakistan - Remote",
+      "department": "Financial Products S&M",
+      "postedAt": "2026-12-22T03:25:02-05:00",
       "state": "open"
     },
     {
@@ -441,7 +459,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8502748002",
       "location": "United States - Remote",
       "department": "HR",
-      "postedAt": "2026-11-18T03:00:50-05:00",
+      "postedAt": "2026-12-21T18:21:46-05:00",
       "state": "open"
     },
     {
@@ -450,7 +468,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8943405002",
       "location": "Canada - Remote",
       "department": "HR",
-      "postedAt": "2026-11-18T03:05:00-05:00",
+      "postedAt": "2026-12-21T18:23:14-05:00",
       "state": "open"
     },
     {
@@ -652,15 +670,6 @@
       "state": "open"
     },
     {
-      "id": "432f3932903f573f476ff54c13bc08e6",
-      "title": "VP, Product Marketing",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8934417002",
-      "location": "United States - Remote",
-      "department": "Marketing",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "f2026d3569309ac6193ed47b5f24d670",
       "title": "Product Marketing Lead, Competitive Intelligence ",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8935281002",
@@ -855,7 +864,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8864587002",
       "location": "Canada - Remote",
       "department": "Sales Canada",
-      "postedAt": "2026-11-23T18:13:11-05:00",
+      "postedAt": "2026-12-21T18:31:13-05:00",
       "state": "open"
     },
     {
@@ -882,7 +891,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8895819002",
       "location": "Canada - Remote",
       "department": "Sales Canada",
-      "postedAt": "2026-11-19T15:33:39-05:00",
+      "postedAt": "2026-12-21T18:31:13-05:00",
       "state": "open"
     },
     {
@@ -1165,15 +1174,6 @@
       "state": "open"
     },
     {
-      "id": "4456f3239af674d7676a65dc263fbb65",
-      "title": "Regional Vice President, Strategic West Sales",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8811243002",
-      "location": "United States - Remote",
-      "department": "Sales Strategic",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "0e9a048b47b11092657716a1f2b921a1",
       "title": "Mid-Market Account Executive, Networks",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8912734002",
@@ -1215,7 +1215,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8923863002",
       "location": "Hybrid - Toronto",
       "department": "SDR Canada",
-      "postedAt": "2026-12-11T12:31:33-05:00",
+      "postedAt": "2026-12-21T15:14:59-05:00",
       "state": "open"
     },
     {

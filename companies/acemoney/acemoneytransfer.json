@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://acemoneytransfer.applytojob.com/apply",
-  "fetchedAt": "2026-12-21T17:08:50.144838+00:00",
+  "fetchedAt": "2026-12-22T15:16:27.332856+00:00",
   "state": "open",
   "jobs": [
     {
@@ -84,16 +84,6 @@
       "state": "open"
     },
     {
-      "id": "cceac446748d3199b29fadc03a657bf4",
-      "title": "Lead — Commercial Finance & FP&A",
-      "link": "https://acemoneytransfer.applytojob.com/apply/37Jw0cruMR/Lead-Commercial-Finance-FPA",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "Accounts & Finance",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "510e0456468dc70d4a10714b0d8fb8c2",
       "title": "Officer – Financial Crime Systems",
       "link": "https://acemoneytransfer.applytojob.com/apply/wyiX2DVnZ2/Officer-Financial-Crime-Systems",
@@ -109,6 +99,16 @@
       "link": "https://acemoneytransfer.applytojob.com/apply/OIN47mR8H4/Product-Owner",
       "location": "Lahore, Punjab, Pakistan",
       "department": "Product",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "96e935485a177669eda9b67cbfd62552",
+      "title": "Receptionist",
+      "link": "https://acemoneytransfer.applytojob.com/apply/hMJo1TwgR6/Receptionist",
+      "location": "Lahore, Punjab, Pakistan",
+      "department": "Administration",
       "jobType": "",
       "postedAt": "",
       "state": "open"

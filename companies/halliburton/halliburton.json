@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.halliburton.com/category/engineering-science-technology-jobs/543/8646032/1",
-  "fetchedAt": "2026-12-21T17:11:10.246574+00:00",
+  "fetchedAt": "2026-12-22T15:19:32.258246+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "315a55258f43e09732f4f2c66ba81b78",
+      "title": "Field Professional Logging & Perforating",
+      "link": "https://careers.halliburton.com/job/perth/field-professional-logging-and-perforating/543/104925945904",
+      "location": "Perth, Western Australia , Australia",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "601db4d79852d7e26b3530b3b0f4cc92",
       "title": "ROC INSITE Specialist -SDL",
@@ -209,16 +219,6 @@
       "link": "https://careers.halliburton.com/job/houston/technologist-laboratory-senior-senior-principal-213663/543/104321428992",
       "location": "Houston, TX , United States",
       "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "c963ccf7cfaa199b209afe099b5307bf",
-      "title": "BR-Macaé-CONSULTOR DE MANUTENÇÃO JUNIOR [IEM]",
-      "link": "https://careers.halliburton.com/job/macae/br-macae-consultor-de-manutencao-junior-iem/543/104304892416",
-      "location": "Macaé, Rio de Janeiro , Brazil",
-      "department": "Engineering/Science/Technology|Maintenance",
       "jobType": "",
       "postedAt": "",
       "state": "open"
@@ -1038,16 +1038,6 @@
       "title": "Kuwait-Ahmadi: Technical Professional-GBA",
       "link": "https://careers.halliburton.com/job/al-ahmadi/kuwait-ahmadi-technical-professional-gba/543/92878864720",
       "location": "Al Ahmadi, Al Aḩmadī , Kuwait",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "772a45b133b30158becc879eda392989",
-      "title": "Mid-Level Java Developer",
-      "link": "https://careers.halliburton.com/job/abingdon/mid-level-java-developer/543/95713367280",
-      "location": "Abingdon, Oxfordshire, England , United Kingdom",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",

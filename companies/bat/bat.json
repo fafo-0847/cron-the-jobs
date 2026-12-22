@@ -1,9 +1,39 @@
 {
   "sourceUrl": "https://careers.bat.com/en/search-jobs/Pakistan/1045/2/1168579/30/70/50/2",
-  "fetchedAt": "2026-12-21T17:09:24.653410+00:00",
+  "fetchedAt": "2026-12-22T15:17:04.661150+00:00",
   "state": "open",
   "jobs": [
     {
+      "id": "36d6a20f38a005da6f7ac3efc6e25f12",
+      "title": "Team Lead - SMD",
+      "link": "https://careers.bat.com/en/job/jhelum/team-lead-smd/1045/47981726592",
+      "location": "Jhelum, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "dd66dc8154010ba1de23ab210598c793",
+      "title": "Team Lead - SMD",
+      "link": "https://careers.bat.com/en/job/jhelum/team-lead-smd/1045/47981726400",
+      "location": "Jhelum, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "421f7cce4859861ad79106557d32adc3",
+      "title": "Territory Sales Manager - Khairpur",
+      "link": "https://careers.bat.com/en/job/khairpur/territory-sales-manager-khairpur/1045/47980636352",
+      "location": "Khairpur, Sindh",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
       "id": "237f026064d02659f17960c1703fc1cd",
       "title": "Territory Sales Manager - Gwadar",
       "link": "https://careers.bat.com/en/job/quetta/territory-sales-manager-gwadar/1045/47953999936",
@@ -74,19 +104,9 @@
       "state": "open"
     },
     {
-      "id": "1c87141d874542af294130a859143990",
-      "title": "Expression of Interest-NPI Deployment Manager",
-      "link": "https://careers.bat.com/en/job/lahore/expression-of-interest-npi-deployment-manager/1045/47591343232",
-      "location": "Lahore, Punjab",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "1950aa2d8a90a9e04115d58669cffec5",
-      "title": "Civil Incharge",
-      "link": "https://careers.bat.com/en/job/jhelum/civil-incharge/1045/47474432896",
+      "id": "36d6a20f38a005da6f7ac3efc6e25f12",
+      "title": "Team Lead - SMD",
+      "link": "https://careers.bat.com/en/job/jhelum/team-lead-smd/1045/47981726592",
       "location": "Jhelum, Punjab",
       "department": "",
       "jobType": "",
@@ -94,10 +114,20 @@
       "state": "open"
     },
     {
-      "id": "c6ac392e05a53fa598c2d64112bf94d4",
-      "title": "Territory Sales Manager - Rahim Yar Khan",
-      "link": "https://careers.bat.com/en/job/rahim-yar-khan/territory-sales-manager-rahim-yar-khan/1045/47186616896",
-      "location": "Rahim Yar Khan, Punjab",
+      "id": "dd66dc8154010ba1de23ab210598c793",
+      "title": "Team Lead - SMD",
+      "link": "https://careers.bat.com/en/job/jhelum/team-lead-smd/1045/47981726400",
+      "location": "Jhelum, Punjab",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "421f7cce4859861ad79106557d32adc3",
+      "title": "Territory Sales Manager - Khairpur",
+      "link": "https://careers.bat.com/en/job/khairpur/territory-sales-manager-khairpur/1045/47980636352",
+      "location": "Khairpur, Sindh",
       "department": "",
       "jobType": "",
       "postedAt": "",
@@ -168,36 +198,6 @@
       "title": "Expression of Interest-NPI Associate Manager",
       "link": "https://careers.bat.com/en/job/lahore/expression-of-interest-npi-associate-manager/1045/47591343424",
       "location": "Lahore, Punjab",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "1c87141d874542af294130a859143990",
-      "title": "Expression of Interest-NPI Deployment Manager",
-      "link": "https://careers.bat.com/en/job/lahore/expression-of-interest-npi-deployment-manager/1045/47591343232",
-      "location": "Lahore, Punjab",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "1950aa2d8a90a9e04115d58669cffec5",
-      "title": "Civil Incharge",
-      "link": "https://careers.bat.com/en/job/jhelum/civil-incharge/1045/47474432896",
-      "location": "Jhelum, Punjab",
-      "department": "",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "c6ac392e05a53fa598c2d64112bf94d4",
-      "title": "Territory Sales Manager - Rahim Yar Khan",
-      "link": "https://careers.bat.com/en/job/rahim-yar-khan/territory-sales-manager-rahim-yar-khan/1045/47186616896",
-      "location": "Rahim Yar Khan, Punjab",
       "department": "",
       "jobType": "",
       "postedAt": "",

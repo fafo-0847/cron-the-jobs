@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-21T17:10:39.310943+00:00",
+  "fetchedAt": "2026-12-22T15:18:54.619949+00:00",
   "state": "open",
   "jobs": [
     {
@@ -89,19 +89,6 @@
       "department": "Mena Region",
       "jobType": "Full-time",
       "postedAt": "2026-12-17",
-      "state": "open",
-      "experience": "",
-      "education": "",
-      "isRemote": false
-    },
-    {
-      "id": "bf540833154632b59b3a8c8181cb5efc",
-      "title": "Devsinc Future Sync - 3rd Cohort",
-      "link": "https://apply.workable.com/j/F0655E22F8",
-      "location": "Lahore, Pakistan",
-      "department": "Human Assets",
-      "jobType": "",
-      "postedAt": "2026-10-09",
       "state": "open",
       "experience": "",
       "education": "",
@@ -446,8 +433,8 @@
       "isRemote": false
     },
     {
-      "id": "ce0dc8c5a7bfc1fad2766b6837a8940a",
-      "title": "Video Editor",
+      "id": "6d1dcf20d0c6edaf2c895326e8a2f430",
+      "title": "Video Editor & Videographer",
       "link": "https://apply.workable.com/j/7D7CD3E7DC",
       "location": "Lahore, Pakistan",
       "department": "CEO Office",
