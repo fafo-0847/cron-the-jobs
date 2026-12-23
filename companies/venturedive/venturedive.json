@@ -1,28 +1,8 @@
 {
   "sourceUrl": "https://venturedive.applytojob.com/apply/#alljobs",
-  "fetchedAt": "2026-12-22T15:24:24.651681+00:00",
+  "fetchedAt": "2026-12-23T15:15:03.311021+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "600ea118434e9a919887a016da0e564b",
-      "title": "BI Intern - CM IT",
-      "link": "https://venturedive.applytojob.com/apply/RrAWkQsFDc/BI-Intern-CM-IT",
-      "location": "Pakistan",
-      "department": "General",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "a2f4815ee5d95dd7c7f6df2d0830b214",
-      "title": "Data Intern - CMIT",
-      "link": "https://venturedive.applytojob.com/apply/4QIHcUlEQX/Data-Intern-CMIT",
-      "location": "Pakistan",
-      "department": "General",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
     {
       "id": "69fd1960e2201a63a9721e914c42f4ce",
       "title": "Senior Data Architect",

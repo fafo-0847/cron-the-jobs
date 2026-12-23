@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-22T15:21:27.070777+00:00",
+  "fetchedAt": "2026-12-23T15:12:15.275876+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "9c48c31d39092796309334ef11df3410",
+      "title": "Associate Vice President - Fraud Risk Data Analytics",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/988",
+      "location": "United Arab Emirates",
+      "department": "",
+      "jobType": "",
+      "postedAt": "2026-12-23",
+      "state": "open"
+    },
     {
       "id": "0141ffcae7258bdaa22599a6d18dd42c",
       "title": "Vice President & Partnership Lead, E-Commerce",
@@ -118,16 +128,6 @@
       "title": "Command Centre Lead",
       "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/626",
       "location": "RAK HQ - 2nd Floor",
-      "department": "",
-      "jobType": "",
-      "postedAt": "2026-12-04",
-      "state": "open"
-    },
-    {
-      "id": "7af7d0c0431f00a2dc61fe8dd33c6e43",
-      "title": "Assistant Manager - Credit Policy & MIS",
-      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/929",
-      "location": "RAKBANK Corporate Office Dubai",
       "department": "",
       "jobType": "",
       "postedAt": "2026-12-04",

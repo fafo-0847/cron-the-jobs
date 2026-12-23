@@ -1,8 +1,38 @@
 {
   "sourceUrl": "https://careers.halliburton.com/category/engineering-science-technology-jobs/543/8646032/1",
-  "fetchedAt": "2026-12-22T15:19:32.258246+00:00",
+  "fetchedAt": "2026-12-23T15:10:31.067611+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "3962068950214d82d4b1a9b3697abb05",
+      "title": "Field Professional- Directional Drilling- I/ II/ Senior",
+      "link": "https://careers.halliburton.com/job/mumbai/field-professional-directional-drilling-i-ii-senior/543/104959928960",
+      "location": "Mumbai, Maharashtra , India",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "82d24a14c9b5f65ae4171202446150b0",
+      "title": "Brazil-RJ-Macaé: Directional Driller - Sperry Drilling Svcs",
+      "link": "https://careers.halliburton.com/job/rio-de-janeiro/brazil-rj-macae-directional-driller-sperry-drilling-svcs/543/104935414128",
+      "location": "Rio de Janeiro, Rio de Janeiro , Brazil",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "7badfa8b4e50ead9297cfe09c79b9bd9",
+      "title": "Tech Prof-Completions, Principal - Aberdeen",
+      "link": "https://careers.halliburton.com/job/aberdeen/tech-prof-completions-principal-aberdeen/543/100304748272",
+      "location": "Aberdeen, Scotland , United Kingdom",
+      "department": "Engineering/Science/Technology",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "315a55258f43e09732f4f2c66ba81b78",
       "title": "Field Professional Logging & Perforating",
@@ -354,16 +384,6 @@
       "state": "open"
     },
     {
-      "id": "18ce55ea9046b54651aa363896f0935d",
-      "title": "Wireline Engineer",
-      "link": "https://careers.halliburton.com/job/khobar/wireline-engineer/543/104028583280",
-      "location": "31952, Al Khobar, Saudi Arabia , Saudi Arabia",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
       "id": "ddc662cd803dd40811cf66acb69432c3",
       "title": "Budget Plan Advisor",
       "link": "https://careers.halliburton.com/job/basra/budget-plan-advisor/543/103810825584",
@@ -518,16 +538,6 @@
       "title": "Early Career Software Developer - Landmark",
       "link": "https://careers.halliburton.com/job/calgary/early-career-software-developer-landmark/543/102957042288",
       "location": "Calgary, Alberta , Canada",
-      "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "2abb661d716f892c03c206ae2a05da55",
-      "title": "Customer Success Leader",
-      "link": "https://careers.halliburton.com/job/odessa/customer-success-leader/543/102945550176",
-      "location": "Odessa, TX , United States",
       "department": "Engineering/Science/Technology",
       "jobType": "",
       "postedAt": "",
@@ -1129,16 +1139,6 @@
       "link": "https://careers.halliburton.com/job/houston/senior-architect-landmark/543/94330336928",
       "location": "Houston, TX , United States",
       "department": "Engineering/Science/Technology",
-      "jobType": "",
-      "postedAt": "",
-      "state": "open"
-    },
-    {
-      "id": "6e1ccbbce436dd2b32af65c1a24a9f52",
-      "title": "Reliability Engineer-IIoT & Connected Assets",
-      "link": "https://careers.halliburton.com/job/houston/reliability-engineer-iiot-and-connected-assets/543/97523527632",
-      "location": "Houston, TX , United States",
-      "department": "Engineering/Science/Technology|Maintenance",
       "jobType": "",
       "postedAt": "",
       "state": "open"

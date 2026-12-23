@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.trafilea.com/careers-2/",
-  "fetchedAt": "2026-12-22T15:24:12.887557+00:00",
+  "fetchedAt": "2026-12-23T15:14:52.017459+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "4d0bff28c9c17067f0d6bc635f5cb80e",
+      "title": "Shopify Expert",
+      "link": "",
+      "location": "",
+      "department": "",
+      "jobType": "Remote job",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "bb829ffe56be2e76dce519600b405a61",
       "title": "Security Engineer",

@@ -1,36 +1,46 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-22T15:17:40.487889+00:00",
+  "fetchedAt": "2026-12-23T15:09:14.121447+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "83837264cf8cc95e9e9663b9e48a86dc",
-      "title": "Entrepreneur in Residence",
-      "link": "https://apply.workable.com/codeninjapk/j/4946222771/",
-      "location": "United States",
-      "department": "Sales",
-      "jobType": "Other",
-      "postedAt": "Posted 22 days ago",
+      "id": "22e50d15ac4c40566721109296feb66d",
+      "title": "Senior Data Engineer - Informatica PowerCenter & BDM",
+      "link": "https://apply.workable.com/codeninjapk/j/1C194B048E/",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
+      "jobType": "Full time",
+      "postedAt": "Posted today",
       "state": "open"
     },
     {
-      "id": "783ced398f015016acac8ec9a24fc527",
-      "title": "Account Executive, AI Infrastructure",
-      "link": "https://apply.workable.com/codeninjapk/j/827CE14434/",
-      "location": "Dallas, Texas, United States",
-      "department": "Sales",
+      "id": "351d8091fc42f63362335e66e4a49edf",
+      "title": "Senior Data Modeler",
+      "link": "https://apply.workable.com/codeninjapk/j/7AB3A093AA/",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
       "jobType": "Full time",
-      "postedAt": "Posted 2 months ago",
+      "postedAt": "Posted today",
       "state": "open"
     },
     {
-      "id": "213c74a95b18f38e440e30da5e8b087e",
-      "title": "Sales Development Representative, Enterprise AI",
-      "link": "https://apply.workable.com/codeninjapk/j/5788C0434F/",
-      "location": "Dallas, Texas, United States",
-      "department": "Sales",
-      "jobType": "Full time",
-      "postedAt": "Posted 2 months ago",
+      "id": "aa8fd51024e30568176d4294858a0645",
+      "title": "Senior Data Architect",
+      "link": "https://apply.workable.com/codeninjapk/j/9C2AD986D8/",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
+      "jobType": "",
+      "postedAt": "Posted today",
+      "state": "open"
+    },
+    {
+      "id": "dcd68bf2b9daaca4dd305b615addcf79",
+      "title": "Senior Backend Engineer",
+      "link": "https://apply.workable.com/codeninjapk/j/D84DEEFAA7/",
+      "location": "",
+      "department": "Professional Services",
+      "jobType": "",
+      "postedAt": "",
       "state": "open"
     }
   ]

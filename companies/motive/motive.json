@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-22T15:20:53.687414+00:00",
+  "fetchedAt": "2026-12-23T15:11:43.925691+00:00",
   "state": "open",
   "jobs": [
     {
@@ -238,15 +238,6 @@
       "state": "open"
     },
     {
-      "id": "4d697397ab1f46f827ccc1020851ac7b",
-      "title": "Senior AI Platform Engineer",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8905056002",
-      "location": "Hybrid - Toronto",
-      "department": "Enterprise Systems",
-      "postedAt": "2026-11-19T15:33:39-05:00",
-      "state": "open"
-    },
-    {
       "id": "33c0343f6a4d98897254af4fa88d719f",
       "title": "Salesforce Developer",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8973848002",
@@ -289,6 +280,15 @@
       "location": "India - Bangalore",
       "department": "Financial Products Eng",
       "postedAt": "2026-12-08T00:58:51-05:00",
+      "state": "open"
+    },
+    {
+      "id": "47245812f885ba5a9380d1ce83639341",
+      "title": "Risk Analyst I",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8917785002",
+      "location": "Pakistan - Remote",
+      "department": "Financial Products G&A",
+      "postedAt": "2026-12-23T07:31:13-05:00",
       "state": "open"
     },
     {
@@ -400,6 +400,15 @@
       "state": "open"
     },
     {
+      "id": "0e44beed5970e3ead94ee329a257c60e",
+      "title": "Manager, Hardware Reliability Engineering",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8787044002",
+      "location": "Taiwan - Taipei",
+      "department": "Hardware Engineering",
+      "postedAt": "2026-12-22T17:56:32-05:00",
+      "state": "open"
+    },
+    {
       "id": "7d19342fdc895c89a7121918f534fa35",
       "title": "Technical Lead Manager, Telematics",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8905070002",
@@ -427,6 +436,15 @@
       "state": "open"
     },
     {
+      "id": "3f61657155a135265a953b3acd3f378e",
+      "title": "Design Quality Manager",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8926707002",
+      "location": "Taiwan - Taipei",
+      "department": "Hardware Engineering",
+      "postedAt": "2026-12-22T17:56:29-05:00",
+      "state": "open"
+    },
+    {
       "id": "39b5daabdfe759e83dd9b8494a7ecbbc",
       "title": "Senior Manufacturer Test Engineer ",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8927928002",
@@ -442,6 +460,15 @@
       "location": "Taiwan - Remote",
       "department": "Hardware Engineering",
       "postedAt": "2026-12-20T23:27:23-05:00",
+      "state": "open"
+    },
+    {
+      "id": "d4be42ec3dd0f537f55db477be93e1db",
+      "title": "People Operations Lead",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8360649002",
+      "location": "Hybrid - Islamabad; Hybrid - Lahore",
+      "department": "HR",
+      "postedAt": "2026-12-23T04:23:51-05:00",
       "state": "open"
     },
     {
@@ -643,21 +670,12 @@
       "state": "open"
     },
     {
-      "id": "bbb6e5f434bd1726391ff500cbb576a5",
-      "title": "Lifecycle Marketing Specialist, Customer Journey",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8917106002",
-      "location": "United States - Remote",
-      "department": "Marketing",
-      "postedAt": "2026-11-16T13:23:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "bd988782b4db72c0a9dab50591138364",
       "title": "Lifecycle Marketing Manager, Expansion",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8917108002",
       "location": "United States - Remote",
       "department": "Marketing",
-      "postedAt": "2026-11-16T13:23:43-05:00",
+      "postedAt": "2026-12-22T11:58:15-05:00",
       "state": "open"
     },
     {
@@ -823,15 +841,6 @@
       "state": "open"
     },
     {
-      "id": "111ea089547b785d2224808160d31ade",
-      "title": "Senior Manager, Installation Partnerships",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8992944002",
-      "location": "United States - Remote",
-      "department": "Professional Services",
-      "postedAt": "2026-12-18T15:42:43-05:00",
-      "state": "open"
-    },
-    {
       "id": "d5e9e810c7205ae5078f2bcb77cc449f",
       "title": "Senior Regional Partnership Manager",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8738124002",
@@ -864,7 +873,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8864587002",
       "location": "Canada - Remote",
       "department": "Sales Canada",
-      "postedAt": "2026-12-21T18:31:13-05:00",
+      "postedAt": "2026-12-22T16:31:25-05:00",
       "state": "open"
     },
     {
@@ -891,7 +900,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8895819002",
       "location": "Canada - Remote",
       "department": "Sales Canada",
-      "postedAt": "2026-12-21T18:31:13-05:00",
+      "postedAt": "2026-12-22T16:31:25-05:00",
       "state": "open"
     },
     {
@@ -945,7 +954,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8913572002",
       "location": "United States - Remote",
       "department": "Sales Engineer CMRL",
-      "postedAt": "2026-12-18T15:02:08-05:00",
+      "postedAt": "2026-12-22T12:35:24-05:00",
       "state": "open"
     },
     {
@@ -1021,12 +1030,12 @@
       "state": "open"
     },
     {
-      "id": "d57d706ff405b74a8c40c42fe54a13d8",
-      "title": "Director, Customer Engineering",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8936524002",
+      "id": "521c5453d7cc98ba46fefb5c07dc019d",
+      "title": "Manager, Solutions Engineering — Mid Market",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8995727002",
       "location": "United States - Remote",
-      "department": "Sales Engineer Shared Service",
-      "postedAt": "2026-11-16T13:23:43-05:00",
+      "department": "Sales Engineer MM",
+      "postedAt": "2026-12-22T17:13:30-05:00",
       "state": "open"
     },
     {
@@ -1215,7 +1224,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8923863002",
       "location": "Hybrid - Toronto",
       "department": "SDR Canada",
-      "postedAt": "2026-12-21T15:14:59-05:00",
+      "postedAt": "2026-12-22T10:46:14-05:00",
       "state": "open"
     },
     {
@@ -1359,7 +1368,7 @@
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8975955002",
       "location": "India - Remote",
       "department": "Security",
-      "postedAt": "2026-12-18T03:00:44-05:00",
+      "postedAt": "2026-12-22T20:21:20-05:00",
       "state": "open"
     },
     {
@@ -1396,6 +1405,15 @@
       "location": "Pakistan - Remote",
       "department": "S&M",
       "postedAt": "2026-11-19T15:31:15-05:00",
+      "state": "open"
+    },
+    {
+      "id": "9e6896314535d7ae91a83ef9e368ce1e",
+      "title": "Save Specialist - Spanish",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8594176002",
+      "location": "Pakistan - Remote",
+      "department": "S&M",
+      "postedAt": "2026-12-22T10:34:55-05:00",
       "state": "open"
     },
     {

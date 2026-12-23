@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://career.zaptatech.com",
-  "fetchedAt": "2026-12-22T15:24:50.376904+00:00",
+  "fetchedAt": "2026-12-23T15:15:26.734341+00:00",
   "state": "open",
   "jobs": [
     {
@@ -61,16 +61,6 @@
       "department": "Business Development - Sync4Tech",
       "jobType": "",
       "postedAt": "16/12/2026",
-      "state": "open"
-    },
-    {
-      "id": "b662ed13863b2f3f3989731362705f49",
-      "title": "Videographer & Video Editor",
-      "link": "https://career.zaptatech.com/job-detail/videographer-video-editor",
-      "location": "ZAPTA Technologies Private Limited- Lahore",
-      "department": "Marketing",
-      "jobType": "",
-      "postedAt": "21/12/2026",
       "state": "open"
     }
   ]

@@ -1,15 +1,15 @@
 {
   "sourceUrl": "https://contour-software.com/jobs/",
-  "fetchedAt": "2026-12-22T15:17:49.672319+00:00",
+  "fetchedAt": "2026-12-23T15:09:21.640470+00:00",
   "state": "open",
   "jobs": [
     {
-      "id": "d7b425fdd114cba95095eec778daf0d7",
-      "title": "HR Systems Specialist",
-      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/HR-Systems-Specialist_R56137",
-      "location": "3 Locations",
+      "id": "8ec81cc956bbdb21df236cde19bc386a",
+      "title": "Senior AI Product Engineer",
+      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Islamabad-PK/Senior-AI-Product-Engineer_R56247",
+      "location": "PER - Islamabad, PK",
       "postedAt": "Posted Today",
-      "jobCode": "R56137",
+      "jobCode": "R56247",
       "state": "open"
     },
     {
@@ -22,11 +22,20 @@
       "state": "open"
     },
     {
+      "id": "d7b425fdd114cba95095eec778daf0d7",
+      "title": "HR Systems Specialist",
+      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/HR-Systems-Specialist_R56137",
+      "location": "3 Locations",
+      "postedAt": "Posted Yesterday",
+      "jobCode": "R56137",
+      "state": "open"
+    },
+    {
       "id": "4ac2cc25a347c7ff0fa47201c03d1c3c",
       "title": "Senior Full Stack Developer - Team Lead (.NET)",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/Senior-Full-Stack-Developer---Team-Lead--NET-_R55950",
       "location": "3 Locations",
-      "postedAt": "Posted Today",
+      "postedAt": "Posted Yesterday",
       "jobCode": "R55950",
       "state": "open"
     },
@@ -35,7 +44,7 @@
       "title": "DevOps Engineer (Contractual)",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/DevOps-Engineer--Contractual-_R56147",
       "location": "3 Locations",
-      "postedAt": "Posted Today",
+      "postedAt": "Posted Yesterday",
       "jobCode": "R56147",
       "state": "open"
     },
@@ -44,7 +53,7 @@
       "title": "Senior Full Stack Developer (Contractual)",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/Senior-Full-Stack-Developer--Contractual-_R56142",
       "location": "3 Locations",
-      "postedAt": "Posted Today",
+      "postedAt": "Posted Yesterday",
       "jobCode": "R56142",
       "state": "open"
     },
@@ -53,7 +62,7 @@
       "title": "Senior DevOps Engineer",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Islamabad-PK/Senior-DevOps-Engineer_R56065",
       "location": "PER - Islamabad, PK",
-      "postedAt": "Posted Yesterday",
+      "postedAt": "Posted 2 Days Ago",
       "jobCode": "R56065",
       "state": "open"
     },
@@ -62,7 +71,7 @@
       "title": "SQA Trainee",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Islamabad-PK/SQA-Trainee_R56134",
       "location": "PER - Islamabad, PK",
-      "postedAt": "Posted Yesterday",
+      "postedAt": "Posted 2 Days Ago",
       "jobCode": "R56134",
       "state": "open"
     },
@@ -71,7 +80,7 @@
       "title": "Assistant Manager Finance",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/Assistant-Manager-Finance_R56045",
       "location": "PER - Karachi, PK",
-      "postedAt": "Posted 4 Days Ago",
+      "postedAt": "Posted 5 Days Ago",
       "jobCode": "R56045",
       "state": "open"
     },
@@ -80,7 +89,7 @@
       "title": "Intermediate Software Developer",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/Intermediate-Software-Developer_R56064",
       "location": "3 Locations",
-      "postedAt": "Posted 4 Days Ago",
+      "postedAt": "Posted 5 Days Ago",
       "jobCode": "R56064",
       "state": "open"
     },
@@ -89,7 +98,7 @@
       "title": "Senior Staff Accountant",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Lahore-PK/Senior-Staff-Accountant_R56001",
       "location": "PER - Lahore, PK",
-      "postedAt": "Posted 4 Days Ago",
+      "postedAt": "Posted 5 Days Ago",
       "jobCode": "R56001",
       "state": "open"
     },
@@ -98,17 +107,8 @@
       "title": "DevOps Engineer",
       "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Karachi-PK/DevOps-Engineer_R55770",
       "location": "2 Locations",
-      "postedAt": "Posted 5 Days Ago",
+      "postedAt": "Posted 6 Days Ago",
       "jobCode": "R55770",
-      "state": "open"
-    },
-    {
-      "id": "36b51cdb000b2eb67513d6744b7cca9e",
-      "title": "DevSecOps Engineer",
-      "link": "https://contour-software.com/job-detail/?jobPath=/job/PER---Islamabad-PK/DevSecOps-Engineer_R55983",
-      "location": "2 Locations",
-      "postedAt": "Posted 5 Days Ago",
-      "jobCode": "R55983",
       "state": "open"
     }
   ]
