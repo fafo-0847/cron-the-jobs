@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.veeam.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B\"key\":\"Team\",\"value\":\"Securiti+AI\"%7D]",
-  "fetchedAt": "2026-12-23T15:12:52.757481+00:00",
+  "fetchedAt": "2026-12-24T15:10:54.758854+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "fff735915a4b7de720e94761b8f277d1",
+      "title": "Enterprise Sales - Data & AI Security Specialist",
+      "link": "https://careers.veeam.com/job/atlanta/enterprise-sales-data-and-ai-security-specialist/22681/104976747024",
+      "location": "Atlanta, GA",
+      "department": "Securiti AI",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "92ec8915a0dd440ccc2490550355f30a",
       "title": "Software Engineer III - Backend",

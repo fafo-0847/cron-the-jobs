@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://tcpsoftware.com/careers/",
-  "fetchedAt": "2026-12-23T15:14:02.189859+00:00",
+  "fetchedAt": "2026-12-24T15:12:07.493906+00:00",
   "state": "open",
   "jobs": [
     {
@@ -170,6 +170,16 @@
       "location": "Plano, Texas, United States",
       "department": "Sales",
       "jobType": "On-site",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "b9957f70b97057b716bc4bf166a12888",
+      "title": "Enterprise Account Executive",
+      "link": "https://tcpsoftware.com/careers/?job=1DF13C8FC1",
+      "location": "United States",
+      "department": "Sales",
+      "jobType": "Remote",
       "postedAt": "",
       "state": "open"
     },

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-23T15:11:43.925691+00:00",
+  "fetchedAt": "2026-12-24T15:09:28.104833+00:00",
   "state": "open",
   "jobs": [
     {
@@ -31,6 +31,24 @@
       "state": "open"
     },
     {
+      "id": "909808d6c463dd46708c974bcf8df413",
+      "title": "SMB Account Manager - Spanish",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/7959019002",
+      "location": "Remote - Islamabad & Lahore",
+      "department": "Customer Success CMRL",
+      "postedAt": "2026-12-23T13:10:57-05:00",
+      "state": "open"
+    },
+    {
+      "id": "a55e06d67760ad8ccad0bf6d751f4481",
+      "title": "Technical Support Engineer",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/6903824002",
+      "location": "Hybrid - Islamabad & Lahore",
+      "department": "Customer Support (CSP)",
+      "postedAt": "2026-12-23T10:26:49-05:00",
+      "state": "open"
+    },
+    {
       "id": "9218ca43a5005a9d5fe67057412c47b3",
       "title": "Technical Support Specialist",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/7950379002",
@@ -46,15 +64,6 @@
       "location": "Remote - Islamabad & Lahore",
       "department": "Customer Support (CSP)",
       "postedAt": "2026-11-19T15:28:59-05:00",
-      "state": "open"
-    },
-    {
-      "id": "5a7bb3cb42bacfdc7e76297ed0048ab1",
-      "title": "Technical Account Manager - Strategic",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8021084002",
-      "location": "Remote - Islamabad & Lahore",
-      "department": "Customer Support (CSP)",
-      "postedAt": "2026-11-16T13:23:43-05:00",
       "state": "open"
     },
     {
@@ -481,24 +490,6 @@
       "state": "open"
     },
     {
-      "id": "e6ad13fa6779bbf0fb774caa5f9f7ccf",
-      "title": "Senior HR Business Partner — Temporary / Fixed-Term (6 Months) ",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8502748002",
-      "location": "United States - Remote",
-      "department": "HR",
-      "postedAt": "2026-12-21T18:21:46-05:00",
-      "state": "open"
-    },
-    {
-      "id": "1bf5d954d7a1ccef0c87de2ffe9af468",
-      "title": "Senior HR Business Partner — Temporary / Fixed-Term (6 Months)",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8943405002",
-      "location": "Canada - Remote",
-      "department": "HR",
-      "postedAt": "2026-12-21T18:23:14-05:00",
-      "state": "open"
-    },
-    {
       "id": "084d0faa3ed27545fa87a4b666daaeec",
       "title": "Senior Manager, People Operations",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8952913002",
@@ -697,21 +688,12 @@
       "state": "open"
     },
     {
-      "id": "5f5bf1dfe1b4a8ea8a429528e3634759",
-      "title": "Senior Field Marketing Manager",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8958621002",
-      "location": "United States - Remote",
-      "department": "Marketing",
-      "postedAt": "2026-12-02T13:05:46-05:00",
-      "state": "open"
-    },
-    {
       "id": "f26298ea854b5ff60f70f740cb69bd04",
       "title": "Direct Mail & Gifting Specialist",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8976376002",
       "location": "Pakistan - Remote",
       "department": "Marketing",
-      "postedAt": "2026-12-17T04:49:30-05:00",
+      "postedAt": "2026-12-23T15:49:06-05:00",
       "state": "open"
     },
     {
@@ -1066,6 +1048,33 @@
       "state": "open"
     },
     {
+      "id": "32c02a46673c5ca8eae840d07e969ced",
+      "title": "Account Executive, Enterprise - East",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/7812312002",
+      "location": "United States - Remote",
+      "department": "Sales ENT NL",
+      "postedAt": "2026-12-23T11:35:09-05:00",
+      "state": "open"
+    },
+    {
+      "id": "a9acd88ab38d99e344964927b18e4d32",
+      "title": "Account Executive, Enterprise - Mountain",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/7812339002",
+      "location": "United States - Remote",
+      "department": "Sales ENT NL",
+      "postedAt": "2026-12-23T11:32:28-05:00",
+      "state": "open"
+    },
+    {
+      "id": "eb0cac674a043e24745c31a23f9b3d7b",
+      "title": "Account Executive, Enterprise - West",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/7812348002",
+      "location": "United States - Remote",
+      "department": "Sales ENT NL",
+      "postedAt": "2026-12-23T11:25:59-05:00",
+      "state": "open"
+    },
+    {
       "id": "890824790fcfee96576abcb784522033",
       "title": "Director of Strategic Accounts, Central U.S.",
       "link": "https://job-boards.greenhouse.io/gomotive/jobs/8047012002",
@@ -1297,6 +1306,15 @@
       "location": "United Kingdom",
       "department": "SDR UK",
       "postedAt": "2026-12-09T15:56:31-05:00",
+      "state": "open"
+    },
+    {
+      "id": "37659161454abf4ef1e70043604957ec",
+      "title": "Sales Development Representative",
+      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8989380002",
+      "location": "United Kingdom",
+      "department": "SDR UK",
+      "postedAt": "2026-12-23T20:32:55-05:00",
       "state": "open"
     },
     {

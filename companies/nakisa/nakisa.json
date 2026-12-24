@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nakisa/jobs?content=true",
-  "fetchedAt": "2026-12-23T15:11:44.041128+00:00",
+  "fetchedAt": "2026-12-24T15:09:28.175605+00:00",
   "state": "open",
   "jobs": [
     {
@@ -48,6 +48,17 @@
       "state": "open"
     },
     {
+      "id": "1dc3c341d7fa90016532099923dd8962",
+      "title": "Senior Accountant",
+      "link": "https://nakisa.com/career-opportunities/?gh_jid=5087320101",
+      "location": "Montréal, Quebec, Canada",
+      "department": "Finance",
+      "jobType": "",
+      "requisitionId": "138",
+      "postedAt": "2026-12-23T13:29:30-05:00",
+      "state": "open"
+    },
+    {
       "id": "7b4fe884d4ab60287e0b47aa5a8b45cf",
       "title": "Senior Account Executive, Public Sector",
       "link": "https://nakisa.com/career-opportunities/?gh_jid=4989032101",
@@ -67,28 +78,6 @@
       "jobType": "",
       "requisitionId": "137",
       "postedAt": "2026-12-17T16:22:00-05:00",
-      "state": "open"
-    },
-    {
-      "id": "26f3eed292ea034cf5b5a950554a3861",
-      "title": "Software Developer, Applications",
-      "link": "https://nakisa.com/career-opportunities/?gh_jid=4965677101",
-      "location": "Montréal, Quebec, Canada",
-      "department": "Development",
-      "jobType": "",
-      "requisitionId": "120",
-      "postedAt": "2026-09-03T16:13:05-04:00",
-      "state": "open"
-    },
-    {
-      "id": "185bc285ba377df7fd96d70b62a6a048",
-      "title": "Software Developer, Platform",
-      "link": "https://nakisa.com/career-opportunities/?gh_jid=4941144101",
-      "location": "Montréal, Quebec, Canada",
-      "department": "R&D",
-      "jobType": "",
-      "requisitionId": "116",
-      "postedAt": "2026-08-28T14:11:42-04:00",
       "state": "open"
     }
   ]

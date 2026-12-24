@@ -1,8 +1,35 @@
 {
   "sourceUrl": "https://arbisoft.hirestream.io/api/v1/jobs/published-jobs/?timezone=Asia%2FKarachi&offset=0&limit=20&order=featured",
-  "fetchedAt": "2026-12-23T15:08:16.753570+00:00",
+  "fetchedAt": "2026-12-24T15:03:59.185268+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "1eb653738ba27a40ca5fa2ddff27f5d8",
+      "title": "Junior Sales Executive (Software & IT Solutions)",
+      "link": "https://arbisoft.hirestream.io/jobs/7473ba37-3e52-499f-9bfc-9681be3bf744",
+      "location": "KSA, Riyadh",
+      "department": "Sales and Business",
+      "postedAt": "2026-12-24T10:38:02.554044Z",
+      "state": "open"
+    },
+    {
+      "id": "41994a63c9005911710f54b06a4317e4",
+      "title": "Voice AI Engineer",
+      "link": "https://arbisoft.hirestream.io/jobs/ada30cb7-bd93-4752-82c8-dc3219b811d1",
+      "location": "Arbisoft, Lahore, Islamabad, Karachi",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-24T09:38:44.212310Z",
+      "state": "open"
+    },
+    {
+      "id": "7bfdea99107cbf1514cee5587517c951",
+      "title": "Senior Backend & Platform Engineer (Python, DevOps)",
+      "link": "https://arbisoft.hirestream.io/jobs/9b8e2805-2f22-4e07-b654-a86bf47aad01",
+      "location": "Arbisoft, Lahore, Islamabad, Karachi",
+      "department": "Software Engineering",
+      "postedAt": "2026-12-24T08:43:48.655534Z",
+      "state": "open"
+    },
     {
       "id": "6f23703612085c9d2b40bad731acc0f1",
       "title": "Find your Own Role",

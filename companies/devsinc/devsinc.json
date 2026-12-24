@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-23T15:10:00.204853+00:00",
+  "fetchedAt": "2026-12-24T15:06:56.388772+00:00",
   "state": "open",
   "jobs": [
     {
@@ -91,19 +91,6 @@
       "postedAt": "2026-12-17",
       "state": "open",
       "experience": "",
-      "education": "",
-      "isRemote": false
-    },
-    {
-      "id": "108e5bad23ed57a4d8aa6eca20e13e02",
-      "title": "Electrical Technician/Supervisor",
-      "link": "https://apply.workable.com/j/07C1E73C93",
-      "location": "Lahore, Pakistan",
-      "department": "Administration",
-      "jobType": "Full-time",
-      "postedAt": "2026-09-11",
-      "state": "open",
-      "experience": "Associate",
       "education": "",
       "isRemote": false
     },

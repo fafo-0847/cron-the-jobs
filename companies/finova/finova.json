@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://careers.finova.tech/#jobs",
-  "fetchedAt": "2026-12-23T15:10:12.640470+00:00",
+  "fetchedAt": "2026-12-24T15:07:07.637050+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "8396078499ef19dbb9449ff372035764",
+      "title": "Risk and Compliance Officer",
+      "link": "https://careers.finova.tech/jobs/8943998-risk-and-compliance-officer",
+      "location": "",
+      "department": "",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
     {
       "id": "3bd4268802a118a682fa32927f472099",
       "title": "Strategy & Revenue Operations Manager",

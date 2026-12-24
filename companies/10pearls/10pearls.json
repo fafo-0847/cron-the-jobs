@@ -1,8 +1,28 @@
 {
   "sourceUrl": "https://api.resumatorapi.com/v1/jobs?apikey=jB0b57gnKdU9rqBWvqQpxzITAPrHUFaz",
-  "fetchedAt": "2026-12-23T15:08:06.121815+00:00",
+  "fetchedAt": "2026-12-24T15:03:45.705301+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "64e6a73ceacb2ab13fbbc49f6ad45f88",
+      "title": "Senior Executive HR – Shared Services",
+      "link": "https://10pearls.resumatorsite.com/apply/ELe4Hwhdh9/job_20261224123928_NSVAO2NRI3XAQ9EL",
+      "location": "Karachi, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-24",
+      "state": "open"
+    },
+    {
+      "id": "2a5fa086900296f4025f37f5297197c4",
+      "title": "Senior Platform Consultant - Dynamics 365",
+      "link": "https://10pearls.resumatorsite.com/apply/6eNkAg5ZDu/job_20261222131102_QQ9F3D6JQEKGXCOX",
+      "location": "Lahore , Karachi, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-22",
+      "state": "open"
+    },
     {
       "id": "b40f53a20b93d6ebdf48ad416f0c485a",
       "title": "Senior Cyber Security Specialist - Afternoon Shift",
@@ -18,16 +38,6 @@
       "title": "Senior Manager - AI Solutions",
       "link": "https://10pearls.resumatorsite.com/apply/jLulw1ilRt/job_20261222065951_FNFXVEAXM3OHJTPB",
       "location": "London, United Kingdom",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-12-22",
-      "state": "open"
-    },
-    {
-      "id": "2a5fa086900296f4025f37f5297197c4",
-      "title": "Senior Platform Consultant - Dynamics 365",
-      "link": "https://10pearls.resumatorsite.com/apply/6eNkAg5ZDu/job_20261222131102_QQ9F3D6JQEKGXCOX",
-      "location": "Lahore , Karachi, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-12-22",
@@ -104,16 +114,6 @@
       "state": "open"
     },
     {
-      "id": "14181a597ff34432e9797f094561a85c",
-      "title": "Junior Kong Integration Consultant - Morning Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/XxzGbO9mep/job_20261207084524_EIB4WM3AZEEBXI8P",
-      "location": "Karachi, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-12-07",
-      "state": "open"
-    },
-    {
       "id": "3a0985945a90cf2cd4bf9a402b7cf0bd",
       "title": "HR Business Partner",
       "link": "https://10pearls.resumatorsite.com/apply/FExoKLDGF8/job_20261207123749_R0HIWJTTW9U2VKCU",
@@ -124,13 +124,13 @@
       "state": "open"
     },
     {
-      "id": "39d4d872ff8aca58977398bba235ebfa",
-      "title": "Talent Development Manager - Morning Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/9Dgng1FaZq/job_20261203114120_QTMPUFWENDVLNPSY",
-      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "id": "14181a597ff34432e9797f094561a85c",
+      "title": "Junior Kong Integration Consultant - Morning Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/XxzGbO9mep/job_20261207084524_EIB4WM3AZEEBXI8P",
+      "location": "Karachi, Pakistan",
       "department": "",
       "jobType": "Full Time",
-      "postedAt": "2026-12-03",
+      "postedAt": "2026-12-07",
       "state": "open"
     },
     {
@@ -144,13 +144,13 @@
       "state": "open"
     },
     {
-      "id": "baad7ed6b48786e215ce384db9f66406",
-      "title": "Senior Data Analyst - Afternoon Shift",
-      "link": "https://10pearls.resumatorsite.com/apply/3CFGCjmF8O/job_20261202134359_T89XBQ1EISS9HFRV",
+      "id": "39d4d872ff8aca58977398bba235ebfa",
+      "title": "Talent Development Manager - Morning Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/9Dgng1FaZq/job_20261203114120_QTMPUFWENDVLNPSY",
       "location": "Karachi, Lahore, Islamabad, Pakistan",
       "department": "",
       "jobType": "Full Time",
-      "postedAt": "2026-12-02",
+      "postedAt": "2026-12-03",
       "state": "open"
     },
     {
@@ -164,20 +164,20 @@
       "state": "open"
     },
     {
+      "id": "baad7ed6b48786e215ce384db9f66406",
+      "title": "Senior Data Analyst - Afternoon Shift",
+      "link": "https://10pearls.resumatorsite.com/apply/3CFGCjmF8O/job_20261202134359_T89XBQ1EISS9HFRV",
+      "location": "Karachi, Lahore, Islamabad, Pakistan",
+      "department": "",
+      "jobType": "Full Time",
+      "postedAt": "2026-12-02",
+      "state": "open"
+    },
+    {
       "id": "a15acd8811337380f948323a0b059647",
       "title": "Staff Data Consultant - (.NET / Angular / PostgresSQL)  - Evening Shift",
       "link": "https://10pearls.resumatorsite.com/apply/n2FCvM1Jj1/job_20261130101008_MINJABE9ZVAYELDM",
       "location": "Karachi, Lahore, Islamabad, Pakistan",
-      "department": "",
-      "jobType": "Full Time",
-      "postedAt": "2026-11-30",
-      "state": "open"
-    },
-    {
-      "id": "258e8dd677bcb1c433922012f816ebd3",
-      "title": "Senior Manager HR Shared Services",
-      "link": "https://10pearls.resumatorsite.com/apply/Xpjpf0ZZgj/job_20261130054806_REQQ7LQBGUWP2CET",
-      "location": "Lahore, Pakistan",
       "department": "",
       "jobType": "Full Time",
       "postedAt": "2026-11-30",

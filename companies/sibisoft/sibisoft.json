@@ -1,6 +1,18 @@
 {
   "sourceUrl": "https://app.myhcm.pk/CareerPortal/Careers?q=S57nvxmYbMdN17VpCEUmkA%3D%3D&lang=null",
-  "fetchedAt": "2026-12-23T15:13:01.788321+00:00",
+  "fetchedAt": "2026-12-24T15:11:03.215672+00:00",
   "state": "open",
-  "jobs": []
+  "jobs": [
+    {
+      "id": "6341fd3b7d3371deb00e1605126ca3ad",
+      "title": "Customer Solutions Consultant",
+      "link": "https://app.myhcm.pk/CareerPortal/Careers?q=S57nvxmYbMdN17VpCEUmkA%3D%3D&lang=null",
+      "location": "Karachi",
+      "department": "Northstar",
+      "jobType": "",
+      "postedAt": "",
+      "closingDate": "31/01/2027",
+      "state": "open"
+    }
+  ]
 }

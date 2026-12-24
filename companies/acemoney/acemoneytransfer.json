@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://acemoneytransfer.applytojob.com/apply",
-  "fetchedAt": "2026-12-23T15:08:08.324487+00:00",
+  "fetchedAt": "2026-12-24T15:03:50.206165+00:00",
   "state": "open",
   "jobs": [
     {
@@ -19,6 +19,16 @@
       "link": "https://acemoneytransfer.applytojob.com/apply/K0EA9pkr8a/Assistant-Manager-Treasury",
       "location": "Kharian / Lahore, Punjab, Pakistan",
       "department": "Treasury",
+      "jobType": "",
+      "postedAt": "",
+      "state": "open"
+    },
+    {
+      "id": "3b851cb3393a66416ddb53412874d84e",
+      "title": "GRC Officer",
+      "link": "https://acemoneytransfer.applytojob.com/apply/PYzef71OpU/GRC-Officer",
+      "location": "Lahore, Punjab, Pakistan",
+      "department": "ASC",
       "jobType": "",
       "postedAt": "",
       "state": "open"
@@ -44,21 +54,21 @@
       "state": "open"
     },
     {
-      "id": "8336465f44c95c9ab754f7cd7b13ca6e",
-      "title": "Product Owner",
-      "link": "https://acemoneytransfer.applytojob.com/apply/OIN47mR8H4/Product-Owner",
-      "location": "Lahore, Punjab, Pakistan",
-      "department": "Product",
+      "id": "3ac3b87148503ff2672098923cd29df6",
+      "title": "Performance Management Executive",
+      "link": "https://acemoneytransfer.applytojob.com/apply/CtljpA7QuB/Performance-Management-Executive",
+      "location": "Lahore, Pakistan",
+      "department": "",
       "jobType": "",
       "postedAt": "",
       "state": "open"
     },
     {
-      "id": "96e935485a177669eda9b67cbfd62552",
-      "title": "Receptionist",
-      "link": "https://acemoneytransfer.applytojob.com/apply/hMJo1TwgR6/Receptionist",
+      "id": "8336465f44c95c9ab754f7cd7b13ca6e",
+      "title": "Product Owner",
+      "link": "https://acemoneytransfer.applytojob.com/apply/OIN47mR8H4/Product-Owner",
       "location": "Lahore, Punjab, Pakistan",
-      "department": "Administration",
+      "department": "Product",
       "jobType": "",
       "postedAt": "",
       "state": "open"

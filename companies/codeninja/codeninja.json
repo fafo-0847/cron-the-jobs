@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-23T15:09:14.121447+00:00",
+  "fetchedAt": "2026-12-24T15:05:41.401000+00:00",
   "state": "open",
   "jobs": [
     {
@@ -10,7 +10,7 @@
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
       "jobType": "Full time",
-      "postedAt": "Posted today",
+      "postedAt": "Posted 1 day ago",
       "state": "open"
     },
     {
@@ -20,7 +20,7 @@
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
       "jobType": "Full time",
-      "postedAt": "Posted today",
+      "postedAt": "Posted 1 day ago",
       "state": "open"
     },
     {
@@ -30,15 +30,35 @@
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
       "jobType": "",
-      "postedAt": "Posted today",
+      "postedAt": "Posted 1 day ago",
       "state": "open"
     },
     {
       "id": "dcd68bf2b9daaca4dd305b615addcf79",
       "title": "Senior Backend Engineer",
       "link": "https://apply.workable.com/codeninjapk/j/D84DEEFAA7/",
-      "location": "",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
+      "jobType": "",
+      "postedAt": "Posted 8 days ago",
+      "state": "open"
+    },
+    {
+      "id": "249ac57cc9dd909e28d876f665f95db2",
+      "title": "UI/UX Designer",
+      "link": "https://apply.workable.com/codeninjapk/j/C36F4A2BFC/",
+      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "department": "Professional Services",
+      "jobType": "",
+      "postedAt": "Posted 9 days ago",
+      "state": "open"
+    },
+    {
+      "id": "1f297ad36e8295986bc0a8f773b4e76f",
+      "title": "Senior Business Analyst",
+      "link": "https://apply.workable.com/codeninjapk/j/773AC93951/",
+      "location": "",
+      "department": "",
       "jobType": "",
       "postedAt": "",
       "state": "open"
