@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://v2.smashcloud.com/api/career?populate[0]=WorkatSmashCloud&populate[1]=CurrentOpenings&populate[2]=JobPost&populate[3]=apply_nows",
-  "fetchedAt": "2026-12-24T15:11:09.459595+00:00",
+  "fetchedAt": "2026-12-25T15:11:36.074728+00:00",
   "state": "open",
   "jobs": [
     {

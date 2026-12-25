@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://career.zaptatech.com",
-  "fetchedAt": "2026-12-23T15:15:26.734341+00:00",
+  "fetchedAt": "2026-12-25T15:13:52.794517+00:00",
   "state": "open",
   "jobs": [
     {
@@ -21,46 +21,6 @@
       "department": "Sales Development representative",
       "jobType": "",
       "postedAt": "18/12/2026",
-      "state": "open"
-    },
-    {
-      "id": "e0aee0d5fcc837c08d598aba75423a4b",
-      "title": "Associate Technical Recruiter",
-      "link": "https://career.zaptatech.com/job-detail/associate-technical-recruiter",
-      "location": "ZAPTA Technologies Private Limited- Lahore",
-      "department": "HR Executive",
-      "jobType": "",
-      "postedAt": "21/12/2026",
-      "state": "open"
-    },
-    {
-      "id": "8ae21806fe478b65d736be3e67fb7d37",
-      "title": "DevOps Engineer",
-      "link": "https://career.zaptatech.com/job-detail/devops-engineer1",
-      "location": "ZAPTA Technologies Private Limited- Lahore",
-      "department": "Developer",
-      "jobType": "",
-      "postedAt": "16/12/2026",
-      "state": "open"
-    },
-    {
-      "id": "7b0f67c8a2db35cdc8a2e4b8af6bbe74",
-      "title": "Business Development Intern",
-      "link": "https://career.zaptatech.com/job-detail/business-development-intern3",
-      "location": "Sync4Tech Private Limited - Lahore",
-      "department": "Business Development - Sync4Tech",
-      "jobType": "",
-      "postedAt": "16/12/2026",
-      "state": "open"
-    },
-    {
-      "id": "815481b7226cefc15771003d9373c9dc",
-      "title": "Associate Business Developer",
-      "link": "https://career.zaptatech.com/job-detail/associate-business-developer2",
-      "location": "Sync4Tech Private Limited - Lahore",
-      "department": "Business Development - Sync4Tech",
-      "jobType": "",
-      "postedAt": "16/12/2026",
       "state": "open"
     }
   ]

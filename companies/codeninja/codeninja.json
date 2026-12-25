@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-24T15:05:41.401000+00:00",
+  "fetchedAt": "2026-12-25T15:07:16.122690+00:00",
   "state": "open",
   "jobs": [
     {
@@ -10,55 +10,15 @@
       "location": "Riyadh, Riyadh Province, Saudi Arabia",
       "department": "Professional Services",
       "jobType": "Full time",
-      "postedAt": "Posted 1 day ago",
+      "postedAt": "Posted 3 days ago",
       "state": "open"
     },
     {
       "id": "351d8091fc42f63362335e66e4a49edf",
       "title": "Senior Data Modeler",
       "link": "https://apply.workable.com/codeninjapk/j/7AB3A093AA/",
-      "location": "Riyadh, Riyadh Province, Saudi Arabia",
-      "department": "Professional Services",
-      "jobType": "Full time",
-      "postedAt": "Posted 1 day ago",
-      "state": "open"
-    },
-    {
-      "id": "aa8fd51024e30568176d4294858a0645",
-      "title": "Senior Data Architect",
-      "link": "https://apply.workable.com/codeninjapk/j/9C2AD986D8/",
-      "location": "Riyadh, Riyadh Province, Saudi Arabia",
-      "department": "Professional Services",
-      "jobType": "",
-      "postedAt": "Posted 1 day ago",
-      "state": "open"
-    },
-    {
-      "id": "dcd68bf2b9daaca4dd305b615addcf79",
-      "title": "Senior Backend Engineer",
-      "link": "https://apply.workable.com/codeninjapk/j/D84DEEFAA7/",
-      "location": "Riyadh, Riyadh Province, Saudi Arabia",
-      "department": "Professional Services",
-      "jobType": "",
-      "postedAt": "Posted 8 days ago",
-      "state": "open"
-    },
-    {
-      "id": "249ac57cc9dd909e28d876f665f95db2",
-      "title": "UI/UX Designer",
-      "link": "https://apply.workable.com/codeninjapk/j/C36F4A2BFC/",
-      "location": "Riyadh, Riyadh Province, Saudi Arabia",
-      "department": "Professional Services",
-      "jobType": "",
-      "postedAt": "Posted 9 days ago",
-      "state": "open"
-    },
-    {
-      "id": "1f297ad36e8295986bc0a8f773b4e76f",
-      "title": "Senior Business Analyst",
-      "link": "https://apply.workable.com/codeninjapk/j/773AC93951/",
       "location": "",
-      "department": "",
+      "department": "Professional Services",
       "jobType": "",
       "postedAt": "",
       "state": "open"

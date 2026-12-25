@@ -1,8 +1,18 @@
 {
   "sourceUrl": "https://iacqey.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=25,sortBy=POSTING_DATES_DESC,offset=0",
-  "fetchedAt": "2026-12-24T15:10:17.655823+00:00",
+  "fetchedAt": "2026-12-25T15:10:41.257994+00:00",
   "state": "open",
   "jobs": [
+    {
+      "id": "20c5edd4c2965c59130b3fee8347ad25",
+      "title": "Digital PRO",
+      "link": "https://iacqey.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1039",
+      "location": "DCO Corp.Office- Ground  FLOOR",
+      "department": "",
+      "jobType": "On-site",
+      "postedAt": "2026-12-25",
+      "state": "open"
+    },
     {
       "id": "9c48c31d39092796309334ef11df3410",
       "title": "Associate Vice President - Fraud Risk Data Analytics",

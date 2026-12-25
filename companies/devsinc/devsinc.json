@@ -1,21 +1,8 @@
 {
   "sourceUrl": "https://apply.workable.com/api/v1/widget/accounts/devsinc-17",
-  "fetchedAt": "2026-12-24T15:06:56.388772+00:00",
+  "fetchedAt": "2026-12-25T15:08:02.819566+00:00",
   "state": "open",
   "jobs": [
-    {
-      "id": "f9be58843497d37ef5cf490d350eaaf9",
-      "title": "Associate Business Developer",
-      "link": "https://apply.workable.com/j/33A6A3A82D",
-      "location": "Lahore, Pakistan",
-      "department": "Business Development",
-      "jobType": "Full-time",
-      "postedAt": "2026-09-03",
-      "state": "open",
-      "experience": "",
-      "education": "Bachelor's Degree",
-      "isRemote": false
-    },
     {
       "id": "207f402b78a5a650b605caf8c7687574",
       "title": "Associate Content Creator",

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://telerelation.com/careers",
-  "fetchedAt": "2026-12-24T15:12:18.023769+00:00",
+  "fetchedAt": "2026-12-25T15:12:39.602562+00:00",
   "state": "open",
   "jobs": [
     {
@@ -13,18 +13,6 @@
       "postedAt": "",
       "state": "open",
       "experience": "3+",
-      "workMode": "Onsite"
-    },
-    {
-      "id": "be5eb12770d176625bfc24fd40dbde3d",
-      "title": "Civil Intern",
-      "link": "https://telerelation.com/careers?job=civil-intern-55",
-      "location": "NSTP/NUST - Islamabad",
-      "department": "CIVIL ENGINEERING",
-      "jobType": "Internship",
-      "postedAt": "",
-      "state": "open",
-      "experience": "0-1",
       "workMode": "Onsite"
     },
     {
