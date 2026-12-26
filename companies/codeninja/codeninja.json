@@ -1,26 +1,36 @@
 {
   "sourceUrl": "https://apply.workable.com/codeninjapk",
-  "fetchedAt": "2026-12-25T15:07:16.122690+00:00",
+  "fetchedAt": "2026-12-26T14:26:16.636220+00:00",
   "state": "open",
   "jobs": [
     {
       "id": "22e50d15ac4c40566721109296feb66d",
       "title": "Senior Data Engineer - Informatica PowerCenter & BDM",
       "link": "https://apply.workable.com/codeninjapk/j/1C194B048E/",
-      "location": "Riyadh, Riyadh Province, Saudi Arabia",
+      "location": "United States",
       "department": "Professional Services",
-      "jobType": "Full time",
-      "postedAt": "Posted 3 days ago",
+      "jobType": "Other",
+      "postedAt": "Posted 26 days ago",
       "state": "open"
     },
     {
-      "id": "351d8091fc42f63362335e66e4a49edf",
-      "title": "Senior Data Modeler",
-      "link": "https://apply.workable.com/codeninjapk/j/7AB3A093AA/",
-      "location": "",
-      "department": "Professional Services",
-      "jobType": "",
-      "postedAt": "",
+      "id": "783ced398f015016acac8ec9a24fc527",
+      "title": "Account Executive, AI Infrastructure",
+      "link": "https://apply.workable.com/codeninjapk/j/827CE14434/",
+      "location": "Dallas, Texas, United States",
+      "department": "Sales",
+      "jobType": "Full time",
+      "postedAt": "Posted 2 months ago",
+      "state": "open"
+    },
+    {
+      "id": "213c74a95b18f38e440e30da5e8b087e",
+      "title": "Sales Development Representative, Enterprise AI",
+      "link": "https://apply.workable.com/codeninjapk/j/5788C0434F/",
+      "location": "Dallas, Texas, United States",
+      "department": "Sales",
+      "jobType": "Full time",
+      "postedAt": "Posted 2 months ago",
       "state": "open"
     }
   ]

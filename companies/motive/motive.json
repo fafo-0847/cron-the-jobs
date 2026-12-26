@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gomotive/departments",
-  "fetchedAt": "2026-12-25T15:10:11.488296+00:00",
+  "fetchedAt": "2026-12-26T14:29:07.353262+00:00",
   "state": "open",
   "jobs": [
     {
@@ -244,15 +244,6 @@
       "location": "Pakistan - Remote",
       "department": "Enablement",
       "postedAt": "2026-12-16T12:56:59-05:00",
-      "state": "open"
-    },
-    {
-      "id": "33c0343f6a4d98897254af4fa88d719f",
-      "title": "Salesforce Developer",
-      "link": "https://job-boards.greenhouse.io/gomotive/jobs/8973848002",
-      "location": "India - Remote",
-      "department": "Enterprise Systems",
-      "postedAt": "2026-12-18T00:23:42-05:00",
       "state": "open"
     },
     {
